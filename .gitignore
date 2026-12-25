@@ -14,3 +14,8 @@ shorts_*/tts*_*.mp3
 shorts_*/words*.json
 shorts_*/timing*.json
 shorts_*/mids.txt
+sleep_*/video.mp4
+sleep_*/audio.wav
+sleep_*/tts/
+sleep_*/timeline.json
+sleep_*/frame_*.png

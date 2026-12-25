@@ -10,7 +10,11 @@
   - `thumbnail_vertical.png`, `thumbnail_16x9.png`: 썸네일
   - `유튜브_업로드_가이드.md`: 제목, 설명, 태그, 고정 댓글
 
-## 다시 만들기 (재편집본)
+- `sleep_space/`: 잠이 오는 우주 여행 (9분 30초, 가로 16:9 수면 내레이션)
+  - `잠이_오는_우주여행.mp4`, `thumbnail.png`, `유튜브_업로드_가이드.md`
+  - 다시 만들기: `python3 tts.py && python3 render.py && python3 audio.py`, 그다음 `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 160k -af loudnorm=I=-18:TP=-2 -shortest out.mp4`, 마지막으로 `python3 thumb.py` (먼저 `ffmpeg -ss 124 -i out.mp4 -frames:v 1 frame_saturn.png`)
+
+## 다시 만들기 (이순신 재편집본)
 필요한 것: Python 3, ffmpeg, `pip install edge-tts pillow numpy`, 폰트 `fonts-nanum`, `fonts-noto-cjk`
 
 ```bash
