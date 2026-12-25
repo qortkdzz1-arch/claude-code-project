@@ -10,6 +10,10 @@
   - `thumbnail_vertical.png`, `thumbnail_16x9.png`: 썸네일
   - `유튜브_업로드_가이드.md`: 제목, 설명, 태그, 고정 댓글
 
+- `shorts_space_now/`: 우주의 '지금' (철학 쇼츠, 39초)
+  - `우주의_지금_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`
+  - `gfx.py`: 3D 느낌의 그래픽 엔진 (자전하는 행성, 성운, 은하 입자, 태양)
+  - 다시 만들기: `python3 tts.py && python3 render.py && python3 audio.py`, 그다음 `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -shortest out.mp4`, 마지막으로 `python3 thumb.py`
 - `sleep_space/`: 잠이 오는 우주 여행 (9분 30초, 가로 16:9 수면 내레이션)
   - `잠이_오는_우주여행.mp4`, `thumbnail.png`, `유튜브_업로드_가이드.md`
   - 다시 만들기: `python3 tts.py && python3 render.py && python3 audio.py`, 그다음 `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 160k -af loudnorm=I=-18:TP=-2 -shortest out.mp4`, 마지막으로 `python3 thumb.py` (먼저 `ffmpeg -ss 124 -i out.mp4 -frames:v 1 frame_saturn.png`)

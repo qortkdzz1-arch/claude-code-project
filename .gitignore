@@ -20,3 +20,5 @@ sleep_*/tts/
 sleep_*/timeline.json
 sleep_*/frame_*.png
 *.log
+shorts_*/tts/
+shorts_*/__pycache__/
