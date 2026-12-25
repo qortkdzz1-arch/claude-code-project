@@ -19,3 +19,4 @@ sleep_*/audio.wav
 sleep_*/tts/
 sleep_*/timeline.json
 sleep_*/frame_*.png
+*.log
