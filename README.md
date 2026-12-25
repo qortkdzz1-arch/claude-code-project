@@ -14,6 +14,10 @@
   - `우주의_지금_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`
   - `gfx.py`: 3D 느낌의 그래픽 엔진 (자전하는 행성, 성운, 은하 입자, 태양)
   - 다시 만들기: `python3 tts.py && python3 render.py && python3 audio.py`, 그다음 `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -shortest out.mp4`, 마지막으로 `python3 thumb.py`
+- `sleep_space_1h/`: 잠들 때까지 우주 여행 (1시간, 가로 16:9)
+  - 처음 약 17분은 내레이션 12챕터, 나머지는 4분짜리 앰비언트 루프를 반복
+  - 썸네일, 업로드 가이드, 스크립트 포함. 완성 영상(234MB)은 GitHub 용량 제한(100MB)을 넘어서 저장소에 넣지 않음
+  - 다시 만들기: `python3 tts.py && python3 render.py narrated && python3 render.py ambient && python3 audio.py`, 이어서 `concat.txt`(narrated 1번 + ambient_loop 11번)로 이어 붙이고 오디오를 합침 (README 아래 명령 참고)
 - `sleep_space/`: 잠이 오는 우주 여행 (9분 30초, 가로 16:9 수면 내레이션)
   - `잠이_오는_우주여행.mp4`, `thumbnail.png`, `유튜브_업로드_가이드.md`
   - 다시 만들기: `python3 tts.py && python3 render.py && python3 audio.py`, 그다음 `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 160k -af loudnorm=I=-18:TP=-2 -shortest out.mp4`, 마지막으로 `python3 thumb.py` (먼저 `ffmpeg -ss 124 -i out.mp4 -frames:v 1 frame_saturn.png`)
@@ -30,3 +34,11 @@ ffmpeg -i video2.mp4 -i audio2.wav -c:v copy -c:a aac -b:a 192k -af loudnorm=I=-
 python3 thumb.py     # 썸네일
 ```
 첫 버전은 `tts.py` → `render.py` → `audio.py` 순서로 만듭니다. 프록시 환경에서는 tts 스크립트가 `/root/.ccr/ca-bundle.crt`와 `HTTPS_PROXY`를 사용합니다.
+
+### 1시간 수면 영상 합치기
+```bash
+cd sleep_space_1h
+(echo "file 'narrated.mp4'"; for i in $(seq 1 11); do echo "file 'ambient_loop.mp4'"; done) > concat.txt
+ffmpeg -f concat -safe 0 -i concat.txt -c copy -t 3600 video_full.mp4
+ffmpeg -i video_full.mp4 -i audio.wav -map 0:v -map 1:a -c:v copy -af "alimiter=limit=0.89" -c:a aac -b:a 160k -t 3600 out.mp4
+```

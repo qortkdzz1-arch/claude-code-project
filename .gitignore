@@ -22,3 +22,9 @@ sleep_*/frame_*.png
 *.log
 shorts_*/tts/
 shorts_*/__pycache__/
+sleep_*/narrated.mp4
+sleep_*/ambient_loop.mp4
+sleep_*/video_full.mp4
+sleep_*/concat.txt
+# Over GitHub's 100MB file limit; delivered directly instead
+sleep_space_1h/잠들때까지_우주여행_1시간.mp4
