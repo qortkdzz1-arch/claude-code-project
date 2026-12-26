@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1205,
+ "durationInFrames": 1362,
  "voice": "ko-KR-InJoonNeural",
  "title": "조선시대 사람들은 어떻게 얼음을 먹었을까",
  "scenes": [
@@ -440,7 +440,46 @@
     }
    ],
    "from": 1017,
-   "dur": 188
+   "dur": 170
+  },
+  {
+   "kind": "outro",
+   "fromSec": 39.563,
+   "durSec": 5.223,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -138,
+     "endMs": 949
+    },
+    {
+     "text": "구독",
+     "startMs": 961,
+     "endMs": 1699
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1799,
+     "endMs": 2949
+    },
+    {
+     "text": "알림",
+     "startMs": 3024,
+     "endMs": 3474
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3486,
+     "endMs": 4136
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 4149,
+     "endMs": 5249
+    }
+   ],
+   "from": 1187,
+   "dur": 175
   }
  ]
 }
