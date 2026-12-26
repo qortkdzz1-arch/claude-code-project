@@ -1,0 +1,529 @@
+{
+ "fps": 30,
+ "durationInFrames": 1459,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "엄마 아빠한테 물려받은 9가지",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.759,
+   "words": [
+    {
+     "text": "엄마",
+     "startMs": -164,
+     "endMs": 373
+    },
+    {
+     "text": "아빠한테",
+     "startMs": 385,
+     "endMs": 923
+    },
+    {
+     "text": "물려받은",
+     "startMs": 935,
+     "endMs": 1585
+    },
+    {
+     "text": "9가지",
+     "startMs": 1598,
+     "endMs": 2523
+    },
+    {
+     "text": "몇",
+     "startMs": 2299,
+     "endMs": 2674
+    },
+    {
+     "text": "개",
+     "startMs": 2687,
+     "endMs": 2812
+    },
+    {
+     "text": "해당되는지",
+     "startMs": 2824,
+     "endMs": 3637
+    },
+    {
+     "text": "세어",
+     "startMs": 3649,
+     "endMs": 3924
+    },
+    {
+     "text": "보세요",
+     "startMs": 3937,
+     "endMs": 4762
+    }
+   ],
+   "from": 0,
+   "dur": 143
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "tile": "술 홍조",
+   "key": "ALDH2 유전자",
+   "fromSec": 4.759,
+   "durSec": 4.13,
+   "words": [
+    {
+     "text": "술",
+     "startMs": -148,
+     "endMs": 276
+    },
+    {
+     "text": "마시면",
+     "startMs": 289,
+     "endMs": 789
+    },
+    {
+     "text": "빨개지는",
+     "startMs": 801,
+     "endMs": 1501
+    },
+    {
+     "text": "얼굴",
+     "startMs": 1514,
+     "endMs": 2101
+    },
+    {
+     "text": "분해",
+     "startMs": 2201,
+     "endMs": 2714
+    },
+    {
+     "text": "유전자",
+     "startMs": 2726,
+     "endMs": 3164
+    },
+    {
+     "text": "차이예요",
+     "startMs": 3176,
+     "endMs": 4126
+    }
+   ],
+   "from": 143,
+   "dur": 124
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "tile": "마른 귀지",
+   "key": "ABCC11 유전자",
+   "fromSec": 8.889,
+   "durSec": 4.119,
+   "words": [
+    {
+     "text": "마른",
+     "startMs": -150,
+     "endMs": 399
+    },
+    {
+     "text": "귀지냐",
+     "startMs": 411,
+     "endMs": 899
+    },
+    {
+     "text": "촉촉한",
+     "startMs": 911,
+     "endMs": 1474
+    },
+    {
+     "text": "귀지냐",
+     "startMs": 1486,
+     "endMs": 2236
+    },
+    {
+     "text": "유전자",
+     "startMs": 2299,
+     "endMs": 2924
+    },
+    {
+     "text": "하나가",
+     "startMs": 2936,
+     "endMs": 3261
+    },
+    {
+     "text": "정해요",
+     "startMs": 3274,
+     "endMs": 4186
+    }
+   ],
+   "from": 267,
+   "dur": 123
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "tile": "고수 비누맛",
+   "key": "냄새 수용체",
+   "fromSec": 13.007,
+   "durSec": 4.73,
+   "words": [
+    {
+     "text": "고수에서",
+     "startMs": -129,
+     "endMs": 632
+    },
+    {
+     "text": "비누",
+     "startMs": 645,
+     "endMs": 945
+    },
+    {
+     "text": "맛이",
+     "startMs": 957,
+     "endMs": 1220
+    },
+    {
+     "text": "난다면",
+     "startMs": 1232,
+     "endMs": 1982
+    },
+    {
+     "text": "유전자",
+     "startMs": 2970,
+     "endMs": 3645
+    },
+    {
+     "text": "영향이에요",
+     "startMs": 3657,
+     "endMs": 4645
+    }
+   ],
+   "from": 390,
+   "dur": 142
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "tile": "햇빛 재채기",
+   "key": "광반사 재채기",
+   "fromSec": 17.737,
+   "durSec": 3.961,
+   "words": [
+    {
+     "text": "햇빛",
+     "startMs": -124,
+     "endMs": 350
+    },
+    {
+     "text": "보면",
+     "startMs": 363,
+     "endMs": 725
+    },
+    {
+     "text": "나오는",
+     "startMs": 738,
+     "endMs": 1175
+    },
+    {
+     "text": "재채기",
+     "startMs": 1188,
+     "endMs": 2025
+    },
+    {
+     "text": "집안",
+     "startMs": 2125,
+     "endMs": 2600
+    },
+    {
+     "text": "내력일",
+     "startMs": 2613,
+     "endMs": 2975
+    },
+    {
+     "text": "수",
+     "startMs": 2988,
+     "endMs": 3100
+    },
+    {
+     "text": "있어요",
+     "startMs": 3113,
+     "endMs": 4038
+    }
+   ],
+   "from": 532,
+   "dur": 119
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "tile": "아침형·저녁형",
+   "key": "생체시계 유전자",
+   "fromSec": 21.699,
+   "durSec": 3.497,
+   "words": [
+    {
+     "text": "아침형",
+     "startMs": -129,
+     "endMs": 807
+    },
+    {
+     "text": "저녁형도",
+     "startMs": 932,
+     "endMs": 1807
+    },
+    {
+     "text": "유전자가",
+     "startMs": 1820,
+     "endMs": 2395
+    },
+    {
+     "text": "한몫하고요",
+     "startMs": 2407,
+     "endMs": 3495
+    }
+   ],
+   "from": 651,
+   "dur": 105
+  },
+  {
+   "kind": "item",
+   "id": 6,
+   "tile": "쓴맛 예민",
+   "key": "TAS2R38",
+   "fromSec": 25.195,
+   "durSec": 2.41,
+   "words": [
+    {
+     "text": "쓴맛에",
+     "startMs": -150,
+     "endMs": 562
+    },
+    {
+     "text": "예민한",
+     "startMs": 574,
+     "endMs": 962
+    },
+    {
+     "text": "혀도",
+     "startMs": 974,
+     "endMs": 1262
+    },
+    {
+     "text": "물려받아요",
+     "startMs": 1274,
+     "endMs": 2449
+    }
+   ],
+   "from": 756,
+   "dur": 72
+  },
+  {
+   "kind": "item",
+   "id": 7,
+   "tile": "곱슬머리",
+   "key": "모발 유전자",
+   "fromSec": 27.606,
+   "durSec": 1.996,
+   "words": [
+    {
+     "text": "곱슬머리도",
+     "startMs": -157,
+     "endMs": 792
+    },
+    {
+     "text": "유전이",
+     "startMs": 805,
+     "endMs": 1217
+    },
+    {
+     "text": "커요",
+     "startMs": 1230,
+     "endMs": 2042
+    }
+   ],
+   "from": 828,
+   "dur": 60
+  },
+  {
+   "kind": "item",
+   "id": 8,
+   "tile": "키",
+   "key": "유전 영향 약 80%",
+   "fromSec": 29.601,
+   "durSec": 2.727,
+   "words": [
+    {
+     "text": "키는",
+     "startMs": -166,
+     "endMs": 445
+    },
+    {
+     "text": "유전",
+     "startMs": 458,
+     "endMs": 770
+    },
+    {
+     "text": "영향이",
+     "startMs": 783,
+     "endMs": 1258
+    },
+    {
+     "text": "약",
+     "startMs": 1270,
+     "endMs": 1420
+    },
+    {
+     "text": "80퍼센트",
+     "startMs": 1433,
+     "endMs": 2620
+    }
+   ],
+   "from": 888,
+   "dur": 82
+  },
+  {
+   "kind": "item",
+   "id": 9,
+   "tile": "혈액형",
+   "key": "A · B · O",
+   "fromSec": 32.328,
+   "durSec": 3.16,
+   "words": [
+    {
+     "text": "혈액형은",
+     "startMs": -155,
+     "endMs": 707
+    },
+    {
+     "text": "완전히",
+     "startMs": 719,
+     "endMs": 1144
+    },
+    {
+     "text": "부모님",
+     "startMs": 1157,
+     "endMs": 1657
+    },
+    {
+     "text": "유전자로",
+     "startMs": 1669,
+     "endMs": 2182
+    },
+    {
+     "text": "정해져요",
+     "startMs": 2194,
+     "endMs": 3207
+    }
+   ],
+   "from": 970,
+   "dur": 95
+  },
+  {
+   "kind": "twist",
+   "fromSec": 35.488,
+   "durSec": 7.769,
+   "words": [
+    {
+     "text": "근데",
+     "startMs": -132,
+     "endMs": 355
+    },
+    {
+     "text": "혀",
+     "startMs": 367,
+     "endMs": 567
+    },
+    {
+     "text": "말기",
+     "startMs": 580,
+     "endMs": 1380
+    },
+    {
+     "text": "유전이라고",
+     "startMs": 1492,
+     "endMs": 2255
+    },
+    {
+     "text": "배웠죠",
+     "startMs": 2267,
+     "endMs": 3167
+    },
+    {
+     "text": "사실",
+     "startMs": 3250,
+     "endMs": 3900
+    },
+    {
+     "text": "일란성",
+     "startMs": 3913,
+     "endMs": 4363
+    },
+    {
+     "text": "쌍둥이도",
+     "startMs": 4375,
+     "endMs": 4913
+    },
+    {
+     "text": "달라서",
+     "startMs": 4925,
+     "endMs": 5763
+    },
+    {
+     "text": "유전",
+     "startMs": 5875,
+     "endMs": 6400
+    },
+    {
+     "text": "공식이",
+     "startMs": 6413,
+     "endMs": 6888
+    },
+    {
+     "text": "아니래요",
+     "startMs": 6900,
+     "endMs": 7788
+    }
+   ],
+   "revealSec": 3.475,
+   "from": 1065,
+   "dur": 233
+  },
+  {
+   "kind": "cta",
+   "fromSec": 43.257,
+   "durSec": 4.774,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -166,
+     "endMs": 595
+    },
+    {
+     "text": "몇",
+     "startMs": 608,
+     "endMs": 808
+    },
+    {
+     "text": "개예요",
+     "startMs": 820,
+     "endMs": 1633
+    },
+    {
+     "text": "댓글로",
+     "startMs": 2545,
+     "endMs": 3170
+    },
+    {
+     "text": "숫자만",
+     "startMs": 3183,
+     "endMs": 3658
+    },
+    {
+     "text": "남겨",
+     "startMs": 3670,
+     "endMs": 3970
+    },
+    {
+     "text": "주세요",
+     "startMs": 3983,
+     "endMs": 4770
+    }
+   ],
+   "from": 1298,
+   "dur": 161
+  }
+ ]
+}

@@ -52,7 +52,7 @@ export const Header: React.FC<{ series: string }> = ({ series }) => (
 );
 
 export const Blueprint: React.FC = () => (
-  <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+  <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
     <defs>
       <pattern id="g1" width={40} height={40} patternUnits="userSpaceOnUse">
         <path d="M40 0H0V40" fill="none" stroke={C.grid} strokeWidth={1} opacity={0.6} />
@@ -65,10 +65,10 @@ export const Blueprint: React.FC = () => (
         <stop offset="100%" stopColor="#000" stopOpacity={0.55} />
       </radialGradient>
     </defs>
-    <rect width={1080} height={1920} fill={C.navy} />
-    <rect width={1080} height={1920} fill="url(#g1)" />
-    <rect width={1080} height={1920} fill="url(#g2)" />
-    <rect width={1080} height={1920} fill="url(#vignette)" />
+    <rect width="100%" height="100%" fill={C.navy} />
+    <rect width="100%" height="100%" fill="url(#g1)" />
+    <rect width="100%" height="100%" fill="url(#g2)" />
+    <rect width="100%" height="100%" fill="url(#vignette)" />
   </svg>
 );
 

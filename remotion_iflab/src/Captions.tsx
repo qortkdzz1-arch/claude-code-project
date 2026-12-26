@@ -8,8 +8,18 @@ export const Captions: React.FC<{ words: Word[]; y?: number }> = ({ words, y = 9
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const ms = (frame / fps) * 1000;
+  // 2-3 words per chunk, but never more than ~11 characters so a chunk stays on one line
   const chunks: Word[][] = [];
-  for (let i = 0; i < words.length; i += 3) chunks.push(words.slice(i, i + 3));
+  let cur: Word[] = [];
+  for (const w of words) {
+    const len = cur.reduce((n, x) => n + x.text.length + 1, 0) + w.text.length;
+    if (cur.length && (cur.length >= 3 || len > 11)) {
+      chunks.push(cur);
+      cur = [];
+    }
+    cur.push(w);
+  }
+  if (cur.length) chunks.push(cur);
   const current = chunks.findLast((c) => c[0].startMs <= ms + 50) ?? chunks[0];
   const chunkStart = (current[0].startMs / 1000) * fps;
   return (

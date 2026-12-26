@@ -1,15 +1,16 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { Hook } from "./Hook";
+import { Genes9 } from "./genes9/Genes9";
+import { Genes9Thumb } from "./genes9/Thumb";
+import genes9 from "../public/genes9/timeline.json";
 
 export const RemotionRoot = () => {
   return (
-    <Composition
-      id="HookDemo"
-      component={Hook}
-      durationInFrames={192}
-      fps={30}
-      width={1080}
-      height={1920}
-    />
+    <>
+      <Composition id="HookDemo" component={Hook} durationInFrames={192} fps={30} width={1080} height={1920} />
+      <Composition id="Genes9" component={Genes9} durationInFrames={genes9.durationInFrames} fps={30} width={1080} height={1920} />
+      <Still id="Genes9ThumbV" component={Genes9Thumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
+      <Still id="Genes9ThumbH" component={Genes9Thumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
+    </>
   );
 };
