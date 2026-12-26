@@ -9,6 +9,9 @@ import ice from "../public/ice/timeline.json";
 import { Liberty } from "./liberty/Liberty";
 import { LibertyThumb } from "./liberty/Thumb";
 import liberty from "../public/liberty/timeline.json";
+import { Eiffel } from "./eiffel/Eiffel";
+import { EiffelThumb } from "./eiffel/Thumb";
+import eiffel from "../public/eiffel/timeline.json";
 
 export const RemotionRoot = () => {
   return (
@@ -23,6 +26,9 @@ export const RemotionRoot = () => {
       <Composition id="Liberty" component={Liberty} durationInFrames={liberty.durationInFrames} fps={30} width={1080} height={1920} />
       <Still id="LibertyThumbV" component={LibertyThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="LibertyThumbH" component={LibertyThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
+      <Composition id="Eiffel" component={Eiffel} durationInFrames={eiffel.durationInFrames} fps={30} width={1080} height={1920} />
+      <Still id="EiffelThumbV" component={EiffelThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
+      <Still id="EiffelThumbH" component={EiffelThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
     </>
   );
 };

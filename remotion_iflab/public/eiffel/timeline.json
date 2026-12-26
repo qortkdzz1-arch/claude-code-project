@@ -1,0 +1,399 @@
+{
+ "fps": 30,
+ "durationInFrames": 1179,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 에펠탑이 여름마다 키가 큰다면",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 7.852,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -189,
+     "endMs": 373
+    },
+    {
+     "text": "에펠탑이",
+     "startMs": 385,
+     "endMs": 1385
+    },
+    {
+     "text": "여름마다",
+     "startMs": 1510,
+     "endMs": 2223
+    },
+    {
+     "text": "키가",
+     "startMs": 2235,
+     "endMs": 2535
+    },
+    {
+     "text": "큰다면",
+     "startMs": 2548,
+     "endMs": 3110
+    },
+    {
+     "text": "어떨까요",
+     "startMs": 3123,
+     "endMs": 4223
+    },
+    {
+     "text": "말도",
+     "startMs": 3818,
+     "endMs": 4430
+    },
+    {
+     "text": "안",
+     "startMs": 4443,
+     "endMs": 4605
+    },
+    {
+     "text": "되는",
+     "startMs": 4618,
+     "endMs": 4855
+    },
+    {
+     "text": "것",
+     "startMs": 4868,
+     "endMs": 5005
+    },
+    {
+     "text": "같지만",
+     "startMs": 5018,
+     "endMs": 5680
+    },
+    {
+     "text": "끝까지",
+     "startMs": 5818,
+     "endMs": 6430
+    },
+    {
+     "text": "보시면",
+     "startMs": 6443,
+     "endMs": 6980
+    },
+    {
+     "text": "다릅니다",
+     "startMs": 6993,
+     "endMs": 7830
+    }
+   ],
+   "from": 0,
+   "dur": 236
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "철 7,300톤",
+   "fromSec": 7.852,
+   "durSec": 3.277,
+   "words": [
+    {
+     "text": "에펠탑은",
+     "startMs": -189,
+     "endMs": 722
+    },
+    {
+     "text": "철",
+     "startMs": 735,
+     "endMs": 1060
+    },
+    {
+     "text": "7,300톤으로",
+     "startMs": 1072,
+     "endMs": 2072
+    },
+    {
+     "text": "만든",
+     "startMs": 2085,
+     "endMs": 2447
+    },
+    {
+     "text": "탑입니다",
+     "startMs": 2460,
+     "endMs": 3285
+    }
+   ],
+   "from": 236,
+   "dur": 98
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "뜨거우면 늘어나는 철",
+   "fromSec": 11.13,
+   "durSec": 3.704,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -202,
+     "endMs": 397
+    },
+    {
+     "text": "철은",
+     "startMs": 410,
+     "endMs": 722
+    },
+    {
+     "text": "뜨거워지면",
+     "startMs": 735,
+     "endMs": 1647
+    },
+    {
+     "text": "아주",
+     "startMs": 1747,
+     "endMs": 2135
+    },
+    {
+     "text": "조금씩",
+     "startMs": 2147,
+     "endMs": 2685
+    },
+    {
+     "text": "늘어나거든요",
+     "startMs": 2697,
+     "endMs": 3747
+    }
+   ],
+   "from": 334,
+   "dur": 111
+  },
+  {
+   "kind": "twist",
+   "fromSec": 14.833,
+   "durSec": 5.089,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -192,
+     "endMs": 357
+    },
+    {
+     "text": "한여름의",
+     "startMs": 370,
+     "endMs": 907
+    },
+    {
+     "text": "에펠탑은",
+     "startMs": 920,
+     "endMs": 1807
+    },
+    {
+     "text": "실제로",
+     "startMs": 1934,
+     "endMs": 2609
+    },
+    {
+     "text": "최대",
+     "startMs": 2621,
+     "endMs": 2984
+    },
+    {
+     "text": "15센티미터",
+     "startMs": 2996,
+     "endMs": 3934
+    },
+    {
+     "text": "더",
+     "startMs": 3946,
+     "endMs": 4209
+    },
+    {
+     "text": "커집니다",
+     "startMs": 4221,
+     "endMs": 5084
+    }
+   ],
+   "revealSec": 2.144,
+   "from": 445,
+   "dur": 153
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "겨울엔 다시 원래대로",
+   "fromSec": 19.922,
+   "durSec": 3.191,
+   "words": [
+    {
+     "text": "겨울이",
+     "startMs": -227,
+     "endMs": 397
+    },
+    {
+     "text": "오면",
+     "startMs": 410,
+     "endMs": 972
+    },
+    {
+     "text": "다시",
+     "startMs": 1097,
+     "endMs": 1572
+    },
+    {
+     "text": "원래",
+     "startMs": 1585,
+     "endMs": 1922
+    },
+    {
+     "text": "키로",
+     "startMs": 1935,
+     "endMs": 2235
+    },
+    {
+     "text": "줄어듭니다",
+     "startMs": 2247,
+     "endMs": 3210
+    }
+   ],
+   "from": 598,
+   "dur": 95
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "꼭대기 최대 18cm 이동",
+   "fromSec": 23.113,
+   "durSec": 4.871,
+   "words": [
+    {
+     "text": "게다가",
+     "startMs": -192,
+     "endMs": 357
+    },
+    {
+     "text": "햇볕",
+     "startMs": 370,
+     "endMs": 720
+    },
+    {
+     "text": "받은",
+     "startMs": 732,
+     "endMs": 1007
+    },
+    {
+     "text": "쪽만",
+     "startMs": 1020,
+     "endMs": 1407
+    },
+    {
+     "text": "늘어나서",
+     "startMs": 1420,
+     "endMs": 2207
+    },
+    {
+     "text": "꼭대기가",
+     "startMs": 2345,
+     "endMs": 3145
+    },
+    {
+     "text": "해",
+     "startMs": 3157,
+     "endMs": 3345
+    },
+    {
+     "text": "반대편으로",
+     "startMs": 3357,
+     "endMs": 4032
+    },
+    {
+     "text": "기웁니다",
+     "startMs": 4045,
+     "endMs": 4895
+    }
+   ],
+   "from": 693,
+   "dur": 146
+  },
+  {
+   "kind": "cta",
+   "fromSec": 27.983,
+   "durSec": 5.66,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -205,
+     "endMs": 619
+    },
+    {
+     "text": "이",
+     "startMs": 631,
+     "endMs": 769
+    },
+    {
+     "text": "사실",
+     "startMs": 781,
+     "endMs": 1594
+    },
+    {
+     "text": "알고",
+     "startMs": 1694,
+     "endMs": 2106
+    },
+    {
+     "text": "계셨나요",
+     "startMs": 2119,
+     "endMs": 3144
+    },
+    {
+     "text": "댓글로",
+     "startMs": 4044,
+     "endMs": 4681
+    },
+    {
+     "text": "알려",
+     "startMs": 4694,
+     "endMs": 4969
+    },
+    {
+     "text": "주세요",
+     "startMs": 4981,
+     "endMs": 5756
+    }
+   ],
+   "from": 839,
+   "dur": 170
+  },
+  {
+   "kind": "outro",
+   "fromSec": 33.644,
+   "durSec": 5.069,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -198,
+     "endMs": 889
+    },
+    {
+     "text": "구독",
+     "startMs": 901,
+     "endMs": 1639
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1739,
+     "endMs": 2889
+    },
+    {
+     "text": "알림",
+     "startMs": 2964,
+     "endMs": 3414
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3426,
+     "endMs": 4076
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 4089,
+     "endMs": 5189
+    }
+   ],
+   "from": 1009,
+   "dur": 170
+  }
+ ]
+}
