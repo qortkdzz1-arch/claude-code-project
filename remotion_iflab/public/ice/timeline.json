@@ -1,0 +1,446 @@
+{
+ "fps": 30,
+ "durationInFrames": 1205,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "조선시대 사람들은 어떻게 얼음을 먹었을까",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 6.733,
+   "words": [
+    {
+     "text": "냉장고도",
+     "startMs": -134,
+     "endMs": 715
+    },
+    {
+     "text": "없던",
+     "startMs": 727,
+     "endMs": 1052
+    },
+    {
+     "text": "조선시대",
+     "startMs": 1065,
+     "endMs": 2015
+    },
+    {
+     "text": "한여름에",
+     "startMs": 2115,
+     "endMs": 2752
+    },
+    {
+     "text": "얼음을",
+     "startMs": 2765,
+     "endMs": 3177
+    },
+    {
+     "text": "먹었다고요",
+     "startMs": 3190,
+     "endMs": 4240
+    },
+    {
+     "text": "근데",
+     "startMs": 3898,
+     "endMs": 4410
+    },
+    {
+     "text": "그",
+     "startMs": 4423,
+     "endMs": 4610
+    },
+    {
+     "text": "방법이",
+     "startMs": 4623,
+     "endMs": 5073
+    },
+    {
+     "text": "진짜",
+     "startMs": 5085,
+     "endMs": 5498
+    },
+    {
+     "text": "기발하거든요",
+     "startMs": 5510,
+     "endMs": 6635
+    }
+   ],
+   "from": 0,
+   "dur": 202
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "얼음 두께 12cm",
+   "fromSec": 6.733,
+   "durSec": 3.922,
+   "words": [
+    {
+     "text": "한겨울",
+     "startMs": -144,
+     "endMs": 755
+    },
+    {
+     "text": "꽁꽁",
+     "startMs": 830,
+     "endMs": 1392
+    },
+    {
+     "text": "언",
+     "startMs": 1405,
+     "endMs": 1530
+    },
+    {
+     "text": "한강",
+     "startMs": 1542,
+     "endMs": 1955
+    },
+    {
+     "text": "얼음을",
+     "startMs": 1967,
+     "endMs": 2330
+    },
+    {
+     "text": "톱으로",
+     "startMs": 2342,
+     "endMs": 2705
+    },
+    {
+     "text": "잘라",
+     "startMs": 2717,
+     "endMs": 3042
+    },
+    {
+     "text": "냈어요",
+     "startMs": 3055,
+     "endMs": 4005
+    }
+   ],
+   "from": 202,
+   "dur": 118
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "돌로 만든 얼음 창고",
+   "fromSec": 10.655,
+   "durSec": 3.338,
+   "words": [
+    {
+     "text": "그",
+     "startMs": -142,
+     "endMs": 332
+    },
+    {
+     "text": "얼음을",
+     "startMs": 345,
+     "endMs": 732
+    },
+    {
+     "text": "넣은",
+     "startMs": 745,
+     "endMs": 1032
+    },
+    {
+     "text": "곳이",
+     "startMs": 1045,
+     "endMs": 1320
+    },
+    {
+     "text": "바로",
+     "startMs": 1332,
+     "endMs": 1870
+    },
+    {
+     "text": "석빙고예요",
+     "startMs": 2020,
+     "endMs": 3370
+    }
+   ],
+   "from": 320,
+   "dur": 100
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "반지하 + 흙 지붕",
+   "fromSec": 13.993,
+   "durSec": 3.625,
+   "words": [
+    {
+     "text": "반은",
+     "startMs": -154,
+     "endMs": 345
+    },
+    {
+     "text": "땅에",
+     "startMs": 358,
+     "endMs": 633
+    },
+    {
+     "text": "묻고",
+     "startMs": 645,
+     "endMs": 1333
+    },
+    {
+     "text": "위는",
+     "startMs": 1433,
+     "endMs": 1895
+    },
+    {
+     "text": "흙과",
+     "startMs": 1908,
+     "endMs": 2233
+    },
+    {
+     "text": "잔디로",
+     "startMs": 2245,
+     "endMs": 2695
+    },
+    {
+     "text": "덮었죠",
+     "startMs": 2708,
+     "endMs": 3508
+    }
+   ],
+   "from": 420,
+   "dur": 109
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "환기구 + 짚·왕겨",
+   "fromSec": 17.619,
+   "durSec": 4.236,
+   "words": [
+    {
+     "text": "더운",
+     "startMs": -157,
+     "endMs": 342
+    },
+    {
+     "text": "공기는",
+     "startMs": 355,
+     "endMs": 817
+    },
+    {
+     "text": "천장으로",
+     "startMs": 830,
+     "endMs": 1342
+    },
+    {
+     "text": "빠지고",
+     "startMs": 1355,
+     "endMs": 2042
+    },
+    {
+     "text": "얼음은",
+     "startMs": 2155,
+     "endMs": 2680
+    },
+    {
+     "text": "짚으로",
+     "startMs": 2692,
+     "endMs": 3105
+    },
+    {
+     "text": "감쌌어요",
+     "startMs": 3117,
+     "endMs": 4305
+    }
+   ],
+   "from": 529,
+   "dur": 127
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "key": "반빙: 얼음 나눠주기",
+   "fromSec": 21.855,
+   "durSec": 4.405,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -144,
+     "endMs": 405
+    },
+    {
+     "text": "한여름에도",
+     "startMs": 417,
+     "endMs": 1030
+    },
+    {
+     "text": "안",
+     "startMs": 1042,
+     "endMs": 1167
+    },
+    {
+     "text": "녹았고",
+     "startMs": 1180,
+     "endMs": 1942
+    },
+    {
+     "text": "왕이",
+     "startMs": 2130,
+     "endMs": 2580
+    },
+    {
+     "text": "신하들에게",
+     "startMs": 2592,
+     "endMs": 3205
+    },
+    {
+     "text": "나눠",
+     "startMs": 3217,
+     "endMs": 3492
+    },
+    {
+     "text": "줬대요",
+     "startMs": 3505,
+     "endMs": 4442
+    }
+   ],
+   "from": 656,
+   "dur": 132
+  },
+  {
+   "kind": "twist",
+   "fromSec": 26.259,
+   "durSec": 7.646,
+   "words": [
+    {
+     "text": "근데",
+     "startMs": -144,
+     "endMs": 442
+    },
+    {
+     "text": "이",
+     "startMs": 455,
+     "endMs": 630
+    },
+    {
+     "text": "창고",
+     "startMs": 642,
+     "endMs": 1005
+    },
+    {
+     "text": "이름",
+     "startMs": 1017,
+     "endMs": 1542
+    },
+    {
+     "text": "지금도",
+     "startMs": 1642,
+     "endMs": 2280
+    },
+    {
+     "text": "매일",
+     "startMs": 2292,
+     "endMs": 2592
+    },
+    {
+     "text": "쓰이고",
+     "startMs": 2605,
+     "endMs": 2930
+    },
+    {
+     "text": "있어요",
+     "startMs": 2942,
+     "endMs": 3892
+    },
+    {
+     "text": "서울",
+     "startMs": 3804,
+     "endMs": 4366
+    },
+    {
+     "text": "서빙고동",
+     "startMs": 4379,
+     "endMs": 5266
+    },
+    {
+     "text": "바로",
+     "startMs": 5379,
+     "endMs": 5841
+    },
+    {
+     "text": "그",
+     "startMs": 5854,
+     "endMs": 6129
+    },
+    {
+     "text": "얼음",
+     "startMs": 6141,
+     "endMs": 6454
+    },
+    {
+     "text": "창고",
+     "startMs": 6466,
+     "endMs": 6754
+    },
+    {
+     "text": "자리예요",
+     "startMs": 6766,
+     "endMs": 7641
+    }
+   ],
+   "revealSec": 4.066,
+   "from": 788,
+   "dur": 229
+  },
+  {
+   "kind": "cta",
+   "fromSec": 33.905,
+   "durSec": 5.658,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -145,
+     "endMs": 454
+    },
+    {
+     "text": "동네",
+     "startMs": 466,
+     "endMs": 791
+    },
+    {
+     "text": "이름엔",
+     "startMs": 804,
+     "endMs": 1241
+    },
+    {
+     "text": "어떤",
+     "startMs": 1254,
+     "endMs": 1591
+    },
+    {
+     "text": "비밀이",
+     "startMs": 1604,
+     "endMs": 1991
+    },
+    {
+     "text": "있을까요",
+     "startMs": 2004,
+     "endMs": 3016
+    },
+    {
+     "text": "댓글로",
+     "startMs": 3941,
+     "endMs": 4579
+    },
+    {
+     "text": "알려",
+     "startMs": 4591,
+     "endMs": 4866
+    },
+    {
+     "text": "주세요",
+     "startMs": 4879,
+     "endMs": 5654
+    }
+   ],
+   "from": 1017,
+   "dur": 188
+  }
+ ]
+}

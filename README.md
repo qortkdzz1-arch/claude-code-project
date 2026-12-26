@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_ice/`: 냉장고 없던 조선, 한여름에 얼음을? (석빙고, Remotion, 40초)
+  - `조선_얼음_석빙고_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/ice/`
 - `shorts_yisunsin/`: 이순신 · 12척의 기적 쇼츠
   - `이순신_12척_쇼츠_최종.mp4`: 업로드용 재편집본 (40초)
   - `이순신_12척_동기부여_쇼츠.mp4`: 첫 버전 (59초)
