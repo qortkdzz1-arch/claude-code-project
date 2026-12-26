@@ -4,11 +4,18 @@
 
 ## 구성
 - `.claude/skills/iflab-shorts/SKILL.md`: 채널 분석과 쇼츠 제작 공식 (Claude Code 프로젝트 스킬)
+- `.claude/skills/my-voice/SKILL.md`: 내 목소리(복제)로 내레이션. 샘플 `voice/me/reference.wav`는 git에 올리지 않음. 엔진 `tools/myvoice_tts.py`, 쇼츠는 `prep_short.py ... me`
 - `.claude/skills/remotion-*`: Remotion 공식 에이전트 스킬 14종 ([remotion-dev/skills](https://github.com/remotion-dev/skills), v4.0.551)
 - `remotion_iflab/`: Remotion 렌더링 템플릿 (브랜드 헤더, 단어별 자막, 테두리 글자, 캐피털 게이트 훅 데모). 실행: `npm install && npx remotion studio` 또는 `npx remotion render HookDemo out/hook_demo.mp4`
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_eiffel/`: 만약 에펠탑이 여름마다 키가 큰다면? (만약에 2편, 밝은 배경, InJoon, 39.4초)
+  - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/eiffel/`
+- `shorts_liberty/`: 만약 자유의 여신상이 구릿빛이었다면? (만약에 시리즈 1편, 밝은 배경, InJoon, 40.8초)
+  - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/liberty/`
+- `shorts_ice/`: 냉장고 없던 조선, 한여름에 얼음을? (석빙고, Remotion, 40초)
+  - `조선_얼음_석빙고_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/ice/`
 - `shorts_yisunsin/`: 이순신 · 12척의 기적 쇼츠
   - `이순신_12척_쇼츠_최종.mp4`: 업로드용 재편집본 (40초)
   - `이순신_12척_동기부여_쇼츠.mp4`: 첫 버전 (59초)
