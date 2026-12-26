@@ -1,0 +1,464 @@
+{
+ "fps": 30,
+ "durationInFrames": 1175,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 피라미드를 반으로 자르면",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 6.673,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -182,
+     "endMs": 317
+    },
+    {
+     "text": "피라미드를",
+     "startMs": 328,
+     "endMs": 896
+    },
+    {
+     "text": "반으로",
+     "startMs": 907,
+     "endMs": 1226
+    },
+    {
+     "text": "자르면",
+     "startMs": 1237,
+     "endMs": 1851
+    },
+    {
+     "text": "안에는",
+     "startMs": 1942,
+     "endMs": 2487
+    },
+    {
+     "text": "뭐가",
+     "startMs": 2498,
+     "endMs": 2760
+    },
+    {
+     "text": "있을까요",
+     "startMs": 2771,
+     "endMs": 3703
+    },
+    {
+     "text": "다들",
+     "startMs": 3336,
+     "endMs": 3825
+    },
+    {
+     "text": "방이",
+     "startMs": 3836,
+     "endMs": 4075
+    },
+    {
+     "text": "가득할",
+     "startMs": 4086,
+     "endMs": 4507
+    },
+    {
+     "text": "거라",
+     "startMs": 4518,
+     "endMs": 4757
+    },
+    {
+     "text": "생각하지만",
+     "startMs": 4768,
+     "endMs": 5643
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 5768,
+     "endMs": 6711
+    }
+   ],
+   "from": 0,
+   "dur": 200
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "돌 약 230만 개",
+   "fromSec": 6.673,
+   "durSec": 3.877,
+   "words": [
+    {
+     "text": "쿠푸왕의",
+     "startMs": -193,
+     "endMs": 465
+    },
+    {
+     "text": "대피라미드는",
+     "startMs": 476,
+     "endMs": 1363
+    },
+    {
+     "text": "돌",
+     "startMs": 1476,
+     "endMs": 1885
+    },
+    {
+     "text": "약",
+     "startMs": 1897,
+     "endMs": 2067
+    },
+    {
+     "text": "230만",
+     "startMs": 2079,
+     "endMs": 2783
+    },
+    {
+     "text": "개로",
+     "startMs": 2795,
+     "endMs": 3033
+    },
+    {
+     "text": "쌓았습니다",
+     "startMs": 3045,
+     "endMs": 3920
+    }
+   ],
+   "from": 200,
+   "dur": 116
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "속은 꽉 찬 돌",
+   "fromSec": 10.55,
+   "durSec": 3.375,
+   "words": [
+    {
+     "text": "반으로",
+     "startMs": -202,
+     "endMs": 308
+    },
+    {
+     "text": "잘라",
+     "startMs": 320,
+     "endMs": 615
+    },
+    {
+     "text": "보면",
+     "startMs": 626,
+     "endMs": 1126
+    },
+    {
+     "text": "속은",
+     "startMs": 1251,
+     "endMs": 1649
+    },
+    {
+     "text": "거의",
+     "startMs": 1660,
+     "endMs": 1899
+    },
+    {
+     "text": "전부",
+     "startMs": 1910,
+     "endMs": 2240
+    },
+    {
+     "text": "꽉",
+     "startMs": 2251,
+     "endMs": 2490
+    },
+    {
+     "text": "찬",
+     "startMs": 2501,
+     "endMs": 2695
+    },
+    {
+     "text": "돌입니다",
+     "startMs": 2706,
+     "endMs": 3388
+    }
+   ],
+   "from": 316,
+   "dur": 102
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "방은 단 3개",
+   "fromSec": 13.925,
+   "durSec": 3.565,
+   "words": [
+    {
+     "text": "방이라고는",
+     "startMs": -214,
+     "endMs": 819
+    },
+    {
+     "text": "작은",
+     "startMs": 978,
+     "endMs": 1433
+    },
+    {
+     "text": "방",
+     "startMs": 1444,
+     "endMs": 1615
+    },
+    {
+     "text": "세",
+     "startMs": 1626,
+     "endMs": 1785
+    },
+    {
+     "text": "개와",
+     "startMs": 1797,
+     "endMs": 2047
+    },
+    {
+     "text": "좁은",
+     "startMs": 2058,
+     "endMs": 2399
+    },
+    {
+     "text": "통로뿐이거든요",
+     "startMs": 2410,
+     "endMs": 3535
+    }
+   ],
+   "from": 418,
+   "dur": 107
+  },
+  {
+   "kind": "twist",
+   "fromSec": 17.49,
+   "durSec": 8.556,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -184,
+     "endMs": 371
+    },
+    {
+     "text": "2017년",
+     "startMs": 383,
+     "endMs": 1371
+    },
+    {
+     "text": "우주에서",
+     "startMs": 1485,
+     "endMs": 2110
+    },
+    {
+     "text": "날아오는",
+     "startMs": 2121,
+     "endMs": 2667
+    },
+    {
+     "text": "입자로",
+     "startMs": 2678,
+     "endMs": 3031
+    },
+    {
+     "text": "속을",
+     "startMs": 3042,
+     "endMs": 3337
+    },
+    {
+     "text": "찍어",
+     "startMs": 3349,
+     "endMs": 3553
+    },
+    {
+     "text": "봤더니",
+     "startMs": 3565,
+     "endMs": 4246
+    },
+    {
+     "text": "길이",
+     "startMs": 4331,
+     "endMs": 4808
+    },
+    {
+     "text": "30미터가",
+     "startMs": 4820,
+     "endMs": 5513
+    },
+    {
+     "text": "넘는",
+     "startMs": 5524,
+     "endMs": 6092
+    },
+    {
+     "text": "정체불명의",
+     "startMs": 6195,
+     "endMs": 7058
+    },
+    {
+     "text": "빈",
+     "startMs": 7070,
+     "endMs": 7274
+    },
+    {
+     "text": "공간이",
+     "startMs": 7286,
+     "endMs": 7683
+    },
+    {
+     "text": "나왔습니다",
+     "startMs": 7695,
+     "endMs": 8558
+    }
+   ],
+   "revealSec": 4.578,
+   "from": 525,
+   "dur": 256
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "아직 아무도 못 들어감",
+   "fromSec": 26.047,
+   "durSec": 3.199,
+   "words": [
+    {
+     "text": "이",
+     "startMs": -146,
+     "endMs": 183
+    },
+    {
+     "text": "공간엔",
+     "startMs": 194,
+     "endMs": 830
+    },
+    {
+     "text": "아직",
+     "startMs": 955,
+     "endMs": 1399
+    },
+    {
+     "text": "아무도",
+     "startMs": 1410,
+     "endMs": 1705
+    },
+    {
+     "text": "들어가",
+     "startMs": 1717,
+     "endMs": 2035
+    },
+    {
+     "text": "본",
+     "startMs": 2046,
+     "endMs": 2205
+    },
+    {
+     "text": "적이",
+     "startMs": 2217,
+     "endMs": 2444
+    },
+    {
+     "text": "없습니다",
+     "startMs": 2455,
+     "endMs": 3228
+    }
+   ],
+   "from": 781,
+   "dur": 96
+  },
+  {
+   "kind": "cta",
+   "fromSec": 29.246,
+   "durSec": 4.749,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -184,
+     "endMs": 576
+    },
+    {
+     "text": "이",
+     "startMs": 588,
+     "endMs": 701
+    },
+    {
+     "text": "안에",
+     "startMs": 713,
+     "endMs": 928
+    },
+    {
+     "text": "뭐가",
+     "startMs": 940,
+     "endMs": 1224
+    },
+    {
+     "text": "있을",
+     "startMs": 1235,
+     "endMs": 1497
+    },
+    {
+     "text": "것",
+     "startMs": 1508,
+     "endMs": 1644
+    },
+    {
+     "text": "같나요",
+     "startMs": 1656,
+     "endMs": 2451
+    },
+    {
+     "text": "댓글로",
+     "startMs": 3288,
+     "endMs": 3867
+    },
+    {
+     "text": "알려",
+     "startMs": 3878,
+     "endMs": 4128
+    },
+    {
+     "text": "주세요",
+     "startMs": 4140,
+     "endMs": 4844
+    }
+   ],
+   "from": 877,
+   "dur": 143
+  },
+  {
+   "kind": "outro",
+   "fromSec": 33.994,
+   "durSec": 4.587,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -181,
+     "endMs": 806
+    },
+    {
+     "text": "구독",
+     "startMs": 818,
+     "endMs": 1488
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1579,
+     "endMs": 2625
+    },
+    {
+     "text": "알림",
+     "startMs": 2693,
+     "endMs": 3102
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3113,
+     "endMs": 3704
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 3716,
+     "endMs": 4716
+    }
+   ],
+   "from": 1020,
+   "dur": 155
+  }
+ ]
+}

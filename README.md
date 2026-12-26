@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_pyramid/`: 만약 피라미드를 반으로 자르면? (만약에 3편, 단면 반전, InJoon +10%, 39.2초)
+  - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/pyramid/`
 - `shorts_cheonggye/`: 청계천 물은 저절로 흐를까? (건축 미스터리 1편, 3D 도시 지도 스타일, InJoon +10%, 37.7초)
   - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/cheonggye/`
 - `shorts_eiffel/`: 만약 에펠탑이 여름마다 키가 큰다면? (만약에 2편, 밝은 배경, InJoon, 39.4초)
