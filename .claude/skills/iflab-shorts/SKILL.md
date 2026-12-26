@@ -58,6 +58,18 @@ description: 만약연구소(@iflab2100) 유튜브 쇼츠 기획·대본·편집
 - AI 공개는 "예"로 한다 (합성 내레이션은 유튜브 예시 항목에 해당).
 - 업로드한 뒤 2~3일이 지나면 유튜브 스튜디오에서 "계속 시청 비율"과 "평균 시청 지속률"을 받아 이 스킬의 표(0번)를 갱신한다.
 
+## 7. 렌더링 엔진: Remotion (2026-12-26부터 기본)
+기존 방식(PIL로 한 프레임씩 그려 ffmpeg로 넘김)은 도형이 계단처럼 보이고, 모양을 좌표로 직접 계산하느라 고칠 때마다 시간이 오래 걸렸다. 새 영상은 **Remotion**(React로 영상을 만드는 도구)으로 만든다.
+- 작업 폴더: `remotion_iflab/`. 브랜드 헤더, 설계도 배경, 단어별 자막(`Captions`), 테두리 글자(`Stroked`)가 들어 있다. 예시는 `src/Hook.tsx`(캐피털 게이트 훅 장면).
+- 코드를 쓰기 전에 `remotion-best-practices` 스킬을 불러서 규칙을 따른다. 애니메이션은 `useCurrentFrame()`과 `interpolate()`/`Easing.spring()`으로만 만든다. CSS transition은 렌더링에 안 나온다.
+- 내레이션: edge-tts로 장면별 mp3와 WordBoundary 시간을 만들고, `public/`에 `{text,startMs,endMs}` 배열 JSON으로 넣는다. 자막은 `Captions`가 3단어씩 끊고, 읽는 단어를 노랗게 칠한다.
+- 그림은 SVG로 그린다(패턴, 그라데이션, clipPath). 글자 테두리는 `Stroked`를 쓴다. Chromium은 HTML 글자의 `paint-order`를 무시해서, `WebkitTextStroke`만 쓰면 테두리가 글자를 파먹는다.
+- 이모지는 렌더링 브라우저에서 깨진다. 시리즈 태그에 이모지를 넣지 않는다.
+- 렌더링: `cd remotion_iflab && npm install && npx remotion render <컴포지션> out/x.mp4 --concurrency=100%`. 그다음 음량을 맞춘다: `ffmpeg -i out/x.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5 final.mp4`.
+- 클라우드 환경에서 필요한 것: 허용 주소에 `remotion.media`(Remotion 전용 렌더링 브라우저 다운로드). `NODE_USE_ENV_PROXY=1`, `NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`를 설정한다.
+- 속도: 4코어에서 6.4초 장면을 렌더링하는 데 약 14초 걸린다. 빨라서가 아니라 **품질**과 **고치기 쉬움** 때문에 쓴다. Studio(`npx remotion studio`)로 미리보며 고칠 수 있다.
+- 라이선스: 개인이나 3명 이하 팀은 무료다 (`remotion-license` 스킬).
+
 ## 6. 납품 체크리스트
 - [ ] 주제가 1번의 네 칸 중 하나이고, 체크 두 개를 통과했는가
 - [ ] 훅에서 답을 숨겼고, 반전이 내용으로 되어 있는가

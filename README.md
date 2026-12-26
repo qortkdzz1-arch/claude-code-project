@@ -4,6 +4,8 @@
 
 ## 구성
 - `.claude/skills/iflab-shorts/SKILL.md`: 채널 분석과 쇼츠 제작 공식 (Claude Code 프로젝트 스킬)
+- `.claude/skills/remotion-*`: Remotion 공식 에이전트 스킬 14종 ([remotion-dev/skills](https://github.com/remotion-dev/skills), v4.0.551)
+- `remotion_iflab/`: Remotion 렌더링 템플릿 (브랜드 헤더, 단어별 자막, 테두리 글자, 캐피털 게이트 훅 데모). 실행: `npm install && npx remotion studio` 또는 `npx remotion render HookDemo out/hook_demo.mp4`
 - `shorts_yisunsin/`: 이순신 · 12척의 기적 쇼츠
   - `이순신_12척_쇼츠_최종.mp4`: 업로드용 재편집본 (40초)
   - `이순신_12척_동기부여_쇼츠.mp4`: 첫 버전 (59초)
