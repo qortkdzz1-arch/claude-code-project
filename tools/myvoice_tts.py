@@ -10,6 +10,7 @@ CLI test:  python3 tools/myvoice_tts.py "테스트 문장입니다." /tmp/test.w
 Reference voice: voice/me/reference.wav (gitignored; see .claude/skills/my-voice/SKILL.md)
 """
 import os, sys
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # xet CDN hosts are not on the allowlist
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -44,17 +45,26 @@ def _align(script_text, asr_words):
         out.append([float(np.interp(a, pts_c, pts_t)), float(np.interp(b, pts_c, pts_t)), t])
     return out
 
+def _pcm16k(path):
+    """Decode with ffmpeg (avoids PyAV version mismatches inside faster-whisper)."""
+    import subprocess
+    raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"])
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
 def synth(text, out_wav):
     import torchaudio as ta
     tts, asr = _models()
     wav = tts.generate(text, language_id="ko", audio_prompt_path=REF,
                        exaggeration=EXAGGERATION, cfg_weight=CFG)
     ta.save(out_wav, wav, tts.sr)
-    segs, _ = asr.transcribe(out_wav, language="ko", word_timestamps=True)
+    segs, _ = asr.transcribe(_pcm16k(out_wav), language="ko", word_timestamps=True)
     asr_words = [[w.start, w.end, w.word.strip()] for s in segs for w in s.words if w.word.strip()]
     if not asr_words:
         dur = wav.shape[-1] / tts.sr
         asr_words = [[0.0, dur, text]]
+    # the model often adds 1-3 s of breath/noise after the sentence: cut just after the last word
+    end = min(wav.shape[-1], int((asr_words[-1][1] + 0.18) * tts.sr))
+    ta.save(out_wav, wav[..., :end], tts.sr)
     return _align(text, asr_words)
 
 if __name__ == "__main__":
