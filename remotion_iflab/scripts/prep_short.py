@@ -15,7 +15,7 @@ LEAD, TAIL, SEG_GAP, REVEAL_PAUSE = [float(x) for x in os.environ.get("PACING", 
 script = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]; os.makedirs(OUT, exist_ok=True)
 VOICE = sys.argv[3] if len(sys.argv) > 3 else random.choice(["ko-KR-InJoonNeural", "ko-KR-SunHiNeural"])
-RATE = "+0%"
+RATE = os.environ.get("TTS_RATE", "+0%")
 
 async def tts(text, mp3):
     c = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))

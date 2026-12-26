@@ -44,7 +44,7 @@ export const Outro: React.FC<{ words: Word[] }> = ({ words }) => {
       </div>
       {btn(tSub, "#3a3a3a", C.red, "#ccc", "#fff", pressed(tSub) ? "구독중" : "구독", null, 110, 600, 400)}
       {btn(tLike, C.cyan, C.white, "#fff", C.navy, "좋아요", thumb(pressed(tLike)), 540, 600, 400)}
-      {btn(tBell, C.yellow, "rgba(255,255,255,0.12)", C.navy, C.white, "알림 설정", bell(pressed(tBell)), 270, 790, 480)}
+      {btn(tBell, C.yellow, "rgba(14,27,52,0.78)", C.navy, C.white, "알림 설정", bell(pressed(tBell)), 270, 790, 480)}
       {/* cursor */}
       <svg width={70} height={90} viewBox="0 0 14 18" style={{ position: "absolute", left: cx, top: cy, opacity: sp(f, 6) }}>
         <path d="M1 1 L1 15 L4.5 11.5 L7 17 L9 16 L6.5 10.5 L11.5 10.5Z" fill="#fff" stroke="#000" strokeWidth={1.2} strokeLinejoin="round" />
