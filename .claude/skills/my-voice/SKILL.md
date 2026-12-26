@@ -28,7 +28,12 @@ description: 채널 주인(사용자) 본인 목소리로 영상 내레이션 �
 
 ## 2. 내레이션 만들기
 - 함수: `tools/myvoice_tts.py`의 `synth(text, out_wav)` → `[[start, end, word], ...]`. edge-tts의 WordBoundary 자리를 그대로 대신한다 (자막 타이밍은 faster-whisper로 잡아 대본 단어에 맞춤).
-- Remotion 쇼츠: `python3 scripts/prep_short.py <script.json> public/<name> me` — 세 번째 인자 `me`가 내 목소리.
+- Remotion 쇼츠 (자연스러운 버전, 기본): 먼저 문장마다 3번 만들어 제일 좋은 것을 고른다.
+  `python3 tools/myvoice_fill.py <script.json> voice/me/<build> --takes 3 --tempo 1.1 --keys 석빙고=석삥고 서빙고`
+  → `<build>`를 `public/<name>/`에 복사 → `PACING=0.06,0.12,0.1,0.45 python3 scripts/prep_short.py <script.json> public/<name> me`
+  - 훅·반전은 감정을 더 넣고(0.65) 설명은 차분하게(0.5), 10% 빠르게(음높이 그대로), 문장 사이 공백을 줄인다.
+  - 2026-12-26 석빙고 쇼츠: 5.9→6.7음절/초, 문장 사이 공백 5.4→4.4초, 37.8→36.6초. 사용자가 "자연스럽다"고 한 방향.
+- 빠른 버전: `python3 scripts/prep_short.py <script.json> public/<name> me` — 한 번씩만 만든다.
 - CPU에서 문장 하나에 수십 초 걸린다. 장면별로 캐시되니(`tts_cache.json`) 바뀐 문장만 다시 만든다.
 - 느낌 조절: `MYVOICE_EXAGGERATION`(감정, 기본 0.5, 훅은 0.6~0.7), `MYVOICE_CFG`(낮추면 차분·느림, 수면 영상은 0.3).
 
