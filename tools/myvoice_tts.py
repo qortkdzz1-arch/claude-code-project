@@ -51,11 +51,12 @@ def _pcm16k(path):
     raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"])
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 
-def synth(text, out_wav):
+def synth(text, out_wav, exaggeration=None, cfg=None):
     import torchaudio as ta
     tts, asr = _models()
     wav = tts.generate(text, language_id="ko", audio_prompt_path=REF,
-                       exaggeration=EXAGGERATION, cfg_weight=CFG)
+                       exaggeration=EXAGGERATION if exaggeration is None else exaggeration,
+                       cfg_weight=CFG if cfg is None else cfg)
     ta.save(out_wav, wav, tts.sr)
     segs, _ = asr.transcribe(_pcm16k(out_wav), language="ko", word_timestamps=True)
     asr_words = [[w.start, w.end, w.word.strip()] for s in segs for w in s.words if w.word.strip()]

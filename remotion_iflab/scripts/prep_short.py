@@ -9,7 +9,8 @@ import numpy as np
 import edge_tts
 
 SR, FPS = 44100, 30
-LEAD, TAIL, SEG_GAP, REVEAL_PAUSE = 0.12, 0.22, 0.18, 0.5
+# Tight, like popular info Shorts: little air between sentences, one real pause before the twist
+LEAD, TAIL, SEG_GAP, REVEAL_PAUSE = [float(x) for x in os.environ.get("PACING", "0.12,0.22,0.18,0.5").split(",")]
 
 script = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]; os.makedirs(OUT, exist_ok=True)
