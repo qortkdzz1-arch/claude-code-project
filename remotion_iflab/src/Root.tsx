@@ -6,6 +6,9 @@ import genes9 from "../public/genes9/timeline.json";
 import { Ice } from "./ice/Ice";
 import { IceThumb } from "./ice/Thumb";
 import ice from "../public/ice/timeline.json";
+import { Liberty } from "./liberty/Liberty";
+import { LibertyThumb } from "./liberty/Thumb";
+import liberty from "../public/liberty/timeline.json";
 
 export const RemotionRoot = () => {
   return (
@@ -17,6 +20,9 @@ export const RemotionRoot = () => {
       <Composition id="Ice" component={Ice} durationInFrames={ice.durationInFrames} fps={30} width={1080} height={1920} />
       <Still id="IceThumbV" component={IceThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="IceThumbH" component={IceThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
+      <Composition id="Liberty" component={Liberty} durationInFrames={liberty.durationInFrames} fps={30} width={1080} height={1920} />
+      <Still id="LibertyThumbV" component={LibertyThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
+      <Still id="LibertyThumbH" component={LibertyThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
     </>
   );
 };

@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_liberty/`: 만약 자유의 여신상이 구릿빛이었다면? (만약에 시리즈 1편, 밝은 배경, InJoon, 40.8초)
+  - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/liberty/`
 - `shorts_ice/`: 냉장고 없던 조선, 한여름에 얼음을? (석빙고, Remotion, 40초)
   - `조선_얼음_석빙고_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/ice/`
 - `shorts_yisunsin/`: 이순신 · 12척의 기적 쇼츠

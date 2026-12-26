@@ -21,7 +21,7 @@ loadFont({ family: TITLE, url: staticFile("BlackHanSans.ttf") });
 loadFont({ family: BODY, url: staticFile("NotoSansKR.ttf"), weight: "100 900" });
 
 // 만약연구소 header: watermark + series tag, kept below the top status area
-export const Header: React.FC<{ series: string }> = ({ series }) => (
+export const Header: React.FC<{ series: string; light?: boolean }> = ({ series, light }) => (
   <div
     style={{
       position: "absolute",
@@ -45,7 +45,7 @@ export const Header: React.FC<{ series: string }> = ({ series }) => (
     >
       {series}
     </div>
-    <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 34, color: "rgba(240,246,255,0.75)" }}>
+    <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 34, color: light ? "rgba(14,27,52,0.7)" : "rgba(240,246,255,0.75)" }}>
       만약연구소
     </div>
   </div>
@@ -86,4 +86,27 @@ export const Stroked: React.FC<{ children: React.ReactNode; color: string; strok
     </span>
     <span style={{ position: "relative", color }}>{children}</span>
   </span>
+);
+
+// Bright background: soft sky gradient + faint grid (for lighter topics)
+export const LightBg: React.FC = () => (
+  <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#bfe6ff" />
+        <stop offset="55%" stopColor="#eef8ff" />
+        <stop offset="100%" stopColor="#fff4dc" />
+      </linearGradient>
+      <pattern id="lg1" width={60} height={60} patternUnits="userSpaceOnUse">
+        <path d="M60 0H0V60" fill="none" stroke="#8cc4ea" strokeWidth={1.5} opacity={0.35} />
+      </pattern>
+      <radialGradient id="sunGlow" cx="85%" cy="12%" r="45%">
+        <stop offset="0%" stopColor="#fff" stopOpacity={0.9} />
+        <stop offset="100%" stopColor="#fff" stopOpacity={0} />
+      </radialGradient>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#sky)" />
+    <rect width="100%" height="100%" fill="url(#lg1)" />
+    <rect width="100%" height="100%" fill="url(#sunGlow)" />
+  </svg>
 );
