@@ -27,6 +27,15 @@
   - `잠이_오는_우주여행.mp4`, `thumbnail.png`, `유튜브_업로드_가이드.md`
   - 다시 만들기: `python3 tts.py && python3 render.py && python3 audio.py`, 그다음 `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 160k -af loudnorm=I=-18:TP=-2 -shortest out.mp4`, 마지막으로 `python3 thumb.py` (먼저 `ffmpeg -ss 124 -i out.mp4 -frames:v 1 frame_saturn.png`)
 
+## 빠르게 렌더링하기 (CPU 코어 전부 사용)
+`tools/prender.py`는 영상을 여러 구간으로 나눠 코어마다 동시에 렌더링하고, 화질 손실 없이 이어 붙입니다.
+```bash
+python3 tools/prender.py shorts_space_now video.mp4 -- render.py            # 쇼츠: 117초 → 59초
+python3 tools/prender.py sleep_space_1h narrated.mp4 -- render.py narrated  # 1시간 영상 내레이션 구간
+python3 tools/prender.py sleep_space_1h ambient_loop.mp4 -- render.py ambient
+```
+새 렌더러를 만들 때는 `tools/part.py`의 `my_frames()`로 프레임 범위를, `out_name()`으로 출력 파일 이름을 받으면 됩니다. 각 프레임은 앞 프레임에 의존하지 않게 만들어야 합니다.
+
 ## 다시 만들기 (이순신 재편집본)
 필요한 것: Python 3, ffmpeg, `pip install edge-tts pillow numpy`, 폰트 `fonts-nanum`, `fonts-noto-cjk`
 

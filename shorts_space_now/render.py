@@ -37,6 +37,15 @@ MOUNT=mountains()
 WARP=[[rng.uniform(-1,1),rng.uniform(-1,1),rng.uniform(0.05,1)] for _ in range(1400)]
 LABELS=[("시리우스 · 8.6년 전",(250,760)),("북극성 · 약 430년 전",(770,880)),("안드로메다 · 250만 년 전",(420,1090))]
 LPOS=[(250,700),(800,820),(470,1030)]
+KF={}
+def keyed(name,f,step,fn):
+    """Render fn at every step-th frame and blend in between (planets move slowly)."""
+    i0=(f//step)*step; a=(f-i0)/step; out=[]
+    for j in (i0,i0+step):
+        if (name,j) not in KF: KF[(name,j)]=fn(j)
+        out.append(KF[(name,j)])
+    for k in [k for k in KF if k[0]==name and k[1]<i0]: del KF[k]
+    return out[0] if a==0 else Image.blend(out[0],out[1],a)
 def scene(i,f,n):
     s=sc[i]; v=s["vis"]; t=f/FPS; p=f/max(1,n-1)
     fr=bg_frame(i,t)
@@ -53,9 +62,9 @@ def scene(i,f,n):
         glow=np.asarray(Image.fromarray((line*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(6))).astype(np.float32)/255
         fr+= (line[...,None]*np.array([200,220,255])+glow[...,None]*np.array([120,160,255])*2.5)
     img=Image.fromarray(np.clip(fr,0,255).astype(np.uint8)).convert("RGBA")
-    if v=="beam": comp(img,EARTH.render(110,t*0.3),540,1230)
+    if v=="beam": comp(img,keyed((i,'e'),f,3,lambda j:EARTH.render(110,j/FPS*0.3)),540,1230)
     if v=="sun": comp(img,sun_sprite(210,t),540,VY)
-    if v=="galaxy": comp(img,GAL.render(1040,t*0.06),540,VY)
+    if v=="galaxy": comp(img,keyed((i,'g'),f,3,lambda j:GAL.render(1040,j/FPS*0.06)),540,VY)
     if v=="sky":
         img.alpha_composite(MOUNT); d=ImageDraw.Draw(img,"RGBA")
         for k,(txt,_) in enumerate(LABELS):
@@ -70,9 +79,9 @@ def scene(i,f,n):
         if r>12: comp(img,EARTH.render(r,1.2+t*0.25),540,VY)
         else:
             d=ImageDraw.Draw(img,"RGBA"); d.ellipse([540-4,VY-4,540+4,VY+4],fill=(150,190,255,255)); d.ellipse([540-14,VY-14,540+14,VY+14],outline=(150,190,255,120),width=2)
-    if v=="earth_day": comp(img,EARTH.render(350,0.8+t*0.22),540,VY+40)
+    if v=="earth_day": comp(img,keyed((i,'e'),f,3,lambda j:EARTH.render(350,0.8+j/FPS*0.22)),540,VY+40)
     if v=="earth_night":
-        e=EARTH.render(350,2.6+t*0.15,night=True,light=(0.95,-0.15,-0.25))
+        e=keyed((i,'e'),f,3,lambda j:EARTH.render(350,2.6+j/FPS*0.15,night=True,light=(0.95,-0.15,-0.25)))
         d=ImageDraw.Draw(img,"RGBA")
         for k in range(4):
             q=((t*0.35+k/4)%1); rr=370+q*520
@@ -118,36 +127,46 @@ def caption(ch,t):
 HD=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(HD); t="만약연구소 · 우주 철학"; tw=d.textlength(t,font=fB(44))
 d.text(((W-tw)/2,250),t,font=fB(44),fill=(200,210,255,230),stroke_width=2,stroke_fill=(0,0,0,200))
 d.line([(W/2-90,312),(W/2+90,312)],fill=(200,210,255,150),width=2)
-import os
+import os, sys
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','tools')); from part import my_frames, out_name
 PREV=[float(x) for x in os.environ.get("PREVIEW","").split()]
-ff=None if PREV else subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","18","-pix_fmt","yuv420p","video.mp4"],stdin=subprocess.PIPE)
+ff=None if PREV else subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","18","-pix_fmt","yuv420p",out_name("video.mp4")],stdin=subprocess.PIPE)
 starts=np.cumsum([0]+nfr)
-want=None
-if PREV: want={int(x*FPS) for x in PREV}
-prev_last=None
+want={int(x*FPS) for x in PREV} if PREV else set(my_frames(int(starts[-1])))
+BIG={}; CHS={}
+def compose(i,f):
+    """One finished frame of scene i, without the crossfade from the previous scene."""
+    s=sc[i]; n=nfr[i]
+    if i not in BIG: BIG[i]=make_big(s); CHS[i]=chunks(WD[i])
+    big,chs=BIG[i],CHS[i]
+    t=f/FPS; img=scene(i,f,n)
+    z=1+0.03*(f/n)+(0.05*math.exp(-f/4) if s.get("fx") and i>0 else 0)
+    if z>1.001:
+        cw,ch_=W/z,H/z; img=img.resize((W,H),Image.BILINEAR,box=((W-cw)/2,(H-ch_)/2,(W+cw)/2,(H+ch_)/2))
+    sc_=1+0.12*math.exp(-f/3) if i>0 else 1
+    b=big if sc_<1.003 else big.resize((int(W*sc_),int(H*sc_)),Image.BILINEAR).crop((int(W*(sc_-1)/2),int(KY*sc_-KY),int(W*(sc_-1)/2)+W,int(KY*sc_-KY)+H))
+    img.alpha_composite(b)
+    cur=None
+    for c in chs:
+        if t>=c[0][0]-0.05: cur=c
+    if cur: img.alpha_composite(caption(cur,t))
+    img.alpha_composite(HD)
+    out=img.convert("RGB")
+    if s.get("fx") and i>0 and f<6: out=Image.blend(out,Image.new("RGB",(W,H),(255,255,255)),(1-f/6)*0.55)
+    return out
+LAST={}
+def last_of(i):
+    if i not in LAST: LAST[i]=compose(i,nfr[i]-1)
+    return LAST[i]
 for i,s in enumerate(sc):
-    big=make_big(s); chs=chunks(WD[i]); n=nfr[i]
+    n=nfr[i]
     for f in range(n):
-        g=starts[i]+f
-        if want is not None and g not in want: continue
-        t=f/FPS; img=scene(i,f,n)
-        z=1+0.03*(f/n)+(0.05*math.exp(-f/4) if s.get("fx") and i>0 else 0)
-        if z>1.001:
-            cw,ch_=W/z,H/z; img=img.resize((W,H),Image.BILINEAR,box=((W-cw)/2,(H-ch_)/2,(W+cw)/2,(H+ch_)/2))
-        a=1 if i==0 else smooth(f/6)
-        sc_=1+0.12*math.exp(-f/3) if i>0 else 1
-        b=big if sc_<1.003 else big.resize((int(W*sc_),int(H*sc_)),Image.BILINEAR).crop((int(W*(sc_-1)/2),int(KY*sc_-KY),int(W*(sc_-1)/2)+W,int(KY*sc_-KY)+H))
-        img.alpha_composite(b)
-        cur=None
-        for c in chs:
-            if t>=c[0][0]-0.05: cur=c
-        if cur: img.alpha_composite(caption(cur,t))
-        img.alpha_composite(HD)
-        out=img.convert("RGB")
-        if s.get("fx") and i>0 and f<6: out=Image.blend(out,Image.new("RGB",(W,H),(255,255,255)),(1-f/6)*0.55)
-        if prev_last is not None and f<6 and want is None: out=Image.blend(prev_last,out,smooth((f+1)/6))
-        if want is not None: out.save(f"/tmp/claude-0/s/826079660330/scratchpad/ss_{g}.png"); continue
+        g=int(starts[i]+f)
+        if g not in want: continue
+        out=compose(i,f)
+        if i>0 and f<6 and not PREV: out=Image.blend(last_of(i-1),out,smooth((f+1)/6))
+        if f==n-1: LAST[i]=out
+        if PREV: out.save(f"/tmp/claude-0/s/826079660330/scratchpad/ss_{g}.png"); continue
         ff.stdin.write(out.tobytes())
-        if f==n-1: prev_last=out
     print("scene",i,flush=True)
 if ff: ff.stdin.close(); ff.wait()

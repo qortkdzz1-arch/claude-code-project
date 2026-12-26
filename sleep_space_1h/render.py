@@ -2,6 +2,7 @@ import json, subprocess, math, os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from gfx import *
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','tools')); from part import my_frames, out_name
 W,H,FPS=1920,1080,15
 P=240.0  # ambient loop period (s)
 sc=json.load(open("script.json"))
@@ -102,11 +103,12 @@ def fa(im,a):
     if a>=0.999: return im
     r,g,b,al=im.split(); return Image.merge("RGBA",(r,g,b,al.point(lambda v:int(v*a))))
 def enc(path):
+    path=out_name(path)
     return subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","25","-g","150","-pix_fmt","yuv420p",path],stdin=subprocess.PIPE)
 PREV=[float(x) for x in os.environ.get("PREVIEW","").split()]
 mode=sys.argv[1] if len(sys.argv)>1 else "narrated"
 if mode=="narrated":
-    ff=None if PREV else enc("narrated.mp4"); frames=[int(x*FPS) for x in PREV] or range(int(T_END*FPS))
+    ff=None if PREV else enc("narrated.mp4"); frames=[int(x*FPS) for x in PREV] or my_frames(int(T_END*FPS))
     for f in frames:
         t=f/FPS; ci=max(i for i,c in enumerate(chap) if c<=t)
         img=vis(ci,t-chap[ci],t)
@@ -129,6 +131,6 @@ if mode=="narrated":
     if ff: ff.stdin.close(); ff.wait()
 else:
     ff=enc("ambient_loop.mp4")
-    for f in range(int(P*FPS)):
+    for f in my_frames(int(P*FPS)):
         ff.stdin.write(Image.fromarray(np.clip(amb(f/FPS),0,255).astype(np.uint8)).tobytes())
     ff.stdin.close(); ff.wait(); print("ambient done")
