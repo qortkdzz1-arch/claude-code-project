@@ -1,6 +1,7 @@
 """Prepare a Short for Remotion: narration (edge-tts + word timings), BGM, SFX, mix, timeline.json.
 
 Usage: python3 scripts/prep_short.py ../shorts_genes9/script.json public/genes9 [voice]
+       voice "me" = the channel owner's own cloned voice (tools/myvoice_tts.py, skill my-voice)
 Writes <out>/mix.wav (loudnorm -14 LUFS) and <out>/timeline.json for the composition.
 """
 import asyncio, json, os, random, subprocess, sys, wave
@@ -24,6 +25,16 @@ async def tts(text, mp3):
             elif ch["type"] == "WordBoundary":
                 words.append([ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]])
     return words
+
+if VOICE == "me":
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
+    from myvoice_tts import synth as _my_synth
+    async def tts(text, mp3):  # keeps the .mp3 name; ffmpeg reads the wav inside fine
+        wav = mp3[:-4] + ".wav"
+        words = _my_synth(text, wav)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-b:a", "192k", mp3], check=True)
+        os.remove(wav)
+        return words
 
 def pcm(path):
     raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"])

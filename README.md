@@ -4,6 +4,7 @@
 
 ## 구성
 - `.claude/skills/iflab-shorts/SKILL.md`: 채널 분석과 쇼츠 제작 공식 (Claude Code 프로젝트 스킬)
+- `.claude/skills/my-voice/SKILL.md`: 내 목소리(복제)로 내레이션. 샘플 `voice/me/reference.wav`는 git에 올리지 않음. 엔진 `tools/myvoice_tts.py`, 쇼츠는 `prep_short.py ... me`
 - `.claude/skills/remotion-*`: Remotion 공식 에이전트 스킬 14종 ([remotion-dev/skills](https://github.com/remotion-dev/skills), v4.0.551)
 - `remotion_iflab/`: Remotion 렌더링 템플릿 (브랜드 헤더, 단어별 자막, 테두리 글자, 캐피털 게이트 훅 데모). 실행: `npm install && npx remotion studio` 또는 `npx remotion render HookDemo out/hook_demo.mp4`
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
