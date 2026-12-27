@@ -19,6 +19,7 @@ import { Sway } from "./sway/Sway";
 import { Janggyeong } from "./janggyeong/Janggyeong";
 import { Cheoma } from "./cheoma/Cheoma";
 import { CheomaThumb } from "./cheoma/Thumb";
+import { CheomaThumbPro } from "./cheoma/ThumbPro";
 import cheoma from "../public/cheoma/timeline.json";
 import { JanggyeongThumb } from "./janggyeong/Thumb";
 import janggyeong from "../public/janggyeong/timeline.json";
@@ -46,6 +47,12 @@ export const RemotionRoot = () => {
       <Composition id="Eiffel" component={Eiffel} durationInFrames={eiffel.durationInFrames} fps={30} width={1080} height={1920} />
       <Still id="EiffelThumbV" component={EiffelThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="EiffelThumbH" component={EiffelThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
+      <Composition id="CheomaPro-compare-h" component={CheomaThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="CheomaPro-compare-v" component={CheomaThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="CheomaPro-circle-h" component={CheomaThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="CheomaPro-circle-v" component={CheomaThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="CheomaPro-number-h" component={CheomaThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="CheomaPro-number-v" component={CheomaThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="Cheoma" component={Cheoma} durationInFrames={cheoma.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="CheomaThumbV" component={CheomaThumb} defaultProps={{ variant: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="CheomaThumbH" component={CheomaThumb} defaultProps={{ variant: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
