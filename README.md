@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_sway/`: 상식 파괴 1편, 튼튼한 빌딩은 안 흔들린다? 정반대 (타이베이 101 쇠공, 54.9초, InJoon +10%)
+  - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/sway/`
 - `shorts_window/`: 만약 비행기 창문이 네모라면? (만약에 4편, 58.9초, InJoon +10%)
   - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/window/`
 - `shorts_pyramid/`: 만약 피라미드를 반으로 자르면? (만약에 3편, 단면 반전, InJoon +10%, 39.2초)

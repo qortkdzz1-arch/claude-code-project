@@ -15,6 +15,9 @@ import eiffel from "../public/eiffel/timeline.json";
 import { Cheonggye } from "./cheonggye/Cheonggye";
 import { Pyramid } from "./pyramid/Pyramid";
 import { AirWindow } from "./window/AirWindow";
+import { Sway } from "./sway/Sway";
+import { SwayThumb } from "./sway/Thumb";
+import sway from "../public/sway/timeline.json";
 import { WindowThumb } from "./window/Thumb";
 import airwin from "../public/window/timeline.json";
 import { PyramidThumb } from "./pyramid/Thumb";
@@ -37,6 +40,9 @@ export const RemotionRoot = () => {
       <Composition id="Eiffel" component={Eiffel} durationInFrames={eiffel.durationInFrames} fps={30} width={1080} height={1920} />
       <Still id="EiffelThumbV" component={EiffelThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="EiffelThumbH" component={EiffelThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
+      <Composition id="Sway" component={Sway} durationInFrames={sway.durationInFrames} fps={30} width={1080} height={1920} />
+      <Composition id="SwayThumbV" component={SwayThumb} defaultProps={{ variant: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SwayThumbH" component={SwayThumb} defaultProps={{ variant: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="AirWindow" component={AirWindow} durationInFrames={airwin.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="WindowThumbV" component={WindowThumb} defaultProps={{ variant: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="WindowThumbH" component={WindowThumb} defaultProps={{ variant: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />

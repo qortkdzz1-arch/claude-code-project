@@ -1,0 +1,535 @@
+{
+ "fps": 30,
+ "durationInFrames": 1646,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "튼튼한 빌딩은 흔들리지 않는다? 정반대입니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 9.677,
+   "words": [
+    {
+     "text": "초고층",
+     "startMs": -192,
+     "endMs": 478
+    },
+    {
+     "text": "빌딩은",
+     "startMs": 489,
+     "endMs": 1160
+    },
+    {
+     "text": "꿈쩍도",
+     "startMs": 1250,
+     "endMs": 1864
+    },
+    {
+     "text": "안",
+     "startMs": 1875,
+     "endMs": 2000
+    },
+    {
+     "text": "해야",
+     "startMs": 2012,
+     "endMs": 2307
+    },
+    {
+     "text": "튼튼하다고",
+     "startMs": 2319,
+     "endMs": 2932
+    },
+    {
+     "text": "생각하시죠",
+     "startMs": 2944,
+     "endMs": 3898
+    },
+    {
+     "text": "상식",
+     "startMs": 3601,
+     "endMs": 4146
+    },
+    {
+     "text": "파괴",
+     "startMs": 4158,
+     "endMs": 4692
+    },
+    {
+     "text": "정반대입니다",
+     "startMs": 5583,
+     "endMs": 6946
+    },
+    {
+     "text": "일부러",
+     "startMs": 7858,
+     "endMs": 8358
+    },
+    {
+     "text": "흔들리게",
+     "startMs": 8369,
+     "endMs": 8914
+    },
+    {
+     "text": "짓습니다",
+     "startMs": 8926,
+     "endMs": 9676
+    }
+   ],
+   "from": 0,
+   "dur": 290
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "딱딱하면 부러진다",
+   "fromSec": 9.677,
+   "durSec": 4.869,
+   "words": [
+    {
+     "text": "너무",
+     "startMs": -172,
+     "endMs": 259
+    },
+    {
+     "text": "딱딱하게만",
+     "startMs": 271,
+     "endMs": 930
+    },
+    {
+     "text": "지으면",
+     "startMs": 941,
+     "endMs": 1566
+    },
+    {
+     "text": "강한",
+     "startMs": 1680,
+     "endMs": 2100
+    },
+    {
+     "text": "지진과",
+     "startMs": 2112,
+     "endMs": 2543
+    },
+    {
+     "text": "바람을",
+     "startMs": 2555,
+     "endMs": 2941
+    },
+    {
+     "text": "그대로",
+     "startMs": 2952,
+     "endMs": 3271
+    },
+    {
+     "text": "받아서",
+     "startMs": 3282,
+     "endMs": 3668
+    },
+    {
+     "text": "금이",
+     "startMs": 3680,
+     "endMs": 4032
+    },
+    {
+     "text": "가거든요",
+     "startMs": 4043,
+     "endMs": 4918
+    }
+   ],
+   "from": 290,
+   "dur": 146
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "갈대처럼 휘어서 버틴다",
+   "fromSec": 14.546,
+   "durSec": 5.133,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -171,
+     "endMs": 351
+    },
+    {
+     "text": "초고층",
+     "startMs": 362,
+     "endMs": 839
+    },
+    {
+     "text": "빌딩은",
+     "startMs": 851,
+     "endMs": 1419
+    },
+    {
+     "text": "갈대처럼",
+     "startMs": 1430,
+     "endMs": 2101
+    },
+    {
+     "text": "살짝",
+     "startMs": 2112,
+     "endMs": 2419
+    },
+    {
+     "text": "휘면서",
+     "startMs": 2430,
+     "endMs": 3101
+    },
+    {
+     "text": "힘을",
+     "startMs": 3226,
+     "endMs": 3635
+    },
+    {
+     "text": "흘려보내도록",
+     "startMs": 3646,
+     "endMs": 4351
+    },
+    {
+     "text": "설계합니다",
+     "startMs": 4362,
+     "endMs": 5146
+    }
+   ],
+   "from": 436,
+   "dur": 154
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "꼭대기는 수십 cm 흔들린다",
+   "fromSec": 19.679,
+   "durSec": 4.208,
+   "words": [
+    {
+     "text": "강한",
+     "startMs": -179,
+     "endMs": 309
+    },
+    {
+     "text": "바람이",
+     "startMs": 320,
+     "endMs": 650
+    },
+    {
+     "text": "불면",
+     "startMs": 661,
+     "endMs": 1218
+    },
+    {
+     "text": "꼭대기가",
+     "startMs": 1320,
+     "endMs": 2093
+    },
+    {
+     "text": "수십",
+     "startMs": 2105,
+     "endMs": 2423
+    },
+    {
+     "text": "센티미터씩",
+     "startMs": 2434,
+     "endMs": 3127
+    },
+    {
+     "text": "흔들리기도",
+     "startMs": 3139,
+     "endMs": 3730
+    },
+    {
+     "text": "하죠",
+     "startMs": 3741,
+     "endMs": 4241
+    }
+   ],
+   "from": 590,
+   "dur": 127
+  },
+  {
+   "kind": "twist",
+   "fromSec": 23.887,
+   "durSec": 7.925,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -175,
+     "endMs": 256
+    },
+    {
+     "text": "너무",
+     "startMs": 267,
+     "endMs": 551
+    },
+    {
+     "text": "많이",
+     "startMs": 563,
+     "endMs": 813
+    },
+    {
+     "text": "흔들리면",
+     "startMs": 824,
+     "endMs": 1404
+    },
+    {
+     "text": "어떡할까요",
+     "startMs": 1415,
+     "endMs": 2540
+    },
+    {
+     "text": "대만",
+     "startMs": 2523,
+     "endMs": 3069
+    },
+    {
+     "text": "타이베이",
+     "startMs": 3080,
+     "endMs": 3558
+    },
+    {
+     "text": "101은",
+     "startMs": 3569,
+     "endMs": 4148
+    },
+    {
+     "text": "꼭대기에",
+     "startMs": 4239,
+     "endMs": 5069
+    },
+    {
+     "text": "660톤짜리",
+     "startMs": 5080,
+     "endMs": 6092
+    },
+    {
+     "text": "거대한",
+     "startMs": 6103,
+     "endMs": 6512
+    },
+    {
+     "text": "쇠공을",
+     "startMs": 6523,
+     "endMs": 6921
+    },
+    {
+     "text": "매달았습니다",
+     "startMs": 6933,
+     "endMs": 7933
+    }
+   ],
+   "revealSec": 2.768,
+   "from": 717,
+   "dur": 237
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "반대로 흔들려 잡아준다",
+   "fromSec": 31.812,
+   "durSec": 5.452,
+   "words": [
+    {
+     "text": "빌딩이",
+     "startMs": -179,
+     "endMs": 467
+    },
+    {
+     "text": "오른쪽으로",
+     "startMs": 479,
+     "endMs": 1024
+    },
+    {
+     "text": "기울면",
+     "startMs": 1035,
+     "endMs": 1592
+    },
+    {
+     "text": "쇠공은",
+     "startMs": 1604,
+     "endMs": 2126
+    },
+    {
+     "text": "왼쪽으로",
+     "startMs": 2138,
+     "endMs": 2831
+    },
+    {
+     "text": "반대로",
+     "startMs": 2945,
+     "endMs": 3445
+    },
+    {
+     "text": "흔들리며",
+     "startMs": 3456,
+     "endMs": 4058
+    },
+    {
+     "text": "흔들림을",
+     "startMs": 4070,
+     "endMs": 4626
+    },
+    {
+     "text": "줄여",
+     "startMs": 4638,
+     "endMs": 4865
+    },
+    {
+     "text": "줍니다",
+     "startMs": 4876,
+     "endMs": 5467
+    }
+   ],
+   "from": 954,
+   "dur": 164
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "key": "2015년 태풍, 1m 움직임",
+   "fromSec": 37.264,
+   "durSec": 6.733,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -185,
+     "endMs": 269
+    },
+    {
+     "text": "더",
+     "startMs": 280,
+     "endMs": 735
+    },
+    {
+     "text": "2015년",
+     "startMs": 1639,
+     "endMs": 2503
+    },
+    {
+     "text": "태풍",
+     "startMs": 2514,
+     "endMs": 2810
+    },
+    {
+     "text": "때는",
+     "startMs": 2821,
+     "endMs": 3298
+    },
+    {
+     "text": "이",
+     "startMs": 3435,
+     "endMs": 3753
+    },
+    {
+     "text": "쇠공이",
+     "startMs": 3764,
+     "endMs": 4185
+    },
+    {
+     "text": "1미터나",
+     "startMs": 4196,
+     "endMs": 4753
+    },
+    {
+     "text": "움직이며",
+     "startMs": 4764,
+     "endMs": 5378
+    },
+    {
+     "text": "빌딩을",
+     "startMs": 5389,
+     "endMs": 5878
+    },
+    {
+     "text": "지켰습니다",
+     "startMs": 5889,
+     "endMs": 6753
+    }
+   ],
+   "from": 1118,
+   "dur": 202
+  },
+  {
+   "kind": "cta",
+   "fromSec": 43.997,
+   "durSec": 5.687,
+   "words": [
+    {
+     "text": "흔들리는",
+     "startMs": -192,
+     "endMs": 523
+    },
+    {
+     "text": "빌딩",
+     "startMs": 535,
+     "endMs": 1319
+    },
+    {
+     "text": "무섭나요",
+     "startMs": 1421,
+     "endMs": 2273
+    },
+    {
+     "text": "든든한가요",
+     "startMs": 2285,
+     "endMs": 3387
+    },
+    {
+     "text": "댓글로",
+     "startMs": 4226,
+     "endMs": 4805
+    },
+    {
+     "text": "알려",
+     "startMs": 4817,
+     "endMs": 5067
+    },
+    {
+     "text": "주세요",
+     "startMs": 5078,
+     "endMs": 5782
+    }
+   ],
+   "from": 1320,
+   "dur": 171
+  },
+  {
+   "kind": "outro",
+   "fromSec": 49.684,
+   "durSec": 4.587,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -181,
+     "endMs": 806
+    },
+    {
+     "text": "구독",
+     "startMs": 818,
+     "endMs": 1488
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1579,
+     "endMs": 2625
+    },
+    {
+     "text": "알림",
+     "startMs": 2693,
+     "endMs": 3102
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3113,
+     "endMs": 3704
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 3716,
+     "endMs": 4716
+    }
+   ],
+   "from": 1491,
+   "dur": 155
+  }
+ ]
+}
