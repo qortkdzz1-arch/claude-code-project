@@ -1,0 +1,534 @@
+{
+ "fps": 30,
+ "durationInFrames": 1181,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "비행기는 왜 왼쪽 문으로만 탈까?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.176,
+   "words": [
+    {
+     "text": "비행기",
+     "startMs": -174,
+     "endMs": 323
+    },
+    {
+     "text": "탈",
+     "startMs": 333,
+     "endMs": 524
+    },
+    {
+     "text": "때",
+     "startMs": 534,
+     "endMs": 1055
+    },
+    {
+     "text": "항상",
+     "startMs": 1167,
+     "endMs": 1405
+    },
+    {
+     "text": "왼쪽",
+     "startMs": 1416,
+     "endMs": 1723
+    },
+    {
+     "text": "문으로만",
+     "startMs": 1733,
+     "endMs": 2125
+    },
+    {
+     "text": "타는",
+     "startMs": 2135,
+     "endMs": 2336
+    },
+    {
+     "text": "거",
+     "startMs": 2347,
+     "endMs": 2453
+    },
+    {
+     "text": "아셨나요",
+     "startMs": 2463,
+     "endMs": 3310
+    }
+   ],
+   "from": 0,
+   "dur": 95
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "우연이 아니다",
+   "fromSec": 3.176,
+   "durSec": 3.654,
+   "words": [
+    {
+     "text": "우연이",
+     "startMs": -182,
+     "endMs": 380
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 390,
+     "endMs": 1036
+    },
+    {
+     "text": "그",
+     "startMs": 1200,
+     "endMs": 1267
+    },
+    {
+     "text": "시작은",
+     "startMs": 1277,
+     "endMs": 1746
+    },
+    {
+     "text": "비행기가",
+     "startMs": 1756,
+     "endMs": 2277
+    },
+    {
+     "text": "아니라",
+     "startMs": 2287,
+     "endMs": 2780
+    },
+    {
+     "text": "배였습니다",
+     "startMs": 2890,
+     "endMs": 3663
+    }
+   ],
+   "from": 95,
+   "dur": 110
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "배의 왼쪽",
+   "fromSec": 6.831,
+   "durSec": 7.709,
+   "words": [
+    {
+     "text": "옛날",
+     "startMs": -168,
+     "endMs": 306
+    },
+    {
+     "text": "배는",
+     "startMs": 317,
+     "endMs": 648
+    },
+    {
+     "text": "왼쪽을",
+     "startMs": 658,
+     "endMs": 1041
+    },
+    {
+     "text": "부두에",
+     "startMs": 1051,
+     "endMs": 1330
+    },
+    {
+     "text": "대고",
+     "startMs": 1340,
+     "endMs": 1558
+    },
+    {
+     "text": "사람과",
+     "startMs": 1568,
+     "endMs": 1961
+    },
+    {
+     "text": "짐을",
+     "startMs": 1971,
+     "endMs": 2240
+    },
+    {
+     "text": "실었는데요",
+     "startMs": 2250,
+     "endMs": 3018
+    },
+    {
+     "text": "그래서",
+     "startMs": 3127,
+     "endMs": 3381
+    },
+    {
+     "text": "지금도",
+     "startMs": 3391,
+     "endMs": 3877
+    },
+    {
+     "text": "배의",
+     "startMs": 3887,
+     "endMs": 4167
+    },
+    {
+     "text": "왼쪽을",
+     "startMs": 4177,
+     "endMs": 4663
+    },
+    {
+     "text": "영어로",
+     "startMs": 4673,
+     "endMs": 4973
+    },
+    {
+     "text": "포트",
+     "startMs": 4994,
+     "endMs": 5781
+    },
+    {
+     "text": "즉",
+     "startMs": 5966,
+     "endMs": 6142
+    },
+    {
+     "text": "부두",
+     "startMs": 6413,
+     "endMs": 6569
+    },
+    {
+     "text": "쪽이라고",
+     "startMs": 6580,
+     "endMs": 6983
+    },
+    {
+     "text": "부릅니다",
+     "startMs": 6993,
+     "endMs": 7686
+    }
+   ],
+   "from": 205,
+   "dur": 231
+  },
+  {
+   "kind": "twist",
+   "fromSec": 14.539,
+   "durSec": 5.834,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -189,
+     "endMs": 353
+    },
+    {
+     "text": "진짜",
+     "startMs": 363,
+     "endMs": 708
+    },
+    {
+     "text": "이유는",
+     "startMs": 718,
+     "endMs": 1094
+    },
+    {
+     "text": "따로",
+     "startMs": 1105,
+     "endMs": 1334
+    },
+    {
+     "text": "있습니다",
+     "startMs": 1345,
+     "endMs": 1940
+    },
+    {
+     "text": "비행기",
+     "startMs": 2055,
+     "endMs": 2592
+    },
+    {
+     "text": "오른쪽은",
+     "startMs": 2602,
+     "endMs": 3258
+    },
+    {
+     "text": "연료를",
+     "startMs": 3397,
+     "endMs": 3660
+    },
+    {
+     "text": "넣고",
+     "startMs": 3670,
+     "endMs": 4008
+    },
+    {
+     "text": "짐을",
+     "startMs": 4018,
+     "endMs": 4327
+    },
+    {
+     "text": "올리는",
+     "startMs": 4337,
+     "endMs": 4665
+    },
+    {
+     "text": "작업",
+     "startMs": 4675,
+     "endMs": 4953
+    },
+    {
+     "text": "공간이거든요",
+     "startMs": 4963,
+     "endMs": 5868
+    }
+   ],
+   "revealSec": 2.271,
+   "from": 436,
+   "dur": 175
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "동선 분리",
+   "fromSec": 20.373,
+   "durSec": 5.535,
+   "words": [
+    {
+     "text": "승객은",
+     "startMs": -155,
+     "endMs": 466
+    },
+    {
+     "text": "왼쪽",
+     "startMs": 476,
+     "endMs": 992
+    },
+    {
+     "text": "작업은",
+     "startMs": 1098,
+     "endMs": 1518
+    },
+    {
+     "text": "오른쪽",
+     "startMs": 1528,
+     "endMs": 2069
+    },
+    {
+     "text": "서로",
+     "startMs": 2233,
+     "endMs": 2401
+    },
+    {
+     "text": "부딪히지",
+     "startMs": 2411,
+     "endMs": 2842
+    },
+    {
+     "text": "않아서",
+     "startMs": 2852,
+     "endMs": 3142
+    },
+    {
+     "text": "더",
+     "startMs": 3152,
+     "endMs": 3343
+    },
+    {
+     "text": "안전하고",
+     "startMs": 3353,
+     "endMs": 4023
+    },
+    {
+     "text": "더",
+     "startMs": 4129,
+     "endMs": 4195
+    },
+    {
+     "text": "빨리",
+     "startMs": 4205,
+     "endMs": 4476
+    },
+    {
+     "text": "출발할",
+     "startMs": 4486,
+     "endMs": 4837
+    },
+    {
+     "text": "수",
+     "startMs": 4847,
+     "endMs": 4937
+    },
+    {
+     "text": "있습니다",
+     "startMs": 4947,
+     "endMs": 5588
+    }
+   ],
+   "from": 611,
+   "dur": 166
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "기장석도 왼쪽",
+   "fromSec": 25.908,
+   "durSec": 4.276,
+   "words": [
+    {
+     "text": "게다가",
+     "startMs": -170,
+     "endMs": 330
+    },
+    {
+     "text": "기장은",
+     "startMs": 341,
+     "endMs": 820
+    },
+    {
+     "text": "왼쪽",
+     "startMs": 830,
+     "endMs": 1146
+    },
+    {
+     "text": "자리에",
+     "startMs": 1157,
+     "endMs": 1429
+    },
+    {
+     "text": "앉아서",
+     "startMs": 1440,
+     "endMs": 2034
+    },
+    {
+     "text": "탑승교에",
+     "startMs": 2149,
+     "endMs": 2623
+    },
+    {
+     "text": "문을",
+     "startMs": 2634,
+     "endMs": 2895
+    },
+    {
+     "text": "맞추기도",
+     "startMs": 2906,
+     "endMs": 3352
+    },
+    {
+     "text": "쉽다고",
+     "startMs": 3363,
+     "endMs": 3733
+    },
+    {
+     "text": "하네요",
+     "startMs": 3744,
+     "endMs": 4407
+    }
+   ],
+   "from": 777,
+   "dur": 129
+  },
+  {
+   "kind": "cta",
+   "fromSec": 30.184,
+   "durSec": 5.175,
+   "words": [
+    {
+     "text": "다음에",
+     "startMs": -172,
+     "endMs": 317
+    },
+    {
+     "text": "비행기",
+     "startMs": 327,
+     "endMs": 682
+    },
+    {
+     "text": "타면",
+     "startMs": 692,
+     "endMs": 1078
+    },
+    {
+     "text": "창밖",
+     "startMs": 1088,
+     "endMs": 1704
+    },
+    {
+     "text": "오른쪽을",
+     "startMs": 1715,
+     "endMs": 2152
+    },
+    {
+     "text": "한번",
+     "startMs": 2163,
+     "endMs": 2454
+    },
+    {
+     "text": "보세요",
+     "startMs": 2465,
+     "endMs": 3060
+    },
+    {
+     "text": "여행",
+     "startMs": 3211,
+     "endMs": 3400
+    },
+    {
+     "text": "가는",
+     "startMs": 3410,
+     "endMs": 3650
+    },
+    {
+     "text": "친구한테도",
+     "startMs": 3661,
+     "endMs": 4255
+    },
+    {
+     "text": "공유해",
+     "startMs": 4265,
+     "endMs": 4588
+    },
+    {
+     "text": "주세요",
+     "startMs": 4598,
+     "endMs": 5265
+    }
+   ],
+   "from": 906,
+   "dur": 155
+  },
+  {
+   "kind": "outro",
+   "fromSec": 35.358,
+   "durSec": 3.419,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -161,
+     "endMs": 702
+    },
+    {
+     "text": "구독",
+     "startMs": 712,
+     "endMs": 1165
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1270,
+     "endMs": 1804
+    },
+    {
+     "text": "알림",
+     "startMs": 1909,
+     "endMs": 2128
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2138,
+     "endMs": 2654
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2664,
+     "endMs": 3539
+    }
+   ],
+   "from": 1061,
+   "dur": 120
+  }
+ ]
+}

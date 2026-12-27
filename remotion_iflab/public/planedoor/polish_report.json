@@ -1,0 +1,59 @@
+{
+ "target_rate": 7.63,
+ "segments": [
+  {
+   "text": "비행기 탈 때, 항상 왼쪽 문으로만 타는 거",
+   "rate_before": 7.75,
+   "tempo": 0.984,
+   "gain_db": -0.2
+  },
+  {
+   "text": "우연이 아닙니다. 그 시작은 비행기가 아니라",
+   "rate_before": 7.63,
+   "tempo": 1.0,
+   "gain_db": 0.0
+  },
+  {
+   "text": "옛날 배는 왼쪽을 부두에 대고 사람과 짐을 ",
+   "rate_before": 7.57,
+   "tempo": 1.007,
+   "gain_db": -0.0
+  },
+  {
+   "text": "그런데 진짜 이유는 따로 있습니다.",
+   "rate_before": 7.65,
+   "tempo": 0.998,
+   "gain_db": 0.2
+  },
+  {
+   "text": "비행기 오른쪽은, 연료를 넣고 짐을 올리는 ",
+   "rate_before": 7.29,
+   "tempo": 1.047,
+   "gain_db": -1.5
+  },
+  {
+   "text": "승객은 왼쪽, 작업은 오른쪽. 서로 부딪히지",
+   "rate_before": 7.34,
+   "tempo": 1.039,
+   "gain_db": 0.6
+  },
+  {
+   "text": "게다가 기장은 왼쪽 자리에 앉아서, 탑승교에",
+   "rate_before": 7.97,
+   "tempo": 0.957,
+   "gain_db": 1.3
+  },
+  {
+   "text": "다음에 비행기 타면 창밖 오른쪽을 한번 보세",
+   "rate_before": 7.63,
+   "tempo": 1.0,
+   "gain_db": -0.7
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요, 알림 설정까지 ",
+   "rate_before": 7.28,
+   "tempo": 1.048,
+   "gain_db": 0.2
+  }
+ ]
+}

@@ -28,6 +28,9 @@ import { Sanxia } from "./sanxia/Sanxia";
 import { Jeans } from "./jeans/Jeans";
 import { Shoe } from "./shoe/Shoe";
 import { Hangang } from "./hangang/Hangang";
+import { PlaneDoor } from "./planedoor/PlaneDoor";
+import { PlaneDoorThumbPro } from "./planedoor/ThumbPro";
+import planedoor from "../public/planedoor/timeline.json";
 import { HangangThumbPro } from "./hangang/ThumbPro";
 import hangang from "../public/hangang/timeline.json";
 import { ShoeThumbPro } from "./shoe/ThumbPro";
@@ -135,6 +138,13 @@ export const RemotionRoot = () => {
       <Composition id="HgPro-compare-v" component={HangangThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="HgPro-number-h" component={HangangThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="HgPro-number-v" component={HangangThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PdPro-circle-h" component={PlaneDoorThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="PdPro-circle-v" component={PlaneDoorThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PdPro-compare-h" component={PlaneDoorThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="PdPro-compare-v" component={PlaneDoorThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PdPro-number-h" component={PlaneDoorThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="PdPro-number-v" component={PlaneDoorThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PlaneDoor" component={PlaneDoor} durationInFrames={planedoor.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Hangang" component={Hangang} durationInFrames={hangang.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Shoe" component={Shoe} durationInFrames={shoe.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Jeans" component={Jeans} durationInFrames={jeans.durationInFrames} fps={30} width={1080} height={1920} />
