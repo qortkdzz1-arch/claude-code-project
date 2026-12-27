@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_jeans/`: 청바지 작은 주머니, 동전 넣으라고 만든 게 아닙니다 (10컷·그림 8종, 녹아드는 전환, 35.2초, 썸네일 3종)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/jeans/`
 - `shorts_sanxia/`: 만약 싼샤댐이 무너진다면? (13컷·그림 11종, 녹아드는 전환, 43.4초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/sanxia/`
 - `shorts_fuel/`: 계기판 주유 표시 옆 작은 화살표, 장식이 아닙니다 (9컷·그림 7종, 29.8초, 썸네일 3종)

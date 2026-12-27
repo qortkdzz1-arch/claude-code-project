@@ -25,6 +25,9 @@ import { Elevator } from "./elevator/Elevator";
 import { PenCap } from "./pencap/PenCap";
 import { Fuel } from "./fuel/Fuel";
 import { Sanxia } from "./sanxia/Sanxia";
+import { Jeans } from "./jeans/Jeans";
+import { JeansThumbPro } from "./jeans/ThumbPro";
+import jeans from "../public/jeans/timeline.json";
 import { SanxiaThumbPro } from "./sanxia/ThumbPro";
 import sanxia from "../public/sanxia/timeline.json";
 import { FuelThumbPro } from "./fuel/ThumbPro";
@@ -108,6 +111,13 @@ export const RemotionRoot = () => {
       <Composition id="SxPro-compare-v" component={SanxiaThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="SxPro-number-h" component={SanxiaThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="SxPro-number-v" component={SanxiaThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="JnPro-circle-h" component={JeansThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="JnPro-circle-v" component={JeansThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="JnPro-compare-h" component={JeansThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="JnPro-compare-v" component={JeansThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="JnPro-number-h" component={JeansThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="JnPro-number-v" component={JeansThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Jeans" component={Jeans} durationInFrames={jeans.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Sanxia" component={Sanxia} durationInFrames={sanxia.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Fuel" component={Fuel} durationInFrames={fuel.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PenCap" component={PenCap} durationInFrames={pencap.durationInFrames} fps={30} width={1080} height={1920} />

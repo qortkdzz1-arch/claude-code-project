@@ -26,7 +26,7 @@ const rnd = (i: number) => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.54
 const RED = "#e8321f", GREEN = "#2f9e44", WATER = "#5d8fb5", CONC = "#c9ccd0";
 
 // ---------- shared bits ----------
-const Bg: React.FC<{ a: string; b: string }> = ({ a, b }) => {
+export const Bg: React.FC<{ a: string; b: string }> = ({ a, b }) => {
   const id = `bg${a}${b}`.replace(/#/g, "");
   return (
     <>
@@ -55,7 +55,7 @@ export const Check: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }
     </g>
   );
 // red dimension line, drawn in over [a, a+14]
-const Dim: React.FC<{ x1: number; y1: number; x2: number; y2: number; label: string; f: number; a: number; size?: number; off?: number }> = ({ x1, y1, x2, y2, label, f, a, size = 40, off = 0 }) => {
+export const Dim: React.FC<{ x1: number; y1: number; x2: number; y2: number; label: string; f: number; a: number; size?: number; off?: number }> = ({ x1, y1, x2, y2, label, f, a, size = 40, off = 0 }) => {
   const k = ease(f, a, a + 14);
   if (k <= 0) return null;
   const mx = x1 + (x2 - x1) * k, my = y1 + (y2 - y1) * k;
@@ -71,7 +71,7 @@ const Dim: React.FC<{ x1: number; y1: number; x2: number; y2: number; label: str
   );
 };
 // marching red chevrons along a straight segment
-const March: React.FC<{ x1: number; y1: number; x2: number; y2: number; f: number; n?: number; o?: number; s?: number }> = ({ x1, y1, x2, y2, f, n = 5, o = 1, s = 1 }) => {
+export const March: React.FC<{ x1: number; y1: number; x2: number; y2: number; f: number; n?: number; o?: number; s?: number }> = ({ x1, y1, x2, y2, f, n = 5, o = 1, s = 1 }) => {
   const ang = (Math.atan2(y2 - y1, x2 - x1) * 180) / Math.PI;
   return (
     <g opacity={o}>
@@ -83,7 +83,7 @@ const March: React.FC<{ x1: number; y1: number; x2: number; y2: number; f: numbe
   );
 };
 // converging dotted rings onto a point
-const Rings: React.FC<{ x: number; y: number; f: number; a: number }> = ({ x, y, f, a }) => {
+export const Rings: React.FC<{ x: number; y: number; f: number; a: number }> = ({ x, y, f, a }) => {
   if (f < a) return null;
   return (
     <g>
