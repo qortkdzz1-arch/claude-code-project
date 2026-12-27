@@ -1,0 +1,59 @@
+{
+ "target_rate": 6.86,
+ "segments": [
+  {
+   "text": "볼펜 뚜껑 끝에 뚫린 이 구멍, 잉크 마르지",
+   "rate_before": 6.79,
+   "tempo": 1.011,
+   "gain_db": 0.5
+  },
+  {
+   "text": "아이들은 공부하다가, 뚜껑을 입에 물고 있는",
+   "rate_before": 7.21,
+   "tempo": 0.952,
+   "gain_db": 0.0
+  },
+  {
+   "text": "그러다 실수로 삼켜서 기도에 걸리면, 숨이 ",
+   "rate_before": 7.16,
+   "tempo": 0.959,
+   "gain_db": 0.7
+  },
+  {
+   "text": "그래서 이 구멍은?",
+   "rate_before": 6.6,
+   "tempo": 1.04,
+   "gain_db": -0.2
+  },
+  {
+   "text": "뚜껑이 걸려도 공기가 지나가는, 숨구멍입니다",
+   "rate_before": 7.32,
+   "tempo": 0.938,
+   "gain_db": -0.5
+  },
+  {
+   "text": "실제로 국제 안전 기준에는, 뚜껑에 공기 통",
+   "rate_before": 7.02,
+   "tempo": 0.978,
+   "gain_db": -0.4
+  },
+  {
+   "text": "하나 더! 볼펜 몸통 옆 작은 구멍은, 공기",
+   "rate_before": 6.86,
+   "tempo": 1.0,
+   "gain_db": 0.3
+  },
+  {
+   "text": "그래도 뚜껑은 물지 않기! 아이 키우는 분들",
+   "rate_before": 6.85,
+   "tempo": 1.001,
+   "gain_db": -0.3
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요, 알림 설정까지 ",
+   "rate_before": 6.67,
+   "tempo": 1.028,
+   "gain_db": 0.1
+  }
+ ]
+}

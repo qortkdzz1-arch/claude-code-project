@@ -22,6 +22,9 @@ import { EscalatorShort } from "./escalator/EscalatorShort";
 import { EscalatorV2 } from "./escalator/V2";
 import { PhoneRice } from "./phonerice/PhoneRice";
 import { Elevator } from "./elevator/Elevator";
+import { PenCap } from "./pencap/PenCap";
+import { PenCapThumbPro } from "./pencap/ThumbPro";
+import pencap from "../public/pencap/timeline.json";
 import { ElevatorThumbPro } from "./elevator/ThumbPro";
 import elevator from "../public/elevator/timeline.json";
 import { PhoneRiceThumbPro } from "./phonerice/ThumbPro";
@@ -81,6 +84,13 @@ export const RemotionRoot = () => {
       <Composition id="ElPro-compare-v" component={ElevatorThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="ElPro-number-h" component={ElevatorThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="ElPro-number-v" component={ElevatorThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PCPro-circle-h" component={PenCapThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="PCPro-circle-v" component={PenCapThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PCPro-compare-h" component={PenCapThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="PCPro-compare-v" component={PenCapThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PCPro-number-h" component={PenCapThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="PCPro-number-v" component={PenCapThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="PenCap" component={PenCap} durationInFrames={pencap.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Elevator" component={Elevator} durationInFrames={elevator.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PhoneRice" component={PhoneRice} durationInFrames={phonerice.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="EscalatorV2" component={EscalatorV2} durationInFrames={escalator.durationInFrames} fps={30} width={1080} height={1920} />
