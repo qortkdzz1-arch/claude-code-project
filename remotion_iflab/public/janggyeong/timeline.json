@@ -1,0 +1,625 @@
+{
+ "fps": 30,
+ "durationInFrames": 1715,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "500년 동안 팔만대장경이 안 썩은 비밀",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 9.989,
+   "words": [
+    {
+     "text": "8만",
+     "startMs": -186,
+     "endMs": 302
+    },
+    {
+     "text": "장이",
+     "startMs": 313,
+     "endMs": 529
+    },
+    {
+     "text": "넘는",
+     "startMs": 540,
+     "endMs": 904
+    },
+    {
+     "text": "나무",
+     "startMs": 915,
+     "endMs": 1177
+    },
+    {
+     "text": "판을",
+     "startMs": 1188,
+     "endMs": 1665
+    },
+    {
+     "text": "500년",
+     "startMs": 1779,
+     "endMs": 2427
+    },
+    {
+     "text": "넘게",
+     "startMs": 2438,
+     "endMs": 2745
+    },
+    {
+     "text": "썩지",
+     "startMs": 2756,
+     "endMs": 3097
+    },
+    {
+     "text": "않게",
+     "startMs": 3109,
+     "endMs": 3393
+    },
+    {
+     "text": "지켜",
+     "startMs": 3404,
+     "endMs": 3699
+    },
+    {
+     "text": "온",
+     "startMs": 3711,
+     "endMs": 3847
+    },
+    {
+     "text": "건물이",
+     "startMs": 3859,
+     "endMs": 4211
+    },
+    {
+     "text": "있습니다",
+     "startMs": 4222,
+     "endMs": 4949
+    },
+    {
+     "text": "요즘",
+     "startMs": 4654,
+     "endMs": 5131
+    },
+    {
+     "text": "최신",
+     "startMs": 5143,
+     "endMs": 5472
+    },
+    {
+     "text": "시설이면",
+     "startMs": 5484,
+     "endMs": 6040
+    },
+    {
+     "text": "더",
+     "startMs": 6052,
+     "endMs": 6256
+    },
+    {
+     "text": "잘",
+     "startMs": 6268,
+     "endMs": 6552
+    },
+    {
+     "text": "지킬",
+     "startMs": 6563,
+     "endMs": 6847
+    },
+    {
+     "text": "것",
+     "startMs": 6859,
+     "endMs": 6995
+    },
+    {
+     "text": "같죠",
+     "startMs": 7006,
+     "endMs": 7677
+    },
+    {
+     "text": "정반대였습니다",
+     "startMs": 8549,
+     "endMs": 10004
+    }
+   ],
+   "from": 0,
+   "dur": 300
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "해인사 장경판전",
+   "fromSec": 9.989,
+   "durSec": 3.735,
+   "words": [
+    {
+     "text": "바로",
+     "startMs": -186,
+     "endMs": 267
+    },
+    {
+     "text": "팔만대장경을",
+     "startMs": 279,
+     "endMs": 1142
+    },
+    {
+     "text": "보관하는",
+     "startMs": 1154,
+     "endMs": 1847
+    },
+    {
+     "text": "해인사",
+     "startMs": 1949,
+     "endMs": 2517
+    },
+    {
+     "text": "장경판전입니다",
+     "startMs": 2529,
+     "endMs": 3745
+    }
+   ],
+   "from": 300,
+   "dur": 112
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "창문 크기가 위아래로 다르다",
+   "fromSec": 13.724,
+   "durSec": 7.379,
+   "words": [
+    {
+     "text": "앞쪽",
+     "startMs": -183,
+     "endMs": 293
+    },
+    {
+     "text": "벽은",
+     "startMs": 304,
+     "endMs": 679
+    },
+    {
+     "text": "아래",
+     "startMs": 691,
+     "endMs": 872
+    },
+    {
+     "text": "창이",
+     "startMs": 884,
+     "endMs": 1145
+    },
+    {
+     "text": "크고",
+     "startMs": 1157,
+     "endMs": 1668
+    },
+    {
+     "text": "뒤쪽",
+     "startMs": 1804,
+     "endMs": 2270
+    },
+    {
+     "text": "벽은",
+     "startMs": 2282,
+     "endMs": 2611
+    },
+    {
+     "text": "위",
+     "startMs": 2622,
+     "endMs": 2770
+    },
+    {
+     "text": "창이",
+     "startMs": 2782,
+     "endMs": 3077
+    },
+    {
+     "text": "큽니다",
+     "startMs": 3088,
+     "endMs": 3736
+    },
+    {
+     "text": "바람이",
+     "startMs": 3439,
+     "endMs": 4018
+    },
+    {
+     "text": "아래로",
+     "startMs": 4030,
+     "endMs": 4314
+    },
+    {
+     "text": "들어와",
+     "startMs": 4325,
+     "endMs": 4927
+    },
+    {
+     "text": "건물",
+     "startMs": 4995,
+     "endMs": 5518
+    },
+    {
+     "text": "안을",
+     "startMs": 5530,
+     "endMs": 5734
+    },
+    {
+     "text": "돌고",
+     "startMs": 5745,
+     "endMs": 6041
+    },
+    {
+     "text": "위로",
+     "startMs": 6052,
+     "endMs": 6302
+    },
+    {
+     "text": "빠져나가거든요",
+     "startMs": 6314,
+     "endMs": 7427
+    }
+   ],
+   "from": 412,
+   "dur": 221
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "바닥 속 숯·석회·소금",
+   "fromSec": 21.104,
+   "durSec": 7.197,
+   "words": [
+    {
+     "text": "바닥",
+     "startMs": -193,
+     "endMs": 283
+    },
+    {
+     "text": "흙",
+     "startMs": 294,
+     "endMs": 465
+    },
+    {
+     "text": "속엔",
+     "startMs": 476,
+     "endMs": 794
+    },
+    {
+     "text": "숯과",
+     "startMs": 806,
+     "endMs": 1124
+    },
+    {
+     "text": "석회",
+     "startMs": 1135,
+     "endMs": 1783
+    },
+    {
+     "text": "소금을",
+     "startMs": 1885,
+     "endMs": 2397
+    },
+    {
+     "text": "켜켜이",
+     "startMs": 2408,
+     "endMs": 2806
+    },
+    {
+     "text": "깔았습니다",
+     "startMs": 2817,
+     "endMs": 3681
+    },
+    {
+     "text": "습할",
+     "startMs": 3396,
+     "endMs": 3907
+    },
+    {
+     "text": "땐",
+     "startMs": 3919,
+     "endMs": 4135
+    },
+    {
+     "text": "물기를",
+     "startMs": 4146,
+     "endMs": 4623
+    },
+    {
+     "text": "빨아들이고",
+     "startMs": 4635,
+     "endMs": 5407
+    },
+    {
+     "text": "마르면",
+     "startMs": 5510,
+     "endMs": 6123
+    },
+    {
+     "text": "다시",
+     "startMs": 6135,
+     "endMs": 6430
+    },
+    {
+     "text": "내뱉죠",
+     "startMs": 6441,
+     "endMs": 7169
+    }
+   ],
+   "from": 633,
+   "dur": 216
+  },
+  {
+   "kind": "twist",
+   "fromSec": 28.301,
+   "durSec": 8.213,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -162,
+     "endMs": 269
+    },
+    {
+     "text": "최신",
+     "startMs": 280,
+     "endMs": 667
+    },
+    {
+     "text": "콘크리트",
+     "startMs": 678,
+     "endMs": 1178
+    },
+    {
+     "text": "건물로",
+     "startMs": 1189,
+     "endMs": 1610
+    },
+    {
+     "text": "옮기면",
+     "startMs": 1621,
+     "endMs": 2019
+    },
+    {
+     "text": "더",
+     "startMs": 2030,
+     "endMs": 2201
+    },
+    {
+     "text": "안전할까요",
+     "startMs": 2212,
+     "endMs": 3348
+    },
+    {
+     "text": "1970년대",
+     "startMs": 3305,
+     "endMs": 4532
+    },
+    {
+     "text": "실제로",
+     "startMs": 4543,
+     "endMs": 5009
+    },
+    {
+     "text": "옮겨",
+     "startMs": 5021,
+     "endMs": 5259
+    },
+    {
+     "text": "봤더니",
+     "startMs": 5271,
+     "endMs": 5896
+    },
+    {
+     "text": "오히려",
+     "startMs": 5975,
+     "endMs": 6498
+    },
+    {
+     "text": "곰팡이가",
+     "startMs": 6509,
+     "endMs": 7112
+    },
+    {
+     "text": "피었다고",
+     "startMs": 7123,
+     "endMs": 7623
+    },
+    {
+     "text": "합니다",
+     "startMs": 7634,
+     "endMs": 8214
+    }
+   ],
+   "revealSec": 3.546,
+   "from": 849,
+   "dur": 246
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "다시 원래 자리로",
+   "fromSec": 36.513,
+   "durSec": 3.374,
+   "words": [
+    {
+     "text": "결국",
+     "startMs": -184,
+     "endMs": 293
+    },
+    {
+     "text": "경판은",
+     "startMs": 304,
+     "endMs": 952
+    },
+    {
+     "text": "다시",
+     "startMs": 1065,
+     "endMs": 1497
+    },
+    {
+     "text": "장경판전으로",
+     "startMs": 1508,
+     "endMs": 2395
+    },
+    {
+     "text": "돌아왔습니다",
+     "startMs": 2406,
+     "endMs": 3395
+    }
+   ],
+   "from": 1095,
+   "dur": 102
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "key": "1995년 세계유산",
+   "fromSec": 39.887,
+   "durSec": 5.678,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -185,
+     "endMs": 269
+    },
+    {
+     "text": "더",
+     "startMs": 280,
+     "endMs": 735
+    },
+    {
+     "text": "이",
+     "startMs": 1639,
+     "endMs": 1901
+    },
+    {
+     "text": "건물은",
+     "startMs": 1912,
+     "endMs": 2400
+    },
+    {
+     "text": "1995년",
+     "startMs": 2412,
+     "endMs": 3526
+    },
+    {
+     "text": "유네스코",
+     "startMs": 3628,
+     "endMs": 4298
+    },
+    {
+     "text": "세계유산이",
+     "startMs": 4310,
+     "endMs": 4946
+    },
+    {
+     "text": "됐습니다",
+     "startMs": 4957,
+     "endMs": 5696
+    }
+   ],
+   "from": 1197,
+   "dur": 170
+  },
+  {
+   "kind": "cta",
+   "fromSec": 45.566,
+   "durSec": 6.424,
+   "words": [
+    {
+     "text": "전기도",
+     "startMs": -170,
+     "endMs": 409
+    },
+    {
+     "text": "기계도",
+     "startMs": 420,
+     "endMs": 818
+    },
+    {
+     "text": "없이",
+     "startMs": 829,
+     "endMs": 1170
+    },
+    {
+     "text": "500년",
+     "startMs": 1181,
+     "endMs": 1897
+    },
+    {
+     "text": "선조들의",
+     "startMs": 2022,
+     "endMs": 2693
+    },
+    {
+     "text": "지혜",
+     "startMs": 2704,
+     "endMs": 2931
+    },
+    {
+     "text": "놀랍지",
+     "startMs": 2943,
+     "endMs": 3375
+    },
+    {
+     "text": "않나요",
+     "startMs": 3386,
+     "endMs": 4136
+    },
+    {
+     "text": "댓글로",
+     "startMs": 4963,
+     "endMs": 5543
+    },
+    {
+     "text": "알려",
+     "startMs": 5554,
+     "endMs": 5804
+    },
+    {
+     "text": "주세요",
+     "startMs": 5815,
+     "endMs": 6520
+    }
+   ],
+   "from": 1367,
+   "dur": 193
+  },
+  {
+   "kind": "outro",
+   "fromSec": 51.99,
+   "durSec": 4.587,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -181,
+     "endMs": 806
+    },
+    {
+     "text": "구독",
+     "startMs": 818,
+     "endMs": 1488
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1579,
+     "endMs": 2625
+    },
+    {
+     "text": "알림",
+     "startMs": 2693,
+     "endMs": 3102
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3113,
+     "endMs": 3704
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 3716,
+     "endMs": 4716
+    }
+   ],
+   "from": 1560,
+   "dur": 155
+  }
+ ]
+}
