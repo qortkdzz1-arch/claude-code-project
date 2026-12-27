@@ -1,13 +1,13 @@
 {
  "fps": 30,
- "durationInFrames": 1646,
+ "durationInFrames": 1594,
  "voice": "ko-KR-InJoonNeural",
  "title": "튼튼한 빌딩은 흔들리지 않는다? 정반대입니다",
  "scenes": [
   {
    "kind": "hook",
    "fromSec": 0.0,
-   "durSec": 9.677,
+   "durSec": 7.944,
    "words": [
     {
      "text": "초고층",
@@ -45,44 +45,39 @@
      "endMs": 3898
     },
     {
-     "text": "상식",
-     "startMs": 3601,
-     "endMs": 4146
-    },
-    {
-     "text": "파괴",
-     "startMs": 4158,
-     "endMs": 4692
+     "text": "근데",
+     "startMs": 3559,
+     "endMs": 4082
     },
     {
      "text": "정반대입니다",
-     "startMs": 5583,
-     "endMs": 6946
+     "startMs": 4093,
+     "endMs": 5218
     },
     {
      "text": "일부러",
-     "startMs": 7858,
-     "endMs": 8358
+     "startMs": 6125,
+     "endMs": 6625
     },
     {
      "text": "흔들리게",
-     "startMs": 8369,
-     "endMs": 8914
+     "startMs": 6636,
+     "endMs": 7182
     },
     {
      "text": "짓습니다",
-     "startMs": 8926,
-     "endMs": 9676
+     "startMs": 7193,
+     "endMs": 7943
     }
    ],
    "from": 0,
-   "dur": 290
+   "dur": 238
   },
   {
    "kind": "item",
    "id": 1,
    "key": "딱딱하면 부러진다",
-   "fromSec": 9.677,
+   "fromSec": 7.944,
    "durSec": 4.869,
    "words": [
     {
@@ -136,14 +131,14 @@
      "endMs": 4918
     }
    ],
-   "from": 290,
+   "from": 238,
    "dur": 146
   },
   {
    "kind": "item",
    "id": 2,
    "key": "갈대처럼 휘어서 버틴다",
-   "fromSec": 14.546,
+   "fromSec": 12.813,
    "durSec": 5.133,
    "words": [
     {
@@ -192,14 +187,14 @@
      "endMs": 5146
     }
    ],
-   "from": 436,
+   "from": 384,
    "dur": 154
   },
   {
    "kind": "item",
    "id": 3,
    "key": "꼭대기는 수십 cm 흔들린다",
-   "fromSec": 19.679,
+   "fromSec": 17.946,
    "durSec": 4.208,
    "words": [
     {
@@ -243,12 +238,12 @@
      "endMs": 4241
     }
    ],
-   "from": 590,
+   "from": 538,
    "dur": 127
   },
   {
    "kind": "twist",
-   "fromSec": 23.887,
+   "fromSec": 22.154,
    "durSec": 7.925,
    "words": [
     {
@@ -318,14 +313,14 @@
     }
    ],
    "revealSec": 2.768,
-   "from": 717,
+   "from": 665,
    "dur": 237
   },
   {
    "kind": "item",
    "id": 4,
    "key": "반대로 흔들려 잡아준다",
-   "fromSec": 31.812,
+   "fromSec": 30.079,
    "durSec": 5.452,
    "words": [
     {
@@ -379,14 +374,14 @@
      "endMs": 5467
     }
    ],
-   "from": 954,
+   "from": 902,
    "dur": 164
   },
   {
    "kind": "item",
    "id": 5,
    "key": "2015년 태풍, 1m 움직임",
-   "fromSec": 37.264,
+   "fromSec": 35.531,
    "durSec": 6.733,
    "words": [
     {
@@ -445,12 +440,12 @@
      "endMs": 6753
     }
    ],
-   "from": 1118,
+   "from": 1066,
    "dur": 202
   },
   {
    "kind": "cta",
-   "fromSec": 43.997,
+   "fromSec": 42.264,
    "durSec": 5.687,
    "words": [
     {
@@ -489,12 +484,12 @@
      "endMs": 5782
     }
    ],
-   "from": 1320,
+   "from": 1268,
    "dur": 171
   },
   {
    "kind": "outro",
-   "fromSec": 49.684,
+   "fromSec": 47.951,
    "durSec": 4.587,
    "words": [
     {
@@ -528,7 +523,7 @@
      "endMs": 4716
     }
    ],
-   "from": 1491,
+   "from": 1439,
    "dur": 155
   }
  ]

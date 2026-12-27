@@ -72,7 +72,7 @@ const Stamp: React.FC<{ s: number; text: string; top?: number }> = ({ s, text, t
 const HookScene: React.FC<{ s: Scene }> = ({ s }) => {
   const f = useCurrentFrame();
   const punch = interpolate(f, [0, 8], [1.12, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const boom = at(s, "상식", 130);
+  const boom = at(s, "정반대", 130);
   const on = f >= boom;
   const bend = on ? 55 * Math.sin((f - boom) / 8) * lin(f, boom, boom + 20) : 0;
   return (
@@ -87,7 +87,7 @@ const HookScene: React.FC<{ s: Scene }> = ({ s }) => {
         <Wind f={f} o={on ? 1 : 0} />
         <Tower bend={bend} />
       </ArtBox>
-      <Stamp s={on ? sp(f, boom, 9) : 0} text="상식 파괴!" top={720} />
+      <Stamp s={on ? sp(f, boom, 9) : 0} text="정반대!" top={720} />
       <Captions words={s.words} y={1230} />
     </Stage>
   );
@@ -258,7 +258,7 @@ export const Sway: React.FC = () => (
       </Sequence>
     ))}
     <TopTitle />
-    <Header series="상식 파괴" light />
+    <Header series="건축 미스터리" light />
     <Audio src={staticFile("sway/mix.wav")} />
   </AbsoluteFill>
 );
