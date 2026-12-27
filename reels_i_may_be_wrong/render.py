@@ -21,7 +21,7 @@ SANS = "/usr/share/fonts/truetype/nanum/NanumBarunGothicBold.ttf"
 TEXT_CY = 1130                     # 본문 세로 중심 (릴스 UI를 피한 위치)
 MAXW = 900
 
-SRC = cv2.cvtColor(cv2.imread("forest_clean.png"), cv2.COLOR_BGR2RGB)
+SRC = cv2.cvtColor(cv2.imread("forest_gen.png"), cv2.COLOR_BGR2RGB)
 SH, SW = SRC.shape[:2]
 starts = np.cumsum([0] + [s["d"] for s in SCENES])
 TOTAL = int(round(starts[-1] * FPS))
@@ -31,7 +31,7 @@ def ease_out(x): x = min(max(x, 0.0), 1.0); return 1 - (1 - x) ** 3
 
 # ---------- 배경 ----------
 _gy = np.linspace(0, 1, H)[:, None]
-SHADE = (0.92 - 0.18 * np.exp(-((_gy - 0.42) / 0.25) ** 2)          # 가운데는 조금 밝게
+SHADE = (0.74 - 0.15 * np.exp(-((_gy - 0.42) / 0.25) ** 2)          # 가운데는 조금 밝게
          - 0.10 * np.clip((_gy - 0.55) / 0.45, 0, 1)) [..., None]
 SHADE = SHADE * (1 - 0.55 * np.clip((0.16 - _gy) / 0.16, 0, 1))[..., None]  # 위쪽 어둡게
 _gx = np.linspace(-1, 1, W)[None, :]
