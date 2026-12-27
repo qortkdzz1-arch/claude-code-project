@@ -7,6 +7,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from render import SRC, SH, SW, font, line_image, SERIF, SANS, YELLOW, WHITE, COVER
 
 W, H = 1080, 1350
+HANDLE = "@bookdding_un"
 os.makedirs("cards", exist_ok=True)
 
 # kind: cover / text / book.  cam=(가로,세로,확대)
@@ -57,7 +58,7 @@ def paste_lines(img, lines, fnt, cy=None, top=None, step=None):
 def chrome(img, k):
     d = ImageDraw.Draw(img)
     f = font(SANS, 28)
-    d.text((70, 60), "내가 틀릴 수도 있습니다", font=f, fill=(230, 225, 210))
+    d.text((70, 60), HANDLE, font=font(SANS, 30), fill=(245, 240, 225))
     t = f"{k:02d} / {len(CARDS):02d}"
     d.text((W - 70 - f.getlength(t), 60), t, font=f, fill=(230, 225, 210))
     if k < len(CARDS):
@@ -82,6 +83,7 @@ for k, c in enumerate(CARDS, 1):
         d.rounded_rectangle((x0, end + 30, x0 + tw + 70, end + 100), radius=35, fill=(222, 45, 45))
         d.text((x0 + 35, end + 43), c["pill"], font=fp, fill="white")
         d.text((70, 60), "오늘의 책", font=font(SANS, 30), fill=YELLOW)
+        fh = font(SANS, 32); d.text(((W - fh.getlength(HANDLE)) / 2, 170), HANDLE, font=fh, fill=(245, 240, 225))
     elif kind == "book":
         img = Image.fromarray(grain(bg(c["cam"], 0.38), k))
         cw = 400; ch = int(COVER.height * cw / COVER.width)

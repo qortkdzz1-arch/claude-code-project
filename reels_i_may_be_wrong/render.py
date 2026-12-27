@@ -170,7 +170,17 @@ def draw_text(frame, i, local):
             dy = int((1 - p) * 60 - 8 * math.sin(local * 1.2))
         layer = im if a >= 0.999 else _fade(im, a)
         pil.paste(layer, (x, y + dy), layer)
+    hm = handle_mark()
+    pil.paste(hm, ((W - hm.width) // 2, 230), hm)
     return np.asarray(pil)
+
+HANDLE = "@bookdding_un"
+_hm = []
+def handle_mark():
+    """화면 위쪽에 계속 떠 있는 계정 이름 (릴스 상단 UI 아래)"""
+    if not _hm:
+        im = line_image(HANDLE, font(SANS, 34)); _hm.append(_fade(im, 0.85))
+    return _hm[0]
 
 def _fade(im, a):
     im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a))); return im
