@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_hangang/`: 만약 한강 물이 사라진다면? (9컷, 녹아드는 전환, 마지막에 한강의 역할 정리, 38.7초, 썸네일 3종)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/hangang/`
 - `shorts_shoe/`: 운동화 맨 위 남는 구멍, 장식이 아닙니다 (12컷·그림 9종, 녹아드는 전환, 32.0초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/shoe/`
 - `shorts_jeans/`: 청바지 작은 주머니, 동전 넣으라고 만든 게 아닙니다 (10컷·그림 8종, 녹아드는 전환, 35.2초, 썸네일 3종)

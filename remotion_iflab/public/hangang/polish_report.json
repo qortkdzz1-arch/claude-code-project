@@ -1,0 +1,59 @@
+{
+ "target_rate": 7.58,
+ "segments": [
+  {
+   "text": "만약 한강 물이 하루아침에 사라진다면, 서울",
+   "rate_before": 7.54,
+   "tempo": 1.005,
+   "gain_db": 1.4
+  },
+  {
+   "text": "가장 먼저 수돗물이 끊깁니다. 서울과 수도권",
+   "rate_before": 7.05,
+   "tempo": 1.075,
+   "gain_db": -0.2
+  },
+  {
+   "text": "물고기와 새가 사라지고, 강바닥 진흙이 드러",
+   "rate_before": 7.58,
+   "tempo": 1.0,
+   "gain_db": 0.3
+  },
+  {
+   "text": "한여름엔 더 더워집니다. 강을 따라 불던 시",
+   "rate_before": 7.67,
+   "tempo": 0.989,
+   "gain_db": 0.2
+  },
+  {
+   "text": "그럼 홍수는 없어질까요?",
+   "rate_before": 6.96,
+   "tempo": 1.08,
+   "gain_db": -0.6
+  },
+  {
+   "text": "반대입니다! 빗물이 빠져나갈 가장 큰 길이 ",
+   "rate_before": 7.67,
+   "tempo": 0.988,
+   "gain_db": 0.8
+  },
+  {
+   "text": "결국 한강은 그냥 풍경이 아니라, 우리의 수",
+   "rate_before": 7.81,
+   "tempo": 0.97,
+   "gain_db": -0.2
+  },
+  {
+   "text": "오늘 한강 지나가면 한 번 고마워해 주세요!",
+   "rate_before": 7.84,
+   "tempo": 0.967,
+   "gain_db": -1.1
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요, 알림 설정까지 ",
+   "rate_before": 7.28,
+   "tempo": 1.041,
+   "gain_db": 0.0
+  }
+ ]
+}

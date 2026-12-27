@@ -1,0 +1,504 @@
+{
+ "fps": 30,
+ "durationInFrames": 1160,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 한강 물이 사라진다면?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.655,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -149,
+     "endMs": 264
+    },
+    {
+     "text": "한강",
+     "startMs": 275,
+     "endMs": 596
+    },
+    {
+     "text": "물이",
+     "startMs": 606,
+     "endMs": 803
+    },
+    {
+     "text": "하루아침에",
+     "startMs": 814,
+     "endMs": 1311
+    },
+    {
+     "text": "사라진다면",
+     "startMs": 1322,
+     "endMs": 2089
+    },
+    {
+     "text": "서울은",
+     "startMs": 2239,
+     "endMs": 2633
+    },
+    {
+     "text": "어떻게",
+     "startMs": 2643,
+     "endMs": 2954
+    },
+    {
+     "text": "될까요",
+     "startMs": 2965,
+     "endMs": 3732
+    }
+   ],
+   "from": 0,
+   "dur": 110
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "수돗물이 끊긴다",
+   "fromSec": 3.655,
+   "durSec": 5.212,
+   "words": [
+    {
+     "text": "가장",
+     "startMs": -164,
+     "endMs": 242
+    },
+    {
+     "text": "먼저",
+     "startMs": 251,
+     "endMs": 513
+    },
+    {
+     "text": "수돗물이",
+     "startMs": 523,
+     "endMs": 949
+    },
+    {
+     "text": "끊깁니다",
+     "startMs": 958,
+     "endMs": 1636
+    },
+    {
+     "text": "서울과",
+     "startMs": 1816,
+     "endMs": 2137
+    },
+    {
+     "text": "수도권",
+     "startMs": 2146,
+     "endMs": 2640
+    },
+    {
+     "text": "약",
+     "startMs": 2650,
+     "endMs": 2815
+    },
+    {
+     "text": "2천",
+     "startMs": 2824,
+     "endMs": 3115
+    },
+    {
+     "text": "6백만",
+     "startMs": 3125,
+     "endMs": 3502
+    },
+    {
+     "text": "명이",
+     "startMs": 3512,
+     "endMs": 3917
+    },
+    {
+     "text": "한강",
+     "startMs": 4019,
+     "endMs": 4256
+    },
+    {
+     "text": "물을",
+     "startMs": 4266,
+     "endMs": 4469
+    },
+    {
+     "text": "마시거든요",
+     "startMs": 4479,
+     "endMs": 5244
+    }
+   ],
+   "from": 110,
+   "dur": 156
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "강바닥이 드러난다",
+   "fromSec": 8.867,
+   "durSec": 4.034,
+   "words": [
+    {
+     "text": "물고기와",
+     "startMs": -186,
+     "endMs": 500
+    },
+    {
+     "text": "새가",
+     "startMs": 511,
+     "endMs": 761
+    },
+    {
+     "text": "사라지고",
+     "startMs": 771,
+     "endMs": 1417
+    },
+    {
+     "text": "강바닥",
+     "startMs": 1539,
+     "endMs": 1926
+    },
+    {
+     "text": "진흙이",
+     "startMs": 1937,
+     "endMs": 2270
+    },
+    {
+     "text": "드러나",
+     "startMs": 2280,
+     "endMs": 2593
+    },
+    {
+     "text": "냄새와",
+     "startMs": 2603,
+     "endMs": 3041
+    },
+    {
+     "text": "먼지가",
+     "startMs": 3051,
+     "endMs": 3405
+    },
+    {
+     "text": "날리죠",
+     "startMs": 3416,
+     "endMs": 4041
+    }
+   ],
+   "from": 266,
+   "dur": 121
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "더 더워진다",
+   "fromSec": 12.901,
+   "durSec": 4.111,
+   "words": [
+    {
+     "text": "한여름엔",
+     "startMs": -173,
+     "endMs": 500
+    },
+    {
+     "text": "더",
+     "startMs": 511,
+     "endMs": 711
+    },
+    {
+     "text": "더워집니다",
+     "startMs": 722,
+     "endMs": 1522
+    },
+    {
+     "text": "강을",
+     "startMs": 1708,
+     "endMs": 1915
+    },
+    {
+     "text": "따라",
+     "startMs": 1925,
+     "endMs": 2167
+    },
+    {
+     "text": "불던",
+     "startMs": 2178,
+     "endMs": 2484
+    },
+    {
+     "text": "시원한",
+     "startMs": 2494,
+     "endMs": 2863
+    },
+    {
+     "text": "바람이",
+     "startMs": 2873,
+     "endMs": 3200
+    },
+    {
+     "text": "사라지니까요",
+     "startMs": 3210,
+     "endMs": 4169
+    }
+   ],
+   "from": 387,
+   "dur": 123
+  },
+  {
+   "kind": "twist",
+   "fromSec": 17.012,
+   "durSec": 6.586,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -142,
+     "endMs": 195
+    },
+    {
+     "text": "홍수는",
+     "startMs": 205,
+     "endMs": 639
+    },
+    {
+     "text": "없어질까요",
+     "startMs": 648,
+     "endMs": 1545
+    },
+    {
+     "text": "반대입니다",
+     "startMs": 1542,
+     "endMs": 2512
+    },
+    {
+     "text": "빗물이",
+     "startMs": 2718,
+     "endMs": 3002
+    },
+    {
+     "text": "빠져나갈",
+     "startMs": 3012,
+     "endMs": 3508
+    },
+    {
+     "text": "가장",
+     "startMs": 3518,
+     "endMs": 3792
+    },
+    {
+     "text": "큰",
+     "startMs": 3803,
+     "endMs": 4003
+    },
+    {
+     "text": "길이",
+     "startMs": 4014,
+     "endMs": 4235
+    },
+    {
+     "text": "사라져서",
+     "startMs": 4246,
+     "endMs": 4924
+    },
+    {
+     "text": "큰비가",
+     "startMs": 5035,
+     "endMs": 5311
+    },
+    {
+     "text": "오면",
+     "startMs": 5321,
+     "endMs": 5595
+    },
+    {
+     "text": "더",
+     "startMs": 5606,
+     "endMs": 5753
+    },
+    {
+     "text": "위험해져요",
+     "startMs": 5764,
+     "endMs": 6723
+    }
+   ],
+   "revealSec": 1.767,
+   "from": 510,
+   "dur": 198
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "한강의 역할",
+   "fromSec": 23.598,
+   "durSec": 5.803,
+   "words": [
+    {
+     "text": "결국",
+     "startMs": -159,
+     "endMs": 291
+    },
+    {
+     "text": "한강은",
+     "startMs": 302,
+     "endMs": 763
+    },
+    {
+     "text": "그냥",
+     "startMs": 774,
+     "endMs": 1107
+    },
+    {
+     "text": "풍경이",
+     "startMs": 1118,
+     "endMs": 1536
+    },
+    {
+     "text": "아니라",
+     "startMs": 1547,
+     "endMs": 2018
+    },
+    {
+     "text": "우리의",
+     "startMs": 2132,
+     "endMs": 2355
+    },
+    {
+     "text": "수도꼭지이자",
+     "startMs": 2366,
+     "endMs": 3317
+    },
+    {
+     "text": "에어컨이자",
+     "startMs": 3430,
+     "endMs": 4172
+    },
+    {
+     "text": "거대한",
+     "startMs": 4286,
+     "endMs": 4605
+    },
+    {
+     "text": "배수로였던",
+     "startMs": 4616,
+     "endMs": 5206
+    },
+    {
+     "text": "겁니다",
+     "startMs": 5217,
+     "endMs": 5840
+    }
+   ],
+   "from": 708,
+   "dur": 174
+  },
+  {
+   "kind": "cta",
+   "fromSec": 29.401,
+   "durSec": 5.212,
+   "words": [
+    {
+     "text": "오늘",
+     "startMs": -165,
+     "endMs": 243
+    },
+    {
+     "text": "한강",
+     "startMs": 254,
+     "endMs": 534
+    },
+    {
+     "text": "지나가면",
+     "startMs": 545,
+     "endMs": 1094
+    },
+    {
+     "text": "한",
+     "startMs": 1105,
+     "endMs": 1506
+    },
+    {
+     "text": "번",
+     "startMs": 1517,
+     "endMs": 1689
+    },
+    {
+     "text": "고마워해",
+     "startMs": 1700,
+     "endMs": 2142
+    },
+    {
+     "text": "주세요",
+     "startMs": 2152,
+     "endMs": 2717
+    },
+    {
+     "text": "여러분의",
+     "startMs": 2872,
+     "endMs": 3190
+    },
+    {
+     "text": "한강",
+     "startMs": 3201,
+     "endMs": 3524
+    },
+    {
+     "text": "추억도",
+     "startMs": 3535,
+     "endMs": 3955
+    },
+    {
+     "text": "댓글로",
+     "startMs": 3966,
+     "endMs": 4353
+    },
+    {
+     "text": "남겨",
+     "startMs": 4364,
+     "endMs": 4644
+    },
+    {
+     "text": "주세요",
+     "startMs": 4655,
+     "endMs": 5312
+    }
+   ],
+   "from": 882,
+   "dur": 156
+  },
+  {
+   "kind": "outro",
+   "fromSec": 34.613,
+   "durSec": 3.448,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -163,
+     "endMs": 707
+    },
+    {
+     "text": "구독",
+     "startMs": 717,
+     "endMs": 1173
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1278,
+     "endMs": 1816
+    },
+    {
+     "text": "알림",
+     "startMs": 1922,
+     "endMs": 2142
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2152,
+     "endMs": 2672
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2682,
+     "endMs": 3562
+    }
+   ],
+   "from": 1038,
+   "dur": 122
+  }
+ ]
+}
