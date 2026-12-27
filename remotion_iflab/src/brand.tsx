@@ -20,8 +20,8 @@ export const BODY = "NotoSansKR";
 loadFont({ family: TITLE, url: staticFile("BlackHanSans.ttf") });
 loadFont({ family: BODY, url: staticFile("NotoSansKR.ttf"), weight: "100 900" });
 
-// 만약연구소 header: watermark + series tag, kept below the top status area
-export const Header: React.FC<{ series: string; light?: boolean }> = ({ series, light }) => (
+// series tag (+ optional channel watermark, off by default since the channel was renamed), kept below the top status area
+export const Header: React.FC<{ series: string; light?: boolean; channel?: string }> = ({ series, light, channel }) => (
   <div
     style={{
       position: "absolute",
@@ -45,9 +45,11 @@ export const Header: React.FC<{ series: string; light?: boolean }> = ({ series, 
     >
       {series}
     </div>
-    <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 34, color: light ? "rgba(14,27,52,0.7)" : "rgba(240,246,255,0.75)" }}>
-      만약연구소
-    </div>
+    {channel && (
+      <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 34, color: light ? "rgba(14,27,52,0.7)" : "rgba(240,246,255,0.75)" }}>
+        {channel}
+      </div>
+    )}
   </div>
 );
 

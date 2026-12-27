@@ -26,6 +26,9 @@ import { PenCap } from "./pencap/PenCap";
 import { Fuel } from "./fuel/Fuel";
 import { Sanxia } from "./sanxia/Sanxia";
 import { Jeans } from "./jeans/Jeans";
+import { Shoe } from "./shoe/Shoe";
+import { ShoeThumbPro } from "./shoe/ThumbPro";
+import shoe from "../public/shoe/timeline.json";
 import { JeansThumbPro } from "./jeans/ThumbPro";
 import jeans from "../public/jeans/timeline.json";
 import { SanxiaThumbPro } from "./sanxia/ThumbPro";
@@ -117,6 +120,13 @@ export const RemotionRoot = () => {
       <Composition id="JnPro-compare-v" component={JeansThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="JnPro-number-h" component={JeansThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="JnPro-number-v" component={JeansThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="ShPro-circle-h" component={ShoeThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="ShPro-circle-v" component={ShoeThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="ShPro-compare-h" component={ShoeThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="ShPro-compare-v" component={ShoeThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="ShPro-number-h" component={ShoeThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="ShPro-number-v" component={ShoeThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Shoe" component={Shoe} durationInFrames={shoe.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Jeans" component={Jeans} durationInFrames={jeans.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Sanxia" component={Sanxia} durationInFrames={sanxia.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Fuel" component={Fuel} durationInFrames={fuel.durationInFrames} fps={30} width={1080} height={1920} />

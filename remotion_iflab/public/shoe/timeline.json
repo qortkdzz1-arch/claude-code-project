@@ -1,0 +1,469 @@
+{
+ "fps": 30,
+ "durationInFrames": 961,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "운동화 맨 위 남는 구멍, 장식이 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 2.752,
+   "words": [
+    {
+     "text": "운동화",
+     "startMs": -180,
+     "endMs": 332
+    },
+    {
+     "text": "맨",
+     "startMs": 342,
+     "endMs": 519
+    },
+    {
+     "text": "위에",
+     "startMs": 529,
+     "endMs": 697
+    },
+    {
+     "text": "남는",
+     "startMs": 707,
+     "endMs": 1111
+    },
+    {
+     "text": "이",
+     "startMs": 1121,
+     "endMs": 1220
+    },
+    {
+     "text": "구멍",
+     "startMs": 1230,
+     "endMs": 1713
+    },
+    {
+     "text": "장식이",
+     "startMs": 1820,
+     "endMs": 2136
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 2145,
+     "endMs": 2797
+    }
+   ],
+   "from": 0,
+   "dur": 83
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "다들 비워 둔다",
+   "fromSec": 2.752,
+   "durSec": 2.153,
+   "words": [
+    {
+     "text": "대부분",
+     "startMs": -167,
+     "endMs": 391
+    },
+    {
+     "text": "이",
+     "startMs": 401,
+     "endMs": 490
+    },
+    {
+     "text": "구멍은",
+     "startMs": 500,
+     "endMs": 929
+    },
+    {
+     "text": "그냥",
+     "startMs": 939,
+     "endMs": 1258
+    },
+    {
+     "text": "비워",
+     "startMs": 1268,
+     "endMs": 1477
+    },
+    {
+     "text": "두는데요",
+     "startMs": 1487,
+     "endMs": 2245
+    }
+   ],
+   "from": 83,
+   "dur": 64
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "뒤꿈치 들썩 물집",
+   "fromSec": 4.905,
+   "durSec": 4.124,
+   "words": [
+    {
+     "text": "그러면",
+     "startMs": -157,
+     "endMs": 331
+    },
+    {
+     "text": "걷거나",
+     "startMs": 342,
+     "endMs": 696
+    },
+    {
+     "text": "달릴",
+     "startMs": 706,
+     "endMs": 1019
+    },
+    {
+     "text": "때",
+     "startMs": 1029,
+     "endMs": 1217
+    },
+    {
+     "text": "뒤꿈치가",
+     "startMs": 1227,
+     "endMs": 1769
+    },
+    {
+     "text": "들썩이면서",
+     "startMs": 1779,
+     "endMs": 2600
+    },
+    {
+     "text": "물집이",
+     "startMs": 2710,
+     "endMs": 3030
+    },
+    {
+     "text": "잡히기",
+     "startMs": 3041,
+     "endMs": 3426
+    },
+    {
+     "text": "쉽습니다",
+     "startMs": 3437,
+     "endMs": 4166
+    }
+   ],
+   "from": 147,
+   "dur": 124
+  },
+  {
+   "kind": "twist",
+   "fromSec": 9.029,
+   "durSec": 4.104,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -152,
+     "endMs": 290
+    },
+    {
+     "text": "이",
+     "startMs": 300,
+     "endMs": 435
+    },
+    {
+     "text": "구멍은",
+     "startMs": 445,
+     "endMs": 985
+    },
+    {
+     "text": "뒤꿈치를",
+     "startMs": 1133,
+     "endMs": 1864
+    },
+    {
+     "text": "꽉",
+     "startMs": 1874,
+     "endMs": 2094
+    },
+    {
+     "text": "잡아",
+     "startMs": 2377,
+     "endMs": 2554
+    },
+    {
+     "text": "주는",
+     "startMs": 2565,
+     "endMs": 3024
+    },
+    {
+     "text": "힐락",
+     "startMs": 3149,
+     "endMs": 3334
+    },
+    {
+     "text": "구멍입니다",
+     "startMs": 3345,
+     "endMs": 4096
+    }
+   ],
+   "revealSec": 1.346,
+   "from": 271,
+   "dur": 123
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "묶는 법",
+   "fromSec": 13.133,
+   "durSec": 6.241,
+   "words": [
+    {
+     "text": "같은",
+     "startMs": -186,
+     "endMs": 300
+    },
+    {
+     "text": "쪽",
+     "startMs": 311,
+     "endMs": 495
+    },
+    {
+     "text": "구멍에",
+     "startMs": 506,
+     "endMs": 820
+    },
+    {
+     "text": "끈을",
+     "startMs": 831,
+     "endMs": 1070
+    },
+    {
+     "text": "넣어",
+     "startMs": 1080,
+     "endMs": 1297
+    },
+    {
+     "text": "작은",
+     "startMs": 1308,
+     "endMs": 1633
+    },
+    {
+     "text": "고리를",
+     "startMs": 1644,
+     "endMs": 1958
+    },
+    {
+     "text": "만들고",
+     "startMs": 1969,
+     "endMs": 2587
+    },
+    {
+     "text": "끈을",
+     "startMs": 2702,
+     "endMs": 2889
+    },
+    {
+     "text": "반대쪽",
+     "startMs": 2900,
+     "endMs": 3301
+    },
+    {
+     "text": "고리에",
+     "startMs": 3312,
+     "endMs": 3626
+    },
+    {
+     "text": "엇갈려",
+     "startMs": 3637,
+     "endMs": 4037
+    },
+    {
+     "text": "끼운",
+     "startMs": 4048,
+     "endMs": 4287
+    },
+    {
+     "text": "다음",
+     "startMs": 4297,
+     "endMs": 4720
+    },
+    {
+     "text": "아래로",
+     "startMs": 4865,
+     "endMs": 5097
+    },
+    {
+     "text": "당겨",
+     "startMs": 5108,
+     "endMs": 5390
+    },
+    {
+     "text": "묶으면",
+     "startMs": 5401,
+     "endMs": 5845
+    },
+    {
+     "text": "끝",
+     "startMs": 5856,
+     "endMs": 6256
+    }
+   ],
+   "from": 394,
+   "dur": 187
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "너무 세게는 금지",
+   "fromSec": 19.375,
+   "durSec": 4.323,
+   "words": [
+    {
+     "text": "단",
+     "startMs": -171,
+     "endMs": 394
+    },
+    {
+     "text": "너무",
+     "startMs": 542,
+     "endMs": 736
+    },
+    {
+     "text": "세게",
+     "startMs": 746,
+     "endMs": 987
+    },
+    {
+     "text": "당기면",
+     "startMs": 998,
+     "endMs": 1417
+    },
+    {
+     "text": "발등이",
+     "startMs": 1427,
+     "endMs": 1836
+    },
+    {
+     "text": "아프니까",
+     "startMs": 1846,
+     "endMs": 2454
+    },
+    {
+     "text": "손가락",
+     "startMs": 2574,
+     "endMs": 2921
+    },
+    {
+     "text": "하나",
+     "startMs": 2931,
+     "endMs": 3151
+    },
+    {
+     "text": "들어갈",
+     "startMs": 3162,
+     "endMs": 3497
+    },
+    {
+     "text": "정도로만요",
+     "startMs": 3507,
+     "endMs": 4398
+    }
+   ],
+   "from": 581,
+   "dur": 130
+  },
+  {
+   "kind": "cta",
+   "fromSec": 23.698,
+   "durSec": 4.209,
+   "words": [
+    {
+     "text": "지금",
+     "startMs": -193,
+     "endMs": 271
+    },
+    {
+     "text": "신발장",
+     "startMs": 282,
+     "endMs": 746
+    },
+    {
+     "text": "가서",
+     "startMs": 757,
+     "endMs": 1067
+    },
+    {
+     "text": "바로",
+     "startMs": 1078,
+     "endMs": 1343
+    },
+    {
+     "text": "해",
+     "startMs": 1354,
+     "endMs": 1454
+    },
+    {
+     "text": "보세요",
+     "startMs": 1465,
+     "endMs": 2067
+    },
+    {
+     "text": "운동하는",
+     "startMs": 2226,
+     "endMs": 2632
+    },
+    {
+     "text": "친구한테도",
+     "startMs": 2643,
+     "endMs": 3262
+    },
+    {
+     "text": "공유해",
+     "startMs": 3273,
+     "endMs": 3616
+    },
+    {
+     "text": "주세요",
+     "startMs": 3627,
+     "endMs": 4324
+    }
+   ],
+   "from": 711,
+   "dur": 126
+  },
+  {
+   "kind": "outro",
+   "fromSec": 27.906,
+   "durSec": 3.527,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -167,
+     "endMs": 723
+    },
+    {
+     "text": "구독",
+     "startMs": 733,
+     "endMs": 1200
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1309,
+     "endMs": 1859
+    },
+    {
+     "text": "알림",
+     "startMs": 1968,
+     "endMs": 2193
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2203,
+     "endMs": 2736
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2746,
+     "endMs": 3648
+    }
+   ],
+   "from": 837,
+   "dur": 124
+  }
+ ]
+}
