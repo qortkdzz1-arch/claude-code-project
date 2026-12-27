@@ -51,14 +51,25 @@ def trim(x, words):
 cache = os.path.join(OUT, "tts_cache.json")
 cached = json.load(open(cache)) if os.path.exists(cache) else {}
 if cached.get("voice") != VOICE: cached = {"voice": VOICE}
-voice_parts, scenes, t = [], [], 0.0
+segs = []
 for si, sc in enumerate(script["scenes"]):
-    start = t; t += LEAD; words_rel = []
     for gi, text in enumerate(sc["segs"]):
         key = f"{si}_{gi}"; mp3 = os.path.join(OUT, f"v{key}.mp3")
         if key not in cached or cached[key]["text"] != text or not os.path.exists(mp3):
             cached[key] = {"text": text, "words": asyncio.run(tts(text, mp3))}
         x, w = trim(pcm(mp3), cached[key]["words"])
+        segs.append({"si": si, "gi": gi, "x": x, "words": w, "text": text})
+# POLISH=1: 0.1 s frame analysis, natural pauses, even rate and level (tools/narration_qc.py)
+if os.environ.get("POLISH", "1") == "1":
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
+    from narration_qc import polish_all
+    segs, rep = polish_all(segs)
+    json.dump(rep, open(os.path.join(OUT, "polish_report.json"), "w"), ensure_ascii=False, indent=1)
+voice_parts, scenes, t = [], [], 0.0
+for si, sc in enumerate(script["scenes"]):
+    start = t; t += LEAD; words_rel = []
+    for seg in [s for s in segs if s["si"] == si]:
+        gi, x, w = seg["gi"], seg["x"], seg["words"]
         if gi > 0: t += REVEAL_PAUSE if sc["kind"] == "twist" else SEG_GAP
         voice_parts.append((t, x))
         words_rel += [{"text": ww, "startMs": int((t - start + s) * 1000), "endMs": int((t - start + e) * 1000)} for s, e, ww in w]

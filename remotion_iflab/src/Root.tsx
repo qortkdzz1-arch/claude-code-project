@@ -21,6 +21,9 @@ import { Cheoma } from "./cheoma/Cheoma";
 import { EscalatorShort } from "./escalator/EscalatorShort";
 import { EscalatorV2 } from "./escalator/V2";
 import { PhoneRice } from "./phonerice/PhoneRice";
+import { Elevator } from "./elevator/Elevator";
+import { ElevatorThumbPro } from "./elevator/ThumbPro";
+import elevator from "../public/elevator/timeline.json";
 import { PhoneRiceThumbPro } from "./phonerice/ThumbPro";
 import phonerice from "../public/phonerice/timeline.json";
 import { EscalatorThumbPro } from "./escalator/ThumbPro";
@@ -72,6 +75,13 @@ export const RemotionRoot = () => {
       <Composition id="PRPro-compare-v" component={PhoneRiceThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="PRPro-number-h" component={PhoneRiceThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="PRPro-number-v" component={PhoneRiceThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="ElPro-circle-h" component={ElevatorThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="ElPro-circle-v" component={ElevatorThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="ElPro-compare-h" component={ElevatorThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="ElPro-compare-v" component={ElevatorThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="ElPro-number-h" component={ElevatorThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="ElPro-number-v" component={ElevatorThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Elevator" component={Elevator} durationInFrames={elevator.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PhoneRice" component={PhoneRice} durationInFrames={phonerice.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="EscalatorV2" component={EscalatorV2} durationInFrames={escalator.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Escalator" component={EscalatorShort} durationInFrames={escalator.durationInFrames} fps={30} width={1080} height={1920} />

@@ -10,7 +10,9 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
-- `shorts_phonerice/`: 물에 빠진 휴대폰, 쌀통에 넣으면 안 됩니다 (12컷·그림 10종, 47.0초, 썸네일 3종)
+- `shorts_elevator/`: 엘리베이터 거울, 얼굴 보라고만 있는 게 아닙니다 (10컷·그림 8종, 35.7초, 썸네일 3종, 내레이션 0.1초 분석·다듬기)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/elevator/`
+- `shorts_phonerice/`: 물에 빠진 휴대폰, 쌀통에 넣으면 안 됩니다 (12컷·그림 10종, 40.8초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/phonerice/`
 - `shorts_escalator/`: 에스컬레이터 옆 솔, 신발 닦는 용도 아닙니다 (조회수 노린 설계, 35.2초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/escalator/`
