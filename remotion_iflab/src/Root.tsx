@@ -17,6 +17,9 @@ import { Pyramid } from "./pyramid/Pyramid";
 import { AirWindow } from "./window/AirWindow";
 import { Sway } from "./sway/Sway";
 import { Janggyeong } from "./janggyeong/Janggyeong";
+import { Cheoma } from "./cheoma/Cheoma";
+import { CheomaThumb } from "./cheoma/Thumb";
+import cheoma from "../public/cheoma/timeline.json";
 import { JanggyeongThumb } from "./janggyeong/Thumb";
 import janggyeong from "../public/janggyeong/timeline.json";
 import { SwayThumb } from "./sway/Thumb";
@@ -43,6 +46,9 @@ export const RemotionRoot = () => {
       <Composition id="Eiffel" component={Eiffel} durationInFrames={eiffel.durationInFrames} fps={30} width={1080} height={1920} />
       <Still id="EiffelThumbV" component={EiffelThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="EiffelThumbH" component={EiffelThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
+      <Composition id="Cheoma" component={Cheoma} durationInFrames={cheoma.durationInFrames} fps={30} width={1080} height={1920} />
+      <Composition id="CheomaThumbV" component={CheomaThumb} defaultProps={{ variant: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="CheomaThumbH" component={CheomaThumb} defaultProps={{ variant: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="Janggyeong" component={Janggyeong} durationInFrames={janggyeong.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="JanggyeongThumbV" component={JanggyeongThumb} defaultProps={{ variant: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="JanggyeongThumbH" component={JanggyeongThumb} defaultProps={{ variant: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />

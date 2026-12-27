@@ -1,0 +1,639 @@
+{
+ "fps": 30,
+ "durationInFrames": 1681,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "한옥 처마는 멋으로 길게 뺀 게 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 7.056,
+   "words": [
+    {
+     "text": "한옥",
+     "startMs": -181,
+     "endMs": 295
+    },
+    {
+     "text": "처마",
+     "startMs": 307,
+     "endMs": 852
+    },
+    {
+     "text": "그냥",
+     "startMs": 988,
+     "endMs": 1352
+    },
+    {
+     "text": "멋으로",
+     "startMs": 1363,
+     "endMs": 1716
+    },
+    {
+     "text": "길게",
+     "startMs": 1727,
+     "endMs": 2068
+    },
+    {
+     "text": "뺀",
+     "startMs": 2079,
+     "endMs": 2250
+    },
+    {
+     "text": "걸까요",
+     "startMs": 2261,
+     "endMs": 3034
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 2713,
+     "endMs": 3634
+    },
+    {
+     "text": "해의",
+     "startMs": 4593,
+     "endMs": 5047
+    },
+    {
+     "text": "높이까지",
+     "startMs": 5059,
+     "endMs": 5638
+    },
+    {
+     "text": "계산한",
+     "startMs": 5650,
+     "endMs": 6116
+    },
+    {
+     "text": "길이입니다",
+     "startMs": 6127,
+     "endMs": 7036
+    }
+   ],
+   "from": 0,
+   "dur": 212
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "여름 한낮 해 76°",
+   "fromSec": 7.056,
+   "durSec": 6.916,
+   "words": [
+    {
+     "text": "서울의",
+     "startMs": -188,
+     "endMs": 368
+    },
+    {
+     "text": "한여름",
+     "startMs": 379,
+     "endMs": 754
+    },
+    {
+     "text": "한낮",
+     "startMs": 766,
+     "endMs": 1277
+    },
+    {
+     "text": "해는",
+     "startMs": 1357,
+     "endMs": 1834
+    },
+    {
+     "text": "76도까지",
+     "startMs": 1845,
+     "endMs": 2777
+    },
+    {
+     "text": "높이",
+     "startMs": 2788,
+     "endMs": 3095
+    },
+    {
+     "text": "뜹니다",
+     "startMs": 3107,
+     "endMs": 3698
+    },
+    {
+     "text": "긴",
+     "startMs": 3423,
+     "endMs": 3844
+    },
+    {
+     "text": "처마가",
+     "startMs": 3855,
+     "endMs": 4287
+    },
+    {
+     "text": "이",
+     "startMs": 4298,
+     "endMs": 4423
+    },
+    {
+     "text": "햇볕을",
+     "startMs": 4435,
+     "endMs": 4844
+    },
+    {
+     "text": "막아",
+     "startMs": 4855,
+     "endMs": 5310
+    },
+    {
+     "text": "방",
+     "startMs": 5423,
+     "endMs": 5798
+    },
+    {
+     "text": "안엔",
+     "startMs": 5810,
+     "endMs": 6037
+    },
+    {
+     "text": "그늘이",
+     "startMs": 6048,
+     "endMs": 6389
+    },
+    {
+     "text": "지죠",
+     "startMs": 6401,
+     "endMs": 6946
+    }
+   ],
+   "from": 212,
+   "dur": 207
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "겨울 한낮 해 29°",
+   "fromSec": 13.972,
+   "durSec": 6.873,
+   "words": [
+    {
+     "text": "반대로",
+     "startMs": -195,
+     "endMs": 372
+    },
+    {
+     "text": "한겨울",
+     "startMs": 384,
+     "endMs": 770
+    },
+    {
+     "text": "해는",
+     "startMs": 781,
+     "endMs": 1145
+    },
+    {
+     "text": "29도로",
+     "startMs": 1156,
+     "endMs": 1759
+    },
+    {
+     "text": "낮게",
+     "startMs": 1770,
+     "endMs": 2088
+    },
+    {
+     "text": "뜹니다",
+     "startMs": 2099,
+     "endMs": 2736
+    },
+    {
+     "text": "그래서",
+     "startMs": 2486,
+     "endMs": 2963
+    },
+    {
+     "text": "햇볕이",
+     "startMs": 2974,
+     "endMs": 3531
+    },
+    {
+     "text": "처마",
+     "startMs": 3542,
+     "endMs": 3804
+    },
+    {
+     "text": "밑으로",
+     "startMs": 3815,
+     "endMs": 4236
+    },
+    {
+     "text": "쏙",
+     "startMs": 4247,
+     "endMs": 4508
+    },
+    {
+     "text": "들어와",
+     "startMs": 4520,
+     "endMs": 5099
+    },
+    {
+     "text": "방",
+     "startMs": 5224,
+     "endMs": 5611
+    },
+    {
+     "text": "깊숙이",
+     "startMs": 5622,
+     "endMs": 6076
+    },
+    {
+     "text": "비춥니다",
+     "startMs": 6088,
+     "endMs": 6883
+    }
+   ],
+   "from": 419,
+   "dur": 206
+  },
+  {
+   "kind": "twist",
+   "fromSec": 20.844,
+   "durSec": 10.521,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -184,
+     "endMs": 246
+    },
+    {
+     "text": "처마",
+     "startMs": 258,
+     "endMs": 519
+    },
+    {
+     "text": "길이는",
+     "startMs": 531,
+     "endMs": 962
+    },
+    {
+     "text": "어떻게",
+     "startMs": 974,
+     "endMs": 1337
+    },
+    {
+     "text": "정했을까요",
+     "startMs": 1349,
+     "endMs": 2406
+    },
+    {
+     "text": "처마",
+     "startMs": 2374,
+     "endMs": 2829
+    },
+    {
+     "text": "끝과",
+     "startMs": 2840,
+     "endMs": 3193
+    },
+    {
+     "text": "기둥",
+     "startMs": 3204,
+     "endMs": 3522
+    },
+    {
+     "text": "밑을",
+     "startMs": 3533,
+     "endMs": 3920
+    },
+    {
+     "text": "이은",
+     "startMs": 3931,
+     "endMs": 4113
+    },
+    {
+     "text": "선이",
+     "startMs": 4124,
+     "endMs": 4636
+    },
+    {
+     "text": "기둥과",
+     "startMs": 4738,
+     "endMs": 5318
+    },
+    {
+     "text": "약",
+     "startMs": 5329,
+     "endMs": 5511
+    },
+    {
+     "text": "30도",
+     "startMs": 5522,
+     "endMs": 6272
+    },
+    {
+     "text": "높은",
+     "startMs": 7097,
+     "endMs": 7688
+    },
+    {
+     "text": "여름",
+     "startMs": 7699,
+     "endMs": 7904
+    },
+    {
+     "text": "해는",
+     "startMs": 7915,
+     "endMs": 8120
+    },
+    {
+     "text": "막고",
+     "startMs": 8131,
+     "endMs": 8665
+    },
+    {
+     "text": "낮은",
+     "startMs": 8768,
+     "endMs": 9233
+    },
+    {
+     "text": "겨울",
+     "startMs": 9245,
+     "endMs": 9552
+    },
+    {
+     "text": "해만",
+     "startMs": 9563,
+     "endMs": 9824
+    },
+    {
+     "text": "들입니다",
+     "startMs": 9836,
+     "endMs": 10518
+    }
+   ],
+   "revealSec": 2.612,
+   "from": 625,
+   "dur": 316
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "비에서 나무 기둥 보호",
+   "fromSec": 31.365,
+   "durSec": 4.469,
+   "words": [
+    {
+     "text": "게다가",
+     "startMs": -174,
+     "endMs": 371
+    },
+    {
+     "text": "처마는",
+     "startMs": 382,
+     "endMs": 803
+    },
+    {
+     "text": "비를",
+     "startMs": 814,
+     "endMs": 1064
+    },
+    {
+     "text": "막아",
+     "startMs": 1075,
+     "endMs": 1507
+    },
+    {
+     "text": "나무",
+     "startMs": 1655,
+     "endMs": 2109
+    },
+    {
+     "text": "기둥과",
+     "startMs": 2121,
+     "endMs": 2507
+    },
+    {
+     "text": "흙벽이",
+     "startMs": 2518,
+     "endMs": 2893
+    },
+    {
+     "text": "썩지",
+     "startMs": 2905,
+     "endMs": 3223
+    },
+    {
+     "text": "않게",
+     "startMs": 3234,
+     "endMs": 3564
+    },
+    {
+     "text": "지켜",
+     "startMs": 3575,
+     "endMs": 3871
+    },
+    {
+     "text": "줍니다",
+     "startMs": 3882,
+     "endMs": 4496
+    }
+   ],
+   "from": 941,
+   "dur": 134
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "마당을 비워 두는 이유",
+   "fromSec": 35.835,
+   "durSec": 9.494,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -185,
+     "endMs": 269
+    },
+    {
+     "text": "더",
+     "startMs": 280,
+     "endMs": 735
+    },
+    {
+     "text": "한옥",
+     "startMs": 1639,
+     "endMs": 2082
+    },
+    {
+     "text": "마당엔",
+     "startMs": 2094,
+     "endMs": 2560
+    },
+    {
+     "text": "나무를",
+     "startMs": 2571,
+     "endMs": 3014
+    },
+    {
+     "text": "잘",
+     "startMs": 3026,
+     "endMs": 3287
+    },
+    {
+     "text": "안",
+     "startMs": 3298,
+     "endMs": 3423
+    },
+    {
+     "text": "심습니다",
+     "startMs": 3435,
+     "endMs": 4219
+    },
+    {
+     "text": "달궈진",
+     "startMs": 3959,
+     "endMs": 4572
+    },
+    {
+     "text": "마당",
+     "startMs": 4584,
+     "endMs": 4868
+    },
+    {
+     "text": "공기가",
+     "startMs": 4879,
+     "endMs": 5243
+    },
+    {
+     "text": "위로",
+     "startMs": 5254,
+     "endMs": 5493
+    },
+    {
+     "text": "올라가면",
+     "startMs": 5504,
+     "endMs": 6186
+    },
+    {
+     "text": "뒤뜰의",
+     "startMs": 6300,
+     "endMs": 6834
+    },
+    {
+     "text": "시원한",
+     "startMs": 6845,
+     "endMs": 7232
+    },
+    {
+     "text": "바람이",
+     "startMs": 7243,
+     "endMs": 7629
+    },
+    {
+     "text": "대청마루로",
+     "startMs": 7641,
+     "endMs": 8311
+    },
+    {
+     "text": "불어",
+     "startMs": 8323,
+     "endMs": 8573
+    },
+    {
+     "text": "들어오거든요",
+     "startMs": 8584,
+     "endMs": 9516
+    }
+   ],
+   "from": 1075,
+   "dur": 285
+  },
+  {
+   "kind": "cta",
+   "fromSec": 45.329,
+   "durSec": 5.521,
+   "words": [
+    {
+     "text": "에어컨",
+     "startMs": -184,
+     "endMs": 451
+    },
+    {
+     "text": "없던",
+     "startMs": 462,
+     "endMs": 724
+    },
+    {
+     "text": "시절의",
+     "startMs": 735,
+     "endMs": 1099
+    },
+    {
+     "text": "설계",
+     "startMs": 1110,
+     "endMs": 1667
+    },
+    {
+     "text": "놀랍지",
+     "startMs": 1849,
+     "endMs": 2428
+    },
+    {
+     "text": "않나요",
+     "startMs": 2440,
+     "endMs": 3235
+    },
+    {
+     "text": "댓글로",
+     "startMs": 4060,
+     "endMs": 4640
+    },
+    {
+     "text": "알려",
+     "startMs": 4651,
+     "endMs": 4901
+    },
+    {
+     "text": "주세요",
+     "startMs": 4912,
+     "endMs": 5617
+    }
+   ],
+   "from": 1360,
+   "dur": 165
+  },
+  {
+   "kind": "outro",
+   "fromSec": 50.849,
+   "durSec": 4.587,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -181,
+     "endMs": 806
+    },
+    {
+     "text": "구독",
+     "startMs": 818,
+     "endMs": 1488
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1579,
+     "endMs": 2625
+    },
+    {
+     "text": "알림",
+     "startMs": 2693,
+     "endMs": 3102
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3113,
+     "endMs": 3704
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 3716,
+     "endMs": 4716
+    }
+   ],
+   "from": 1525,
+   "dur": 156
+  }
+ ]
+}
