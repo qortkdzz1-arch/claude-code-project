@@ -18,6 +18,9 @@ import { AirWindow } from "./window/AirWindow";
 import { Sway } from "./sway/Sway";
 import { Janggyeong } from "./janggyeong/Janggyeong";
 import { Cheoma } from "./cheoma/Cheoma";
+import { EscalatorShort } from "./escalator/EscalatorShort";
+import { EscalatorThumbPro } from "./escalator/ThumbPro";
+import escalator from "../public/escalator/timeline.json";
 import { CheomaThumb } from "./cheoma/Thumb";
 import { CheomaThumbPro } from "./cheoma/ThumbPro";
 import cheoma from "../public/cheoma/timeline.json";
@@ -53,6 +56,13 @@ export const RemotionRoot = () => {
       <Composition id="CheomaPro-circle-v" component={CheomaThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="CheomaPro-number-h" component={CheomaThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="CheomaPro-number-v" component={CheomaThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="EscPro-circle-h" component={EscalatorThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="EscPro-circle-v" component={EscalatorThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="EscPro-compare-h" component={EscalatorThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="EscPro-compare-v" component={EscalatorThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="EscPro-number-h" component={EscalatorThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="EscPro-number-v" component={EscalatorThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Escalator" component={EscalatorShort} durationInFrames={escalator.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Cheoma" component={Cheoma} durationInFrames={cheoma.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="CheomaThumbV" component={CheomaThumb} defaultProps={{ variant: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="CheomaThumbH" component={CheomaThumb} defaultProps={{ variant: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />

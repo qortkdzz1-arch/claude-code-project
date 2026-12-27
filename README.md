@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_escalator/`: 에스컬레이터 옆 솔, 신발 닦는 용도 아닙니다 (조회수 노린 설계, 35.2초, 썸네일 3종)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/escalator/`
 - `shorts_cheoma/`: 한옥 처마가 긴 진짜 이유 (해 높이 76°·29°, 약 30°, 56.1초, InJoon +10%)
   - mp4, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/cheoma/`
 - `shorts_janggyeong/`: 500년 동안 안 썩은 나무판의 비밀, 해인사 장경판전 (조선 건축 · 선조의 지혜, 57.2초, InJoon +10%)

@@ -1,0 +1,449 @@
+{
+ "fps": 30,
+ "durationInFrames": 1053,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "에스컬레이터 옆 솔, 신발 닦는 용도 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.032,
+   "words": [
+    {
+     "text": "에스컬레이터",
+     "startMs": -111,
+     "endMs": 661
+    },
+    {
+     "text": "옆에",
+     "startMs": 672,
+     "endMs": 957
+    },
+    {
+     "text": "붙은",
+     "startMs": 968,
+     "endMs": 1332
+    },
+    {
+     "text": "이",
+     "startMs": 1343,
+     "endMs": 1434
+    },
+    {
+     "text": "솔",
+     "startMs": 1445,
+     "endMs": 1979
+    },
+    {
+     "text": "신발",
+     "startMs": 2059,
+     "endMs": 2502
+    },
+    {
+     "text": "닦으라고",
+     "startMs": 2513,
+     "endMs": 2957
+    },
+    {
+     "text": "있는",
+     "startMs": 2968,
+     "endMs": 3161
+    },
+    {
+     "text": "게",
+     "startMs": 3172,
+     "endMs": 3320
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 3332,
+     "endMs": 4070
+    }
+   ],
+   "from": 0,
+   "dur": 121
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "계단 옆 약 4mm 틈",
+   "fromSec": 4.032,
+   "durSec": 3.76,
+   "words": [
+    {
+     "text": "계단과",
+     "startMs": -182,
+     "endMs": 499
+    },
+    {
+     "text": "옆벽",
+     "startMs": 510,
+     "endMs": 851
+    },
+    {
+     "text": "사이엔",
+     "startMs": 862,
+     "endMs": 1533
+    },
+    {
+     "text": "4밀리미터",
+     "startMs": 1658,
+     "endMs": 2430
+    },
+    {
+     "text": "정도",
+     "startMs": 2442,
+     "endMs": 2737
+    },
+    {
+     "text": "틈이",
+     "startMs": 2749,
+     "endMs": 3010
+    },
+    {
+     "text": "있는데요",
+     "startMs": 3021,
+     "endMs": 3885
+    }
+   ],
+   "from": 121,
+   "dur": 113
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "말랑한 신발이 끌려 들어간다",
+   "fromSec": 7.792,
+   "durSec": 5.418,
+   "words": [
+    {
+     "text": "여기에",
+     "startMs": -172,
+     "endMs": 327
+    },
+    {
+     "text": "말랑한",
+     "startMs": 338,
+     "endMs": 770
+    },
+    {
+     "text": "고무",
+     "startMs": 781,
+     "endMs": 1043
+    },
+    {
+     "text": "신발이",
+     "startMs": 1054,
+     "endMs": 1406
+    },
+    {
+     "text": "닿으면",
+     "startMs": 1418,
+     "endMs": 2043
+    },
+    {
+     "text": "계단이",
+     "startMs": 2156,
+     "endMs": 2690
+    },
+    {
+     "text": "움직이면서",
+     "startMs": 2702,
+     "endMs": 3543
+    },
+    {
+     "text": "틈으로",
+     "startMs": 3554,
+     "endMs": 4020
+    },
+    {
+     "text": "끌려",
+     "startMs": 4031,
+     "endMs": 4281
+    },
+    {
+     "text": "들어갈",
+     "startMs": 4293,
+     "endMs": 4611
+    },
+    {
+     "text": "수",
+     "startMs": 4622,
+     "endMs": 4724
+    },
+    {
+     "text": "있습니다",
+     "startMs": 4736,
+     "endMs": 5452
+    }
+   ],
+   "from": 234,
+   "dur": 162
+  },
+  {
+   "kind": "twist",
+   "fromSec": 13.21,
+   "durSec": 4.833,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -178,
+     "endMs": 332
+    },
+    {
+     "text": "이",
+     "startMs": 343,
+     "endMs": 514
+    },
+    {
+     "text": "솔은",
+     "startMs": 525,
+     "endMs": 1048
+    },
+    {
+     "text": "발이",
+     "startMs": 1188,
+     "endMs": 1653
+    },
+    {
+     "text": "옆벽에",
+     "startMs": 1665,
+     "endMs": 2040
+    },
+    {
+     "text": "닿기",
+     "startMs": 2051,
+     "endMs": 2347
+    },
+    {
+     "text": "전에",
+     "startMs": 2358,
+     "endMs": 2574
+    },
+    {
+     "text": "막아",
+     "startMs": 2585,
+     "endMs": 2835
+    },
+    {
+     "text": "주는",
+     "startMs": 2847,
+     "endMs": 3324
+    },
+    {
+     "text": "안전장치입니다",
+     "startMs": 3438,
+     "endMs": 4824
+    }
+   ],
+   "revealSec": 1.429,
+   "from": 396,
+   "dur": 145
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "솔에 문지르면 오히려 위험",
+   "fromSec": 18.043,
+   "durSec": 4.439,
+   "words": [
+    {
+     "text": "그러니까",
+     "startMs": -170,
+     "endMs": 477
+    },
+    {
+     "text": "솔에",
+     "startMs": 488,
+     "endMs": 738
+    },
+    {
+     "text": "신발을",
+     "startMs": 750,
+     "endMs": 1193
+    },
+    {
+     "text": "문지르는",
+     "startMs": 1204,
+     "endMs": 1647
+    },
+    {
+     "text": "건",
+     "startMs": 1659,
+     "endMs": 2034
+    },
+    {
+     "text": "오히려",
+     "startMs": 2113,
+     "endMs": 2670
+    },
+    {
+     "text": "발을",
+     "startMs": 2681,
+     "endMs": 2988
+    },
+    {
+     "text": "틈",
+     "startMs": 3000,
+     "endMs": 3181
+    },
+    {
+     "text": "쪽에",
+     "startMs": 3193,
+     "endMs": 3465
+    },
+    {
+     "text": "붙이는",
+     "startMs": 3477,
+     "endMs": 3840
+    },
+    {
+     "text": "거예요",
+     "startMs": 3852,
+     "endMs": 4545
+    }
+   ],
+   "from": 541,
+   "dur": 133
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "노란 선 안쪽에 서기",
+   "fromSec": 22.483,
+   "durSec": 3.141,
+   "words": [
+    {
+     "text": "특히",
+     "startMs": -190,
+     "endMs": 320
+    },
+    {
+     "text": "아이들은",
+     "startMs": 331,
+     "endMs": 1013
+    },
+    {
+     "text": "노란",
+     "startMs": 1127,
+     "endMs": 1604
+    },
+    {
+     "text": "선",
+     "startMs": 1615,
+     "endMs": 1786
+    },
+    {
+     "text": "안쪽에",
+     "startMs": 1797,
+     "endMs": 2206
+    },
+    {
+     "text": "서게",
+     "startMs": 2218,
+     "endMs": 2434
+    },
+    {
+     "text": "해",
+     "startMs": 2445,
+     "endMs": 2536
+    },
+    {
+     "text": "주세요",
+     "startMs": 2547,
+     "endMs": 3240
+    }
+   ],
+   "from": 674,
+   "dur": 95
+  },
+  {
+   "kind": "cta",
+   "fromSec": 25.624,
+   "durSec": 4.303,
+   "words": [
+    {
+     "text": "이거",
+     "startMs": -189,
+     "endMs": 208
+    },
+    {
+     "text": "몰랐던",
+     "startMs": 219,
+     "endMs": 719
+    },
+    {
+     "text": "분들",
+     "startMs": 730,
+     "endMs": 1083
+    },
+    {
+     "text": "많을",
+     "startMs": 1094,
+     "endMs": 1344
+    },
+    {
+     "text": "거예요",
+     "startMs": 1355,
+     "endMs": 2105
+    },
+    {
+     "text": "꼭",
+     "startMs": 2937,
+     "endMs": 3312
+    },
+    {
+     "text": "공유해",
+     "startMs": 3323,
+     "endMs": 3664
+    },
+    {
+     "text": "주세요",
+     "startMs": 3676,
+     "endMs": 4358
+    }
+   ],
+   "from": 769,
+   "dur": 129
+  },
+  {
+   "kind": "outro",
+   "fromSec": 29.927,
+   "durSec": 4.587,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -181,
+     "endMs": 806
+    },
+    {
+     "text": "구독",
+     "startMs": 818,
+     "endMs": 1488
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1579,
+     "endMs": 2625
+    },
+    {
+     "text": "알림",
+     "startMs": 2693,
+     "endMs": 3102
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3113,
+     "endMs": 3704
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 3716,
+     "endMs": 4716
+    }
+   ],
+   "from": 898,
+   "dur": 155
+  }
+ ]
+}
