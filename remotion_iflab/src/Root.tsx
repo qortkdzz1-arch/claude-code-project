@@ -24,6 +24,9 @@ import { PhoneRice } from "./phonerice/PhoneRice";
 import { Elevator } from "./elevator/Elevator";
 import { PenCap } from "./pencap/PenCap";
 import { Fuel } from "./fuel/Fuel";
+import { Sanxia } from "./sanxia/Sanxia";
+import { SanxiaThumbPro } from "./sanxia/ThumbPro";
+import sanxia from "../public/sanxia/timeline.json";
 import { FuelThumbPro } from "./fuel/ThumbPro";
 import fuel from "../public/fuel/timeline.json";
 import { PenCapThumbPro } from "./pencap/ThumbPro";
@@ -99,6 +102,13 @@ export const RemotionRoot = () => {
       <Composition id="FuPro-compare-v" component={FuelThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="FuPro-number-h" component={FuelThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="FuPro-number-v" component={FuelThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SxPro-circle-h" component={SanxiaThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="SxPro-circle-v" component={SanxiaThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SxPro-compare-h" component={SanxiaThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="SxPro-compare-v" component={SanxiaThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SxPro-number-h" component={SanxiaThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="SxPro-number-v" component={SanxiaThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Sanxia" component={Sanxia} durationInFrames={sanxia.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Fuel" component={Fuel} durationInFrames={fuel.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PenCap" component={PenCap} durationInFrames={pencap.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Elevator" component={Elevator} durationInFrames={elevator.durationInFrames} fps={30} width={1080} height={1920} />
