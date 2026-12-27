@@ -23,6 +23,9 @@ import { EscalatorV2 } from "./escalator/V2";
 import { PhoneRice } from "./phonerice/PhoneRice";
 import { Elevator } from "./elevator/Elevator";
 import { PenCap } from "./pencap/PenCap";
+import { Fuel } from "./fuel/Fuel";
+import { FuelThumbPro } from "./fuel/ThumbPro";
+import fuel from "../public/fuel/timeline.json";
 import { PenCapThumbPro } from "./pencap/ThumbPro";
 import pencap from "../public/pencap/timeline.json";
 import { ElevatorThumbPro } from "./elevator/ThumbPro";
@@ -90,6 +93,13 @@ export const RemotionRoot = () => {
       <Composition id="PCPro-compare-v" component={PenCapThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="PCPro-number-h" component={PenCapThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="PCPro-number-v" component={PenCapThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="FuPro-circle-h" component={FuelThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="FuPro-circle-v" component={FuelThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="FuPro-compare-h" component={FuelThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="FuPro-compare-v" component={FuelThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="FuPro-number-h" component={FuelThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="FuPro-number-v" component={FuelThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Fuel" component={Fuel} durationInFrames={fuel.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PenCap" component={PenCap} durationInFrames={pencap.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Elevator" component={Elevator} durationInFrames={elevator.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PhoneRice" component={PhoneRice} durationInFrames={phonerice.durationInFrames} fps={30} width={1080} height={1920} />

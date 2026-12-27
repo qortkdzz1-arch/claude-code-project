@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_fuel/`: 계기판 주유 표시 옆 작은 화살표, 장식이 아닙니다 (9컷·그림 7종, 29.8초, 썸네일 3종)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/fuel/`
 - `shorts_pencap/`: 볼펜 뚜껑 구멍, 잉크 마르지 말라고 뚫은 게 아닙니다 (9컷·그림 8종, 36.8초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/pencap/`
 - `shorts_elevator/`: 엘리베이터 거울, 얼굴 보라고만 있는 게 아닙니다 (10컷·그림 8종, 35.7초, 썸네일 3종, 내레이션 0.1초 분석·다듬기)

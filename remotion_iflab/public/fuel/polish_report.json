@@ -1,0 +1,53 @@
+{
+ "target_rate": 6.91,
+ "segments": [
+  {
+   "text": "계기판 주유 표시 옆에 있는 이 작은 화살표",
+   "rate_before": 6.68,
+   "tempo": 1.034,
+   "gain_db": 2.0
+  },
+  {
+   "text": "렌터카나 남의 차를 타면, 주유구가 어느 쪽",
+   "rate_before": 6.92,
+   "tempo": 0.998,
+   "gain_db": 0.5
+  },
+  {
+   "text": "반대쪽으로 대면 호스가 안 닿아서, 차를 다",
+   "rate_before": 7.04,
+   "tempo": 0.981,
+   "gain_db": 1.0
+  },
+  {
+   "text": "그래서 이 화살표는?",
+   "rate_before": 6.71,
+   "tempo": 1.029,
+   "gain_db": 0.0
+  },
+  {
+   "text": "주유구가 있는 쪽을 가리킵니다!",
+   "rate_before": 7.57,
+   "tempo": 0.92,
+   "gain_db": -0.9
+  },
+  {
+   "text": "주유기 그림의 호스 방향은 차마다 달라서, ",
+   "rate_before": 6.89,
+   "tempo": 1.002,
+   "gain_db": -0.1
+  },
+  {
+   "text": "지금 바로, 여러분 차 계기판을 확인해 보세",
+   "rate_before": 7.5,
+   "tempo": 0.92,
+   "gain_db": -0.7
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요, 알림 설정까지 ",
+   "rate_before": 6.67,
+   "tempo": 1.035,
+   "gain_db": -0.0
+  }
+ ]
+}
