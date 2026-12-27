@@ -1,8 +1,8 @@
 # 『우리는 언젠가 만난다』(채사장) 릴스 대본. {중괄호} = 노란 강조.
 # 문장은 책 원문이 아니라 책의 주제를 풀어 쓴 것.
 BG = "bg_src.png"
-COVER = "book_card.png"
-COVER_CROP = None
+COVER = "cover_src.jpg"
+COVER_CROP = (144, 32, 1279, 1680)
 MOTE_COLOR = (0.85, 0.92, 1.0)
 CONSTELLATION = True
 SHADE_GAIN = 1.25
