@@ -30,6 +30,9 @@ import { Shoe } from "./shoe/Shoe";
 import { Hangang } from "./hangang/Hangang";
 import { PlaneDoor } from "./planedoor/PlaneDoor";
 import { Sea } from "./sea/Sea";
+import { FirstLook } from "./firstlook/FirstLook";
+import { FirstLookThumbPro } from "./firstlook/ThumbPro";
+import firstlook from "../public/firstlook/timeline.json";
 import { SeaThumbPro } from "./sea/ThumbPro";
 import sea from "../public/sea/timeline.json";
 import { PlaneDoorThumbPro } from "./planedoor/ThumbPro";
@@ -153,6 +156,13 @@ export const RemotionRoot = () => {
       <Composition id="SePro-compare-v" component={SeaThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="SePro-number-h" component={SeaThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="SePro-number-v" component={SeaThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="FlPro-circle-h" component={FirstLookThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="FlPro-circle-v" component={FirstLookThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="FlPro-compare-h" component={FirstLookThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="FlPro-compare-v" component={FirstLookThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="FlPro-number-h" component={FirstLookThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="FlPro-number-v" component={FirstLookThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="FirstLook" component={FirstLook} durationInFrames={firstlook.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Sea" component={Sea} durationInFrames={sea.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PlaneDoor" component={PlaneDoor} durationInFrames={planedoor.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Hangang" component={Hangang} durationInFrames={hangang.durationInFrames} fps={30} width={1080} height={1920} />

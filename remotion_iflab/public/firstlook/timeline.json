@@ -1,0 +1,388 @@
+{
+ "fps": 30,
+ "durationInFrames": 855,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "여자들이 남자 볼 때 1위는 얼굴이 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.664,
+   "words": [
+    {
+     "text": "여자들이",
+     "startMs": -164,
+     "endMs": 430
+    },
+    {
+     "text": "남자",
+     "startMs": 441,
+     "endMs": 728
+    },
+    {
+     "text": "볼",
+     "startMs": 738,
+     "endMs": 909
+    },
+    {
+     "text": "때",
+     "startMs": 919,
+     "endMs": 1438
+    },
+    {
+     "text": "1위는",
+     "startMs": 1550,
+     "endMs": 1849
+    },
+    {
+     "text": "얼굴일까요",
+     "startMs": 1860,
+     "endMs": 2805
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 3010,
+     "endMs": 3655
+    }
+   ],
+   "from": 0,
+   "dur": 110
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "0.1초",
+   "fromSec": 3.664,
+   "durSec": 5.369,
+   "words": [
+    {
+     "text": "첫인상은",
+     "startMs": -172,
+     "endMs": 558
+    },
+    {
+     "text": "단",
+     "startMs": 567,
+     "endMs": 834
+    },
+    {
+     "text": "0.1초",
+     "startMs": 844,
+     "endMs": 1446
+    },
+    {
+     "text": "만에",
+     "startMs": 1456,
+     "endMs": 1653
+    },
+    {
+     "text": "정해지는데요",
+     "startMs": 1663,
+     "endMs": 2484
+    },
+    {
+     "text": "이때",
+     "startMs": 2589,
+     "endMs": 2791
+    },
+    {
+     "text": "가장",
+     "startMs": 2801,
+     "endMs": 3068
+    },
+    {
+     "text": "먼저",
+     "startMs": 3077,
+     "endMs": 3304
+    },
+    {
+     "text": "읽는",
+     "startMs": 3314,
+     "endMs": 3531
+    },
+    {
+     "text": "건",
+     "startMs": 3541,
+     "endMs": 3887
+    },
+    {
+     "text": "믿을",
+     "startMs": 3991,
+     "endMs": 4192
+    },
+    {
+     "text": "만한",
+     "startMs": 4202,
+     "endMs": 4399
+    },
+    {
+     "text": "사람인지입니다",
+     "startMs": 4409,
+     "endMs": 5416
+    }
+   ],
+   "from": 110,
+   "dur": 161
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "관리",
+   "fromSec": 9.033,
+   "durSec": 5.146,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -158,
+     "endMs": 305
+    },
+    {
+     "text": "잘생긴",
+     "startMs": 316,
+     "endMs": 872
+    },
+    {
+     "text": "얼굴보다",
+     "startMs": 883,
+     "endMs": 1544
+    },
+    {
+     "text": "깔끔한",
+     "startMs": 1653,
+     "endMs": 1955
+    },
+    {
+     "text": "머리와",
+     "startMs": 1966,
+     "endMs": 2327
+    },
+    {
+     "text": "옷차림",
+     "startMs": 2337,
+     "endMs": 2930
+    },
+    {
+     "text": "편안한",
+     "startMs": 3039,
+     "endMs": 3288
+    },
+    {
+     "text": "표정이",
+     "startMs": 3298,
+     "endMs": 3670
+    },
+    {
+     "text": "더",
+     "startMs": 3680,
+     "endMs": 3876
+    },
+    {
+     "text": "큰",
+     "startMs": 3886,
+     "endMs": 4103
+    },
+    {
+     "text": "차이를",
+     "startMs": 4113,
+     "endMs": 4474
+    },
+    {
+     "text": "만듭니다",
+     "startMs": 4484,
+     "endMs": 5185
+    }
+   ],
+   "from": 271,
+   "dur": 154
+  },
+  {
+   "kind": "twist",
+   "fromSec": 14.179,
+   "durSec": 5.748,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -164,
+     "endMs": 287
+    },
+    {
+     "text": "오래",
+     "startMs": 298,
+     "endMs": 508
+    },
+    {
+     "text": "만날",
+     "startMs": 518,
+     "endMs": 813
+    },
+    {
+     "text": "사람은요",
+     "startMs": 824,
+     "endMs": 1508
+    },
+    {
+     "text": "37개",
+     "startMs": 1481,
+     "endMs": 2342
+    },
+    {
+     "text": "나라",
+     "startMs": 2353,
+     "endMs": 2590
+    },
+    {
+     "text": "조사에서",
+     "startMs": 2601,
+     "endMs": 3063
+    },
+    {
+     "text": "1위는",
+     "startMs": 3074,
+     "endMs": 3634
+    },
+    {
+     "text": "다정하고",
+     "startMs": 3782,
+     "endMs": 4189
+    },
+    {
+     "text": "이해심",
+     "startMs": 4200,
+     "endMs": 4555
+    },
+    {
+     "text": "있는",
+     "startMs": 4566,
+     "endMs": 4792
+    },
+    {
+     "text": "성격이었습니다",
+     "startMs": 4803,
+     "endMs": 5782
+    }
+   ],
+   "revealSec": 1.675,
+   "from": 425,
+   "dur": 173
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "결론",
+   "fromSec": 19.927,
+   "durSec": 3.829,
+   "words": [
+    {
+     "text": "결국",
+     "startMs": -190,
+     "endMs": 330
+    },
+    {
+     "text": "1위는",
+     "startMs": 341,
+     "endMs": 647
+    },
+    {
+     "text": "타고나는",
+     "startMs": 658,
+     "endMs": 1077
+    },
+    {
+     "text": "게",
+     "startMs": 1089,
+     "endMs": 1224
+    },
+    {
+     "text": "아니라",
+     "startMs": 1236,
+     "endMs": 1779
+    },
+    {
+     "text": "오늘부터",
+     "startMs": 1898,
+     "endMs": 2335
+    },
+    {
+     "text": "바꿀",
+     "startMs": 2346,
+     "endMs": 2708
+    },
+    {
+     "text": "수",
+     "startMs": 2720,
+     "endMs": 2810
+    },
+    {
+     "text": "있는",
+     "startMs": 2821,
+     "endMs": 3037
+    },
+    {
+     "text": "것이었네요",
+     "startMs": 3048,
+     "endMs": 4022
+    }
+   ],
+   "from": 598,
+   "dur": 115
+  },
+  {
+   "kind": "cta",
+   "fromSec": 23.756,
+   "durSec": 2.353,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -163,
+     "endMs": 348
+    },
+    {
+     "text": "생각엔",
+     "startMs": 359,
+     "endMs": 985
+    },
+    {
+     "text": "뭐가",
+     "startMs": 1093,
+     "endMs": 1282
+    },
+    {
+     "text": "제일",
+     "startMs": 1292,
+     "endMs": 1538
+    },
+    {
+     "text": "중요한가요",
+     "startMs": 1548,
+     "endMs": 2482
+    }
+   ],
+   "from": 713,
+   "dur": 70
+  },
+  {
+   "kind": "outro",
+   "fromSec": 26.109,
+   "durSec": 1.792,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -136,
+     "endMs": 701
+    },
+    {
+     "text": "구독",
+     "startMs": 711,
+     "endMs": 1175
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1279,
+     "endMs": 1924
+    }
+   ],
+   "from": 783,
+   "dur": 72
+  }
+ ]
+}
