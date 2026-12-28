@@ -1,0 +1,47 @@
+{
+ "target_rate": 7.44,
+ "segments": [
+  {
+   "text": "만약 바다가 사라진다면? 회만 못 먹는 게 ",
+   "rate_before": 7.44,
+   "tempo": 1.0,
+   "gain_db": -0.1
+  },
+  {
+   "text": "먼저 숨이 막힙니다. 산소의 절반이 바다에서",
+   "rate_before": 7.75,
+   "tempo": 0.96,
+   "gain_db": 0.2
+  },
+  {
+   "text": "비도 끊깁니다. 비구름 대부분이 바다에서 올",
+   "rate_before": 7.97,
+   "tempo": 0.933,
+   "gain_db": -0.1
+  },
+  {
+   "text": "지구는 펄펄 끓습니다. 늘어난 열의 90%를",
+   "rate_before": 6.49,
+   "tempo": 1.08,
+   "gain_db": 0.0
+  },
+  {
+   "text": "결국 바다는, 지구의 허파이자, 구름 공장이",
+   "rate_before": 7.35,
+   "tempo": 1.012,
+   "gain_db": 0.7
+  },
+  {
+   "text": "여러분 기억 속 최고의 바다는 어디였나요?",
+   "rate_before": 7.54,
+   "tempo": 0.986,
+   "gain_db": 0.5
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.06,
+   "gain_db": -0.3
+  }
+ ]
+}

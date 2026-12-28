@@ -1,0 +1,324 @@
+{
+ "fps": 30,
+ "durationInFrames": 729,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 바다가 사라진다면?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.209,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -163,
+     "endMs": 294
+    },
+    {
+     "text": "바다가",
+     "startMs": 305,
+     "endMs": 586
+    },
+    {
+     "text": "사라진다면",
+     "startMs": 596,
+     "endMs": 1440
+    },
+    {
+     "text": "회만",
+     "startMs": 1710,
+     "endMs": 1915
+    },
+    {
+     "text": "못",
+     "startMs": 1926,
+     "endMs": 2071
+    },
+    {
+     "text": "먹는",
+     "startMs": 2082,
+     "endMs": 2342
+    },
+    {
+     "text": "게",
+     "startMs": 2353,
+     "endMs": 2509
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 2519,
+     "endMs": 3196
+    }
+   ],
+   "from": 0,
+   "dur": 96
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "산소 절반",
+   "fromSec": 3.209,
+   "durSec": 3.515,
+   "words": [
+    {
+     "text": "먼저",
+     "startMs": -178,
+     "endMs": 341
+    },
+    {
+     "text": "숨이",
+     "startMs": 352,
+     "endMs": 591
+    },
+    {
+     "text": "막힙니다",
+     "startMs": 602,
+     "endMs": 1351
+    },
+    {
+     "text": "산소의",
+     "startMs": 1508,
+     "endMs": 1874
+    },
+    {
+     "text": "절반이",
+     "startMs": 1885,
+     "endMs": 2265
+    },
+    {
+     "text": "바다에서",
+     "startMs": 2275,
+     "endMs": 2688
+    },
+    {
+     "text": "나오거든요",
+     "startMs": 2699,
+     "endMs": 3599
+    }
+   ],
+   "from": 96,
+   "dur": 106
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "비가 끊긴다",
+   "fromSec": 6.725,
+   "durSec": 3.522,
+   "words": [
+    {
+     "text": "비도",
+     "startMs": -200,
+     "endMs": 290
+    },
+    {
+     "text": "끊깁니다",
+     "startMs": 301,
+     "endMs": 1083
+    },
+    {
+     "text": "비구름",
+     "startMs": 1262,
+     "endMs": 1573
+    },
+    {
+     "text": "대부분이",
+     "startMs": 1584,
+     "endMs": 2087
+    },
+    {
+     "text": "바다에서",
+     "startMs": 2098,
+     "endMs": 2567
+    },
+    {
+     "text": "올라오니까요",
+     "startMs": 2578,
+     "endMs": 3628
+    }
+   ],
+   "from": 202,
+   "dur": 105
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "지구가 끓는다",
+   "fromSec": 10.247,
+   "durSec": 4.458,
+   "words": [
+    {
+     "text": "지구는",
+     "startMs": -159,
+     "endMs": 400
+    },
+    {
+     "text": "펄펄",
+     "startMs": 409,
+     "endMs": 728
+    },
+    {
+     "text": "끓습니다",
+     "startMs": 737,
+     "endMs": 1384
+    },
+    {
+     "text": "늘어난",
+     "startMs": 1530,
+     "endMs": 1860
+    },
+    {
+     "text": "열의",
+     "startMs": 1870,
+     "endMs": 2024
+    },
+    {
+     "text": "90%를",
+     "startMs": 2034,
+     "endMs": 2941
+    },
+    {
+     "text": "바다",
+     "startMs": 3049,
+     "endMs": 3162
+    },
+    {
+     "text": "혼자",
+     "startMs": 3172,
+     "endMs": 3490
+    },
+    {
+     "text": "삼켜",
+     "startMs": 3500,
+     "endMs": 3760
+    },
+    {
+     "text": "왔거든요",
+     "startMs": 3770,
+     "endMs": 4465
+    }
+   ],
+   "from": 307,
+   "dur": 134
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "바다의 역할",
+   "fromSec": 14.705,
+   "durSec": 4.809,
+   "words": [
+    {
+     "text": "결국",
+     "startMs": -152,
+     "endMs": 289
+    },
+    {
+     "text": "바다는",
+     "startMs": 300,
+     "endMs": 866
+    },
+    {
+     "text": "지구의",
+     "startMs": 998,
+     "endMs": 1294
+    },
+    {
+     "text": "허파이자",
+     "startMs": 1304,
+     "endMs": 2037
+    },
+    {
+     "text": "구름",
+     "startMs": 2145,
+     "endMs": 2347
+    },
+    {
+     "text": "공장이자",
+     "startMs": 2357,
+     "endMs": 3084
+    },
+    {
+     "text": "거대한",
+     "startMs": 3193,
+     "endMs": 3534
+    },
+    {
+     "text": "에어컨이었던",
+     "startMs": 3544,
+     "endMs": 4214
+    },
+    {
+     "text": "겁니다",
+     "startMs": 4224,
+     "endMs": 4832
+    }
+   ],
+   "from": 441,
+   "dur": 144
+  },
+  {
+   "kind": "cta",
+   "fromSec": 19.513,
+   "durSec": 2.398,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -165,
+     "endMs": 341
+    },
+    {
+     "text": "기억",
+     "startMs": 351,
+     "endMs": 626
+    },
+    {
+     "text": "속",
+     "startMs": 637,
+     "endMs": 806
+    },
+    {
+     "text": "최고의",
+     "startMs": 816,
+     "endMs": 1154
+    },
+    {
+     "text": "바다는",
+     "startMs": 1165,
+     "endMs": 1535
+    },
+    {
+     "text": "어디였나요",
+     "startMs": 1545,
+     "endMs": 2517
+    }
+   ],
+   "from": 585,
+   "dur": 72
+  },
+  {
+   "kind": "outro",
+   "fromSec": 21.911,
+   "durSec": 1.788,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -136,
+     "endMs": 699
+    },
+    {
+     "text": "구독",
+     "startMs": 709,
+     "endMs": 1172
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1276,
+     "endMs": 1918
+    }
+   ],
+   "from": 657,
+   "dur": 72
+  }
+ ]
+}

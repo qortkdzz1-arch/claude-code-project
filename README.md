@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_sea/`: 만약 바다가 사라진다면? (6컷, 조회수 규칙 첫 적용, 24.3초, 썸네일 3종)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/sea/`
 - `shorts_planedoor/`: 비행기는 왜 왼쪽 문으로만 탈까? (9컷, 녹아드는 전환, 39.4초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/planedoor/`
 - `shorts_hangang/`: 만약 한강 물이 사라진다면? (9컷, 녹아드는 전환, 마지막에 한강의 역할 정리, 38.7초, 썸네일 3종)
