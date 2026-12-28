@@ -1,0 +1,389 @@
+{
+ "fps": 30,
+ "durationInFrames": 923,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "여자들이 좋아하는 남자 얼굴, 나이마다 다르다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.973,
+   "words": [
+    {
+     "text": "여자들이",
+     "startMs": -175,
+     "endMs": 454
+    },
+    {
+     "text": "좋아하는",
+     "startMs": 465,
+     "endMs": 896
+    },
+    {
+     "text": "남자",
+     "startMs": 907,
+     "endMs": 1205
+    },
+    {
+     "text": "얼굴",
+     "startMs": 1216,
+     "endMs": 1694
+    },
+    {
+     "text": "나이마다",
+     "startMs": 1811,
+     "endMs": 2233
+    },
+    {
+     "text": "다를까요",
+     "startMs": 2244,
+     "endMs": 3083
+    },
+    {
+     "text": "다릅니다",
+     "startMs": 3295,
+     "endMs": 3980
+    }
+   ],
+   "from": 0,
+   "dur": 119
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "10대",
+   "fromSec": 3.973,
+   "durSec": 2.93,
+   "words": [
+    {
+     "text": "사춘기",
+     "startMs": -149,
+     "endMs": 434
+    },
+    {
+     "text": "무렵엔",
+     "startMs": 444,
+     "endMs": 829
+    },
+    {
+     "text": "부드러운",
+     "startMs": 840,
+     "endMs": 1246
+    },
+    {
+     "text": "미소년",
+     "startMs": 1256,
+     "endMs": 1715
+    },
+    {
+     "text": "얼굴을",
+     "startMs": 1725,
+     "endMs": 2038
+    },
+    {
+     "text": "더",
+     "startMs": 2048,
+     "endMs": 2225
+    },
+    {
+     "text": "좋아하고",
+     "startMs": 2236,
+     "endMs": 2986
+    }
+   ],
+   "from": 119,
+   "dur": 88
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "20~30대",
+   "fromSec": 6.903,
+   "durSec": 3.954,
+   "words": [
+    {
+     "text": "20",
+     "startMs": -160,
+     "endMs": 468
+    },
+    {
+     "text": "30대엔",
+     "startMs": 576,
+     "endMs": 1097
+    },
+    {
+     "text": "턱선",
+     "startMs": 1107,
+     "endMs": 1402
+    },
+    {
+     "text": "뚜렷한",
+     "startMs": 1412,
+     "endMs": 1788
+    },
+    {
+     "text": "남자다운",
+     "startMs": 1798,
+     "endMs": 2285
+    },
+    {
+     "text": "얼굴",
+     "startMs": 2295,
+     "endMs": 2539
+    },
+    {
+     "text": "선호가",
+     "startMs": 2549,
+     "endMs": 2895
+    },
+    {
+     "text": "가장",
+     "startMs": 2905,
+     "endMs": 3189
+    },
+    {
+     "text": "높아집니다",
+     "startMs": 3199,
+     "endMs": 3971
+    }
+   ],
+   "from": 207,
+   "dur": 119
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "50대 이후",
+   "fromSec": 10.857,
+   "durSec": 4.495,
+   "words": [
+    {
+     "text": "그리고",
+     "startMs": -186,
+     "endMs": 368
+    },
+    {
+     "text": "50대",
+     "startMs": 379,
+     "endMs": 1015
+    },
+    {
+     "text": "이후엔",
+     "startMs": 1026,
+     "endMs": 1703
+    },
+    {
+     "text": "다시",
+     "startMs": 1822,
+     "endMs": 2021
+    },
+    {
+     "text": "부드러운",
+     "startMs": 2032,
+     "endMs": 2508
+    },
+    {
+     "text": "얼굴로",
+     "startMs": 2519,
+     "endMs": 2904
+    },
+    {
+     "text": "돌아온다는",
+     "startMs": 2916,
+     "endMs": 3527
+    },
+    {
+     "text": "연구가",
+     "startMs": 3538,
+     "endMs": 3855
+    },
+    {
+     "text": "있어요",
+     "startMs": 3867,
+     "endMs": 4671
+    }
+   ],
+   "from": 326,
+   "dur": 135
+  },
+  {
+   "kind": "twist",
+   "fromSec": 15.352,
+   "durSec": 5.577,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -190,
+     "endMs": 346
+    },
+    {
+     "text": "결혼",
+     "startMs": 357,
+     "endMs": 631
+    },
+    {
+     "text": "상대로는요",
+     "startMs": 642,
+     "endMs": 1530
+    },
+    {
+     "text": "요즘",
+     "startMs": 1460,
+     "endMs": 1885
+    },
+    {
+     "text": "결정사",
+     "startMs": 1896,
+     "endMs": 2343
+    },
+    {
+     "text": "여성들은",
+     "startMs": 2354,
+     "endMs": 2886
+    },
+    {
+     "text": "조각미남보다",
+     "startMs": 2896,
+     "endMs": 3832
+    },
+    {
+     "text": "깔끔한",
+     "startMs": 3945,
+     "endMs": 4258
+    },
+    {
+     "text": "두부상을",
+     "startMs": 4269,
+     "endMs": 4800
+    },
+    {
+     "text": "꼽았습니다",
+     "startMs": 4811,
+     "endMs": 5598
+    }
+   ],
+   "revealSec": 1.668,
+   "from": 461,
+   "dur": 167
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "어깨",
+   "fromSec": 20.929,
+   "durSec": 5.599,
+   "words": [
+    {
+     "text": "몸에서는",
+     "startMs": -153,
+     "endMs": 479
+    },
+    {
+     "text": "어디일까요",
+     "startMs": 489,
+     "endMs": 1368
+    },
+    {
+     "text": "20",
+     "startMs": 1555,
+     "endMs": 1975
+    },
+    {
+     "text": "30대",
+     "startMs": 2078,
+     "endMs": 2472
+    },
+    {
+     "text": "여성",
+     "startMs": 2482,
+     "endMs": 2745
+    },
+    {
+     "text": "절반",
+     "startMs": 2754,
+     "endMs": 3056
+    },
+    {
+     "text": "가까이가",
+     "startMs": 3066,
+     "endMs": 3706
+    },
+    {
+     "text": "넓은",
+     "startMs": 3809,
+     "endMs": 4098
+    },
+    {
+     "text": "어깨를",
+     "startMs": 4107,
+     "endMs": 4516
+    },
+    {
+     "text": "1위로",
+     "startMs": 4526,
+     "endMs": 4809
+    },
+    {
+     "text": "꼽았습니다",
+     "startMs": 4818,
+     "endMs": 5608
+    }
+   ],
+   "from": 628,
+   "dur": 168
+  },
+  {
+   "kind": "cta",
+   "fromSec": 26.528,
+   "durSec": 1.844,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -162,
+     "endMs": 329
+    },
+    {
+     "text": "나이대",
+     "startMs": 339,
+     "endMs": 660
+    },
+    {
+     "text": "취향은",
+     "startMs": 671,
+     "endMs": 1072
+    },
+    {
+     "text": "어떤가요",
+     "startMs": 1082,
+     "endMs": 1967
+    }
+   ],
+   "from": 796,
+   "dur": 55
+  },
+  {
+   "kind": "outro",
+   "fromSec": 28.372,
+   "durSec": 1.786,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -135,
+     "endMs": 696
+    },
+    {
+     "text": "구독",
+     "startMs": 706,
+     "endMs": 1166
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1270,
+     "endMs": 1909
+    }
+   ],
+   "from": 851,
+   "dur": 72
+  }
+ ]
+}

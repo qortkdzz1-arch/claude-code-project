@@ -31,6 +31,9 @@ import { Hangang } from "./hangang/Hangang";
 import { PlaneDoor } from "./planedoor/PlaneDoor";
 import { Sea } from "./sea/Sea";
 import { FirstLook } from "./firstlook/FirstLook";
+import { AgeTaste } from "./agetaste/AgeTaste";
+import { AgeTasteThumbPro } from "./agetaste/ThumbPro";
+import agetaste from "../public/agetaste/timeline.json";
 import { FirstLookThumbPro } from "./firstlook/ThumbPro";
 import firstlook from "../public/firstlook/timeline.json";
 import { SeaThumbPro } from "./sea/ThumbPro";
@@ -162,6 +165,13 @@ export const RemotionRoot = () => {
       <Composition id="FlPro-compare-v" component={FirstLookThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="FlPro-number-h" component={FirstLookThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="FlPro-number-v" component={FirstLookThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="AtPro-circle-h" component={AgeTasteThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="AtPro-circle-v" component={AgeTasteThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="AtPro-compare-h" component={AgeTasteThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="AtPro-compare-v" component={AgeTasteThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="AtPro-number-h" component={AgeTasteThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="AtPro-number-v" component={AgeTasteThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="AgeTaste" component={AgeTaste} durationInFrames={agetaste.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="FirstLook" component={FirstLook} durationInFrames={firstlook.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Sea" component={Sea} durationInFrames={sea.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="PlaneDoor" component={PlaneDoor} durationInFrames={planedoor.durationInFrames} fps={30} width={1080} height={1920} />
