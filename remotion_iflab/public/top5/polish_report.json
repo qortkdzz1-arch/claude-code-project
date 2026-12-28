@@ -1,0 +1,53 @@
+{
+ "target_rate": 7.3,
+ "segments": [
+  {
+   "text": "매일 보는데, 알고 보면 이유가 있던 건물 ",
+   "rate_before": 7.07,
+   "tempo": 1.033,
+   "gain_db": -0.5
+  },
+  {
+   "text": "5위, 에스컬레이터 옆 솔. 신발 청소용이 ",
+   "rate_before": 7.65,
+   "tempo": 0.955,
+   "gain_db": -0.0
+  },
+  {
+   "text": "4위, 엘리베이터 거울. 휠체어가 뒤로 나올",
+   "rate_before": 7.39,
+   "tempo": 0.989,
+   "gain_db": 0.3
+  },
+  {
+   "text": "3위, 터널 입구 조명. 입구가 제일 밝은 ",
+   "rate_before": 7.22,
+   "tempo": 1.012,
+   "gain_db": 0.6
+  },
+  {
+   "text": "2위, 유리창의 작은 점들. 새가 지나갈 수",
+   "rate_before": 7.57,
+   "tempo": 0.965,
+   "gain_db": 0.6
+  },
+  {
+   "text": "1위, 아파트 꼭대기 왕관. 안에 뭔가 있을",
+   "rate_before": 6.83,
+   "tempo": 1.068,
+   "gain_db": -0.0
+  },
+  {
+   "text": "몇 개나 알고 있었어요? 댓글로 숫자만 남겨",
+   "rate_before": 7.57,
+   "tempo": 0.965,
+   "gain_db": -0.7
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.04,
+   "gain_db": 0.0
+  }
+ ]
+}
