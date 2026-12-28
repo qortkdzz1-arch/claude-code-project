@@ -1,0 +1,343 @@
+{
+ "fps": 30,
+ "durationInFrames": 780,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "아파트 꼭대기 왕관의 정체",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 2.965,
+   "words": [
+    {
+     "text": "아파트",
+     "startMs": -143,
+     "endMs": 348
+    },
+    {
+     "text": "꼭대기",
+     "startMs": 358,
+     "endMs": 1045
+    },
+    {
+     "text": "이",
+     "startMs": 1055,
+     "endMs": 1171
+    },
+    {
+     "text": "왕관",
+     "startMs": 1181,
+     "endMs": 1755
+    },
+    {
+     "text": "안에",
+     "startMs": 1857,
+     "endMs": 2010
+    },
+    {
+     "text": "뭐가",
+     "startMs": 2020,
+     "endMs": 2251
+    },
+    {
+     "text": "있을까요",
+     "startMs": 2261,
+     "endMs": 3053
+    }
+   ],
+   "from": 0,
+   "dur": 89
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "원래 옥탑",
+   "fromSec": 2.965,
+   "durSec": 4.279,
+   "words": [
+    {
+     "text": "원래",
+     "startMs": -179,
+     "endMs": 250
+    },
+    {
+     "text": "옥탑은",
+     "startMs": 262,
+     "endMs": 1048
+    },
+    {
+     "text": "엘리베이터",
+     "startMs": 1213,
+     "endMs": 1697
+    },
+    {
+     "text": "기계실과",
+     "startMs": 1709,
+     "endMs": 2298
+    },
+    {
+     "text": "물탱크를",
+     "startMs": 2309,
+     "endMs": 2875
+    },
+    {
+     "text": "가리는",
+     "startMs": 2886,
+     "endMs": 3249
+    },
+    {
+     "text": "덮개였는데요",
+     "startMs": 3260,
+     "endMs": 4460
+    }
+   ],
+   "from": 89,
+   "dur": 128
+  },
+  {
+   "kind": "twist",
+   "fromSec": 7.245,
+   "durSec": 4.132,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -162,
+     "endMs": 253
+    },
+    {
+     "text": "요즘",
+     "startMs": 263,
+     "endMs": 560
+    },
+    {
+     "text": "왕관",
+     "startMs": 570,
+     "endMs": 838
+    },
+    {
+     "text": "속은요",
+     "startMs": 848,
+     "endMs": 1442
+    },
+    {
+     "text": "대부분",
+     "startMs": 1373,
+     "endMs": 1994
+    },
+    {
+     "text": "아무것도",
+     "startMs": 2004,
+     "endMs": 2439
+    },
+    {
+     "text": "없는",
+     "startMs": 2449,
+     "endMs": 2883
+    },
+    {
+     "text": "철골",
+     "startMs": 3042,
+     "endMs": 3292
+    },
+    {
+     "text": "장식입니다",
+     "startMs": 3303,
+     "endMs": 4120
+    }
+   ],
+   "revealSec": 1.593,
+   "from": 217,
+   "dur": 124
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "간판",
+   "fromSec": 11.377,
+   "durSec": 4.223,
+   "words": [
+    {
+     "text": "멀리서도",
+     "startMs": -177,
+     "endMs": 592
+    },
+    {
+     "text": "우리",
+     "startMs": 603,
+     "endMs": 807
+    },
+    {
+     "text": "단지를",
+     "startMs": 818,
+     "endMs": 1282
+    },
+    {
+     "text": "알아보게",
+     "startMs": 1294,
+     "endMs": 1633
+    },
+    {
+     "text": "하는",
+     "startMs": 1645,
+     "endMs": 1826
+    },
+    {
+     "text": "간판이자",
+     "startMs": 1837,
+     "endMs": 2626
+    },
+    {
+     "text": "건설사의",
+     "startMs": 2746,
+     "endMs": 3321
+    },
+    {
+     "text": "얼굴이거든요",
+     "startMs": 3332,
+     "endMs": 4272
+    }
+   ],
+   "from": 341,
+   "dur": 127
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "12미터",
+   "fromSec": 15.6,
+   "durSec": 5.758,
+   "words": [
+    {
+     "text": "게다가",
+     "startMs": -180,
+     "endMs": 305
+    },
+    {
+     "text": "조건만",
+     "startMs": 316,
+     "endMs": 747
+    },
+    {
+     "text": "맞으면",
+     "startMs": 758,
+     "endMs": 1233
+    },
+    {
+     "text": "12미터까지는",
+     "startMs": 1244,
+     "endMs": 2162
+    },
+    {
+     "text": "건물",
+     "startMs": 2173,
+     "endMs": 2526
+    },
+    {
+     "text": "높이에",
+     "startMs": 2537,
+     "endMs": 2880
+    },
+    {
+     "text": "안",
+     "startMs": 2891,
+     "endMs": 3001
+    },
+    {
+     "text": "넣어",
+     "startMs": 3012,
+     "endMs": 3200
+    },
+    {
+     "text": "줘서",
+     "startMs": 3211,
+     "endMs": 3721
+    },
+    {
+     "text": "법",
+     "startMs": 3837,
+     "endMs": 3954
+    },
+    {
+     "text": "안에서",
+     "startMs": 3965,
+     "endMs": 4297
+    },
+    {
+     "text": "최대한",
+     "startMs": 4308,
+     "endMs": 4750
+    },
+    {
+     "text": "크게",
+     "startMs": 4761,
+     "endMs": 5037
+    },
+    {
+     "text": "올립니다",
+     "startMs": 5048,
+     "endMs": 5822
+    }
+   ],
+   "from": 468,
+   "dur": 173
+  },
+  {
+   "kind": "cta",
+   "fromSec": 21.358,
+   "durSec": 2.19,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -175,
+     "endMs": 359
+    },
+    {
+     "text": "아파트",
+     "startMs": 369,
+     "endMs": 716
+    },
+    {
+     "text": "꼭대기엔",
+     "startMs": 726,
+     "endMs": 1282
+    },
+    {
+     "text": "뭐가",
+     "startMs": 1292,
+     "endMs": 1555
+    },
+    {
+     "text": "있나요",
+     "startMs": 1565,
+     "endMs": 2310
+    }
+   ],
+   "from": 641,
+   "dur": 65
+  },
+  {
+   "kind": "outro",
+   "fromSec": 23.548,
+   "durSec": 1.85,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -141,
+     "endMs": 721
+    },
+    {
+     "text": "구독",
+     "startMs": 731,
+     "endMs": 1210
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1317,
+     "endMs": 1981
+    }
+   ],
+   "from": 706,
+   "dur": 74
+  }
+ ]
+}

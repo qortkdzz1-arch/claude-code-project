@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_crown/`: 아파트 꼭대기 왕관의 정체 (6컷, 26.0초, 썸네일 3종)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/crown/`
 - `shorts_agetaste/`: 여자들이 좋아하는 남자 얼굴, 나이마다 다르다 (9컷, 30.8초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/agetaste/`
 - `shorts_firstlook/`: 여자들이 남자 볼 때 1위는 얼굴이 아닙니다 (8컷, 28.6초, 썸네일 3종)
