@@ -1,0 +1,53 @@
+{
+ "target_rate": 7.29,
+ "segments": [
+  {
+   "text": "인천 송도, 원래 갯벌이었습니다. 진흙 위 ",
+   "rate_before": 6.83,
+   "tempo": 1.067,
+   "gain_db": 0.3
+  },
+  {
+   "text": "먼저 바다를 막고 모래를 부어 땅을 만드는데",
+   "rate_before": 7.63,
+   "tempo": 0.956,
+   "gain_db": -0.2
+  },
+  {
+   "text": "그래서 땅에 빨대를 꽂습니다!",
+   "rate_before": 7.43,
+   "tempo": 0.981,
+   "gain_db": -1.1
+  },
+  {
+   "text": "배수 기둥을 촘촘히 꽂고, 흙을 산처럼 쌓아",
+   "rate_before": 7.59,
+   "tempo": 0.96,
+   "gain_db": -0.4
+  },
+  {
+   "text": "높은 빌딩은 진흙을 뚫고, 단단한 바위층까지",
+   "rate_before": 7.09,
+   "tempo": 1.028,
+   "gain_db": 1.6
+  },
+  {
+   "text": "그래도 땅은 조금씩 가라앉아서, 지금도 계속",
+   "rate_before": 7.81,
+   "tempo": 0.934,
+   "gain_db": 1.3
+  },
+  {
+   "text": "송도 가 보신 분, 댓글로 알려 주세요!",
+   "rate_before": 7.15,
+   "tempo": 1.02,
+   "gain_db": -0.1
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.039,
+   "gain_db": 0.1
+  }
+ ]
+}

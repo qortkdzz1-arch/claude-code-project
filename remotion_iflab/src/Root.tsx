@@ -33,6 +33,9 @@ import { Sea } from "./sea/Sea";
 import { FirstLook } from "./firstlook/FirstLook";
 import { AgeTaste } from "./agetaste/AgeTaste";
 import { CrownShort } from "./crown/Crown";
+import { Songdo } from "./songdo/Songdo";
+import { SongdoThumbPro } from "./songdo/ThumbPro";
+import songdo from "../public/songdo/timeline.json";
 import { CrownThumbPro } from "./crown/ThumbPro";
 import crown from "../public/crown/timeline.json";
 import { AgeTasteThumbPro } from "./agetaste/ThumbPro";
@@ -180,6 +183,13 @@ export const RemotionRoot = () => {
       <Composition id="CrPro-compare-v" component={CrownThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="CrPro-number-h" component={CrownThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="CrPro-number-v" component={CrownThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SdPro-circle-h" component={SongdoThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="SdPro-circle-v" component={SongdoThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SdPro-compare-h" component={SongdoThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="SdPro-compare-v" component={SongdoThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SdPro-number-h" component={SongdoThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="SdPro-number-v" component={SongdoThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Songdo" component={Songdo} durationInFrames={songdo.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Crown" component={CrownShort} durationInFrames={crown.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="AgeTaste" component={AgeTaste} durationInFrames={agetaste.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="FirstLook" component={FirstLook} durationInFrames={firstlook.durationInFrames} fps={30} width={1080} height={1920} />
