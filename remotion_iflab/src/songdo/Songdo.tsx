@@ -15,6 +15,11 @@ const W = (s: Scene, p: string, fb: number) => {
   const w = s.words.find((x) => x.text.startsWith(p));
   return s.from + (w ? Math.round((w.startMs / 1000) * 30) : fb);
 };
+const Wn = (s: Scene, p: string, n: number, fb: number) => {
+  const ws = s.words.filter((x) => x.text.startsWith(p));
+  const w = ws[n];
+  return s.from + (w ? Math.round((w.startMs / 1000) * 30) : fb);
+};
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const lin = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], cl);
 const ease = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) });
@@ -126,23 +131,48 @@ const Sink: React.FC<{ g: number }> = ({ g }) => {
     </svg>
   );
 };
-const pStraw = W(TW, "빨대를", 20), pDrain = W(TW, "배수", 53), pMound = W(TW, "흙을", 113), pSqueeze = W(TW, "진흙", 161);
-const Straw: React.FC<{ g: number }> = ({ g }) => (
+const pMethod = W(TW, "연직배수공법입니다", 34), pPBD = W(TW, "PBD라는", 74), pBoard = W(TW, "배수판을", 119), pKkot = W(TW, "꽂고", 158);
+const pMound = W(TW, "흙을", 198), pPre = W(TW, "선행재하공법으로", 237), pSqueeze = Wn(TW, "진흙", 1, 273);
+const MethodCard: React.FC<{ g: number }> = ({ g }) => (
   <svg width={1080} height={1920} style={{ position: "absolute" }}>
     <Bg a="#fff6e6" b="#ffe7bf" />
-    <g transform={`translate(540 ${880 + 40 * (1 - sp(g, TW.from + 2))}) rotate(-12)`} opacity={sp(g, TW.from + 2)}>
-      <rect x={-40} y={-380} width={80} height={700} rx={20} fill="#fff" stroke={NAVY} strokeWidth={10} />
-      {Array.from({ length: 7 }).map((_, i) => <rect key={i} x={-40} y={-360 + i * 100} width={80} height={40} fill={RED} opacity={0.8} />)}
-      <path d="M-40 -380 L-120 -480" stroke={NAVY} strokeWidth={10} />
+    <g transform={`translate(540 860) scale(${0.7 + 0.3 * sp(g, pMethod)})`} opacity={sp(g, pMethod)}>
+      <rect x={-420} y={-260} width={840} height={520} rx={40} fill="#fff" stroke={NAVY} strokeWidth={12} />
+      <text y={-150} textAnchor="middle" fontFamily="BlackHanSans" fontSize={48} fill="#8d96a1">땅속 물을 빼는 기술</text>
+      <text y={-20} textAnchor="middle" fontFamily="BlackHanSans" fontSize={120} fill={NAVY}>연직배수공법</text>
+      <text y={70} textAnchor="middle" fontFamily="BlackHanSans" fontSize={44} fill="#5b636d">Vertical Drain</text>
+      <rect x={-330} y={120} width={660} height={90} rx={24} fill="#eaf3ff" />
+      <text y={180} textAnchor="middle" fontFamily="BlackHanSans" fontSize={46} fill="#2f6fb0">💧 진흙 속에 세로 물길 만들기</text>
     </g>
-    <text x={540} y={1260} textAnchor="middle" fontFamily="BlackHanSans" fontSize={0}>.</text>
   </svg>
 );
+const Board: React.FC<{ g: number }> = ({ g }) => {
+  const k = sp(g, pPBD);
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute" }}>
+      <Bg a="#eef3fb" b="#d6e1f2" />
+      <g transform={`translate(540 860) rotate(-8) scale(${0.8 + 0.2 * k})`} opacity={k}>
+        {/* filter sleeve */}
+        <rect x={-110} y={-380} width={220} height={760} rx={14} fill="#f4f6f8" stroke="#9aa3ad" strokeWidth={6} />
+        {/* corrugated core */}
+        <g clipPath="url(#pbdc)">
+          {Array.from({ length: 9 }).map((_, i) => <rect key={i} x={-100 + i * 24} y={-370} width={12} height={740} fill="#d7dde5" />)}
+        </g>
+        <clipPath id="pbdc"><rect x={-100} y={-370} width={200} height={740} /></clipPath>
+        {Array.from({ length: 10 }).map((_, i) => { const t = ((g * 2.5 + i * 30) % 300) / 300; return <circle key={i} cx={-80 + (i % 7) * 26} cy={360 - t * 720} r={10} fill={WATER} opacity={lin(g, pBoard, pBoard + 8) * (1 - t * 0.4)} />; })}
+        <path d="M110 -120 q60 0 100 -60" fill="none" stroke={NAVY} strokeWidth={5} />
+      </g>
+      <Tag x={540} y={470} text="PBD = 플라스틱 배수판" s={sp(g, pPBD + 4)} color={NAVY} size={48} />
+      <Tag x={800} y={640} text="겉: 필터 천" s={sp(g, W(TW, "얇은", 98))} color="#5b636d" size={38} />
+      <Tag x={270} y={1080} text="속: 물길 홈" s={sp(g, W(TW, "플라스틱", 106))} color="#2f6fb0" size={38} />
+    </svg>
+  );
+};
 const Drain: React.FC<{ g: number }> = ({ g }) => {
-  const drains = ease(g, pDrain - 4, pMound - 6);
+  const drains = ease(g, pKkot - 14, pKkot + 10);
   const mound = ease(g, pMound - 4, pMound + 26);
   const flow = lin(g, pMound + 10, pSqueeze);
-  const squeeze = ease(g, pSqueeze, pSqueeze + 40);
+  const squeeze = ease(g, pSqueeze, pSqueeze + 30);
   return (
     <svg width={1080} height={1920} style={{ position: "absolute" }}>
       <Bg a="#bfe0f5" b="#eaf5fc" />
@@ -150,13 +180,14 @@ const Drain: React.FC<{ g: number }> = ({ g }) => {
         <Section f={g} drains={drains} mound={mound} flow={flow} squeeze={squeeze} wet={1 - 0.75 * squeeze} />
       </g>
       {flow > 0 && [200, 540, 880].map((x, i) => <path key={i} d={`M${x} ${TOPMUD - FILL - 230 * mound - 20} q-14 -30 0 -60 q14 -30 0 -60`} fill="none" stroke={WATER} strokeWidth={8} opacity={flow} />)}
-      <Tag x={300} y={470} text="배수 기둥" s={sp(g, pDrain)} color={NAVY} size={48} />
-      <Tag x={780} y={470} text="⬇ 흙으로 누르기" s={sp(g, pMound)} color="#9a7e45" size={46} />
-      <Tag x={540} y={1250} text="💧 물 짜내기" s={sp(g, pSqueeze)} color="#2f6fb0" size={54} />
+      <Tag x={290} y={470} text="① 연직배수 (PBD)" s={sp(g, pKkot - 14)} color={NAVY} size={42} />
+      <Tag x={790} y={470} text="② 선행재하 (프리로딩)" s={sp(g, pPre)} color="#9a7e45" size={40} />
+      <text x={790} y={540} textAnchor="middle" fontFamily="BlackHanSans" fontSize={32} fill="#5b636d" opacity={sp(g, pPre + 6)}>흙을 미리 쌓아 눌러 물 빼기</text>
+      <Tag x={540} y={1250} text="💧 진흙 속 물 짜내기" s={sp(g, pSqueeze)} color="#2f6fb0" size={50} />
     </svg>
   );
 };
-const pDrill = W(I2, "뚫고", 34), pRock = W(I2, "바위층까지", 62), pPile = W(I2, "말뚝을", 82);
+const pDrill = W(I2, "파일", 24), pRock = W(I2, "바위층까지", 62), pPile = W(I2, "말뚝을", 82);
 const Piles: React.FC<{ g: number }> = ({ g }) => {
   const d = ease(g, pDrill - 10, pRock + 6);
   const surf = TOPMUD + 50 - FILL;
@@ -164,12 +195,13 @@ const Piles: React.FC<{ g: number }> = ({ g }) => {
     <svg width={1080} height={1920} style={{ position: "absolute" }}>
       <Bg a="#bfe0f5" b="#eaf5fc" />
       <Section f={g} wet={0.25} squeeze={1} />
-      {[400, 470, 540, 610, 680].map((x, i) => <rect key={i} x={x - 12} y={surf} width={24} height={(ROCKY + 60 - surf) * d} fill="#b9c2cb" stroke="#5b636d" strokeWidth={4} />)}
+      {[290, 350, 410, 470, 530].map((x, i) => <rect key={i} x={x - 12} y={surf} width={24} height={(ROCKY + 60 - surf) * d} fill="#b9c2cb" stroke="#5b636d" strokeWidth={4} />)}
       <rect x={-300} y={ROCKY} width={1680} height={8} fill="#ffd23f" opacity={sp(g, pRock)} />
-      <Tower x={540} base={surf} h={400 * sp(g, pPile + 6)} w={340} />
+      <Tower x={410} base={surf} h={300 * sp(g, pPile + 6)} w={300} />
       <Tag x={830} y={ROCKY - 50} text="🪨 단단한 바위층" s={sp(g, pRock)} color={ROCK} size={44} />
-      <Tag x={540} y={1260} text="말뚝으로 받치기" s={sp(g, pPile)} color={GREEN} size={52} />
-      <Check x={880} y={520} s={sp(g, W(I2, "세우고요", 101), 9)} />
+      <Tag x={800} y={600} text="③ 파일 기초" s={sp(g, pDrill)} color={GREEN} size={54} />
+      <text x={800} y={690} textAnchor="middle" fontFamily="BlackHanSans" fontSize={34} fill="#3d4652" opacity={sp(g, pDrill + 6)}>바위층까지 말뚝을 박아 받치기</text>
+      <Check x={800} y={460} s={sp(g, W(I2, "세우고요", 101), 9)} />
     </svg>
   );
 };
@@ -220,8 +252,9 @@ const shots: Shot[] = [
   { from: pMud - 4, to: I1.from, el: (g) => <MudQ g={g} /> },
   { from: I1.from, to: pBelow, el: (g) => <Fill g={g} /> },
   { from: pBelow, to: TW.from, el: (g) => <Sink g={g} /> },
-  { from: TW.from, to: pDrain - 6, el: (g) => <Straw g={g} /> },
-  { from: pDrain - 6, to: I2.from, el: (g) => <Drain g={g} /> },
+  { from: TW.from, to: pPBD - 4, el: (g) => <MethodCard g={g} /> },
+  { from: pPBD - 4, to: pKkot - 16, el: (g) => <Board g={g} /> },
+  { from: pKkot - 16, to: I2.from, el: (g) => <Drain g={g} /> },
   { from: I2.from, to: I3.from, el: (g) => <Piles g={g} /> },
   { from: I3.from, to: CTA.from, el: (g) => <Monitor g={g} /> },
   { from: CTA.from, to: OUT.from, el: (g) => <Night g={g} /> },
@@ -290,7 +323,7 @@ export const Songdo: React.FC = () => (
         <Outro words={OUT.words} />
       </AbsoluteFill>
     </Sequence>
-    <Flash at={[pSink, pStraw]} />
+    <Flash at={[pSink, pMethod]} />
     <HookTitle />
     <TopTitle />
     <CaptionLayer />

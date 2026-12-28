@@ -65,18 +65,18 @@ const Num: React.FC<{ o: Orient }> = ({ o }) =>
   o === "h" ? (
     <AbsoluteFill style={{ background: "radial-gradient(circle at 75% 55%, #fff1b8, #ffcf3a 60%, #e8a400)" }}>
       <div style={{ position: "absolute", left: 50, top: 130 }}>
-        <Big color="#ff2a1a" size={170}>땅에 빨대</Big>
+        <Big color="#ff2a1a" size={150}>PBD 공법</Big>
         <div style={{ height: 24 }} />
-        <Big color="#fff" size={96}>송도의 비밀</Big>
+        <Big color="#fff" size={90}>송도를 지탱한 기술</Big>
       </div>
       <div style={{ position: "absolute", right: 50, top: 70, borderRadius: 30, overflow: "hidden", border: "8px solid #000" }}><Sec w={420} h={560} vb="200 560 680 900" mode="drain" /></div>
     </AbsoluteFill>
   ) : (
     <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 70%, #fff1b8, #ffcf3a 60%, #e8a400)" }}>
       <div style={{ position: "absolute", top: 180, width: "100%", display: "flex", flexDirection: "column", alignItems: "center" }}>
-        <Big color="#fff" size={110}>송도 땅속엔</Big>
+        <Big color="#fff" size={110}>송도를 지탱한</Big>
         <div style={{ height: 30 }} />
-        <Big color="#ff2a1a" size={230}>빨대가?</Big>
+        <Big color="#ff2a1a" size={200}>PBD 공법</Big>
       </div>
       <div style={{ position: "absolute", left: 140, top: 900, borderRadius: 40, overflow: "hidden", border: "10px solid #000" }}><Sec w={800} h={900} vb="140 520 800 900" mode="drain" /></div>
     </AbsoluteFill>
