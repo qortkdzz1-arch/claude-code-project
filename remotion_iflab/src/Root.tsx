@@ -34,6 +34,9 @@ import { FirstLook } from "./firstlook/FirstLook";
 import { AgeTaste } from "./agetaste/AgeTaste";
 import { CrownShort } from "./crown/Crown";
 import { Songdo } from "./songdo/Songdo";
+import { Venice } from "./venice/Venice";
+import { VeniceThumbPro } from "./venice/ThumbPro";
+import venice from "../public/venice/timeline.json";
 import { SongdoThumbPro } from "./songdo/ThumbPro";
 import songdo from "../public/songdo/timeline.json";
 import { CrownThumbPro } from "./crown/ThumbPro";
@@ -189,6 +192,13 @@ export const RemotionRoot = () => {
       <Composition id="SdPro-compare-v" component={SongdoThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="SdPro-number-h" component={SongdoThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="SdPro-number-v" component={SongdoThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="VnPro-circle-h" component={VeniceThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="VnPro-circle-v" component={VeniceThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="VnPro-compare-h" component={VeniceThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="VnPro-compare-v" component={VeniceThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="VnPro-number-h" component={VeniceThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="VnPro-number-v" component={VeniceThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Venice" component={Venice} durationInFrames={venice.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Songdo" component={Songdo} durationInFrames={songdo.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Crown" component={CrownShort} durationInFrames={crown.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="AgeTaste" component={AgeTaste} durationInFrames={agetaste.durationInFrames} fps={30} width={1080} height={1920} />

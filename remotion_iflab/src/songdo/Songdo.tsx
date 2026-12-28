@@ -39,7 +39,7 @@ const Tag: React.FC<{ x: number; y: number; text: string; s: number; color?: str
 };
 
 // cross-section. ground surface at y = G - fill*FILL + settle; mud 760..1100 (shrinks when squeezed); rock below
-const TOPMUD = 860, ROCKY = 1190, FILL = 150;
+export const TOPMUD = 860, ROCKY = 1190, FILL = 150;
 export const Section: React.FC<{ f: number; fill?: number; wet?: number; squeeze?: number; drains?: number; mound?: number; flow?: number; sea?: number }> = ({ f, fill = 1, wet = 1, squeeze = 0, drains = 0, mound = 0, flow = 0, sea = 0 }) => {
   const mudTop = TOPMUD + 50 * squeeze;
   const surf = mudTop - FILL * fill;

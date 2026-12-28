@@ -1,0 +1,534 @@
+{
+ "fps": 30,
+ "durationInFrames": 1105,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "베네치아 vs 송도, 진흙 위 도시의 비밀",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.591,
+   "words": [
+    {
+     "text": "베네치아랑",
+     "startMs": -169,
+     "endMs": 580
+    },
+    {
+     "text": "송도",
+     "startMs": 590,
+     "endMs": 1130
+    },
+    {
+     "text": "둘",
+     "startMs": 1240,
+     "endMs": 1381
+    },
+    {
+     "text": "다",
+     "startMs": 1391,
+     "endMs": 1527
+    },
+    {
+     "text": "진흙",
+     "startMs": 1537,
+     "endMs": 1829
+    },
+    {
+     "text": "위에",
+     "startMs": 1839,
+     "endMs": 2068
+    },
+    {
+     "text": "세운",
+     "startMs": 2079,
+     "endMs": 2318
+    },
+    {
+     "text": "도시라는",
+     "startMs": 2329,
+     "endMs": 2714
+    },
+    {
+     "text": "거",
+     "startMs": 2725,
+     "endMs": 2870
+    },
+    {
+     "text": "아시나요",
+     "startMs": 2881,
+     "endMs": 3735
+    }
+   ],
+   "from": 0,
+   "dur": 108
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "베네치아",
+   "fromSec": 3.591,
+   "durSec": 5.619,
+   "words": [
+    {
+     "text": "베네치아는",
+     "startMs": -163,
+     "endMs": 642
+    },
+    {
+     "text": "갯벌",
+     "startMs": 652,
+     "endMs": 975
+    },
+    {
+     "text": "바닥에",
+     "startMs": 985,
+     "endMs": 1340
+    },
+    {
+     "text": "나무",
+     "startMs": 1351,
+     "endMs": 1576
+    },
+    {
+     "text": "말뚝을",
+     "startMs": 1587,
+     "endMs": 1995
+    },
+    {
+     "text": "빽빽하게",
+     "startMs": 2006,
+     "endMs": 2479
+    },
+    {
+     "text": "때려",
+     "startMs": 2490,
+     "endMs": 2661
+    },
+    {
+     "text": "넣고",
+     "startMs": 2672,
+     "endMs": 3206
+    },
+    {
+     "text": "그",
+     "startMs": 3319,
+     "endMs": 3426
+    },
+    {
+     "text": "위에",
+     "startMs": 3437,
+     "endMs": 3695
+    },
+    {
+     "text": "돌판을",
+     "startMs": 3706,
+     "endMs": 4135
+    },
+    {
+     "text": "깔아",
+     "startMs": 4146,
+     "endMs": 4404
+    },
+    {
+     "text": "도시를",
+     "startMs": 4415,
+     "endMs": 4855
+    },
+    {
+     "text": "올렸습니다",
+     "startMs": 4866,
+     "endMs": 5693
+    }
+   ],
+   "from": 108,
+   "dur": 168
+  },
+  {
+   "kind": "twist",
+   "fromSec": 9.211,
+   "durSec": 8.338,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -149,
+     "endMs": 351
+    },
+    {
+     "text": "물에",
+     "startMs": 361,
+     "endMs": 592
+    },
+    {
+     "text": "잠긴",
+     "startMs": 602,
+     "endMs": 912
+    },
+    {
+     "text": "나무",
+     "startMs": 922,
+     "endMs": 1387
+    },
+    {
+     "text": "금방",
+     "startMs": 1492,
+     "endMs": 1734
+    },
+    {
+     "text": "상하지",
+     "startMs": 1744,
+     "endMs": 2065
+    },
+    {
+     "text": "않을까요",
+     "startMs": 2075,
+     "endMs": 2867
+    },
+    {
+     "text": "산소가",
+     "startMs": 2803,
+     "endMs": 3356
+    },
+    {
+     "text": "거의",
+     "startMs": 3367,
+     "endMs": 3665
+    },
+    {
+     "text": "없는",
+     "startMs": 3676,
+     "endMs": 3953
+    },
+    {
+     "text": "진흙",
+     "startMs": 3963,
+     "endMs": 4187
+    },
+    {
+     "text": "속이라",
+     "startMs": 4197,
+     "endMs": 4730
+    },
+    {
+     "text": "나무를",
+     "startMs": 4846,
+     "endMs": 5143
+    },
+    {
+     "text": "갉아먹는",
+     "startMs": 5154,
+     "endMs": 5665
+    },
+    {
+     "text": "균이",
+     "startMs": 5675,
+     "endMs": 5973
+    },
+    {
+     "text": "거의",
+     "startMs": 5984,
+     "endMs": 6261
+    },
+    {
+     "text": "못",
+     "startMs": 6271,
+     "endMs": 6431
+    },
+    {
+     "text": "살아서",
+     "startMs": 6442,
+     "endMs": 6878
+    },
+    {
+     "text": "수백",
+     "startMs": 7175,
+     "endMs": 7392
+    },
+    {
+     "text": "년을",
+     "startMs": 7402,
+     "endMs": 7626
+    },
+    {
+     "text": "버팁니다",
+     "startMs": 7636,
+     "endMs": 8381
+    }
+   ],
+   "revealSec": 2.996,
+   "from": 276,
+   "dur": 250
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "마찰말뚝",
+   "fromSec": 17.548,
+   "durSec": 4.258,
+   "words": [
+    {
+     "text": "이",
+     "startMs": -136,
+     "endMs": 145
+    },
+    {
+     "text": "말뚝은",
+     "startMs": 156,
+     "endMs": 615
+    },
+    {
+     "text": "바위까지",
+     "startMs": 626,
+     "endMs": 1148
+    },
+    {
+     "text": "닿지",
+     "startMs": 1158,
+     "endMs": 1399
+    },
+    {
+     "text": "않고",
+     "startMs": 1409,
+     "endMs": 1884
+    },
+    {
+     "text": "진흙과의",
+     "startMs": 1995,
+     "endMs": 2410
+    },
+    {
+     "text": "마찰로",
+     "startMs": 2421,
+     "endMs": 2797
+    },
+    {
+     "text": "버티는",
+     "startMs": 2807,
+     "endMs": 3194
+    },
+    {
+     "text": "마찰말뚝이에요",
+     "startMs": 3204,
+     "endMs": 4384
+    }
+   ],
+   "from": 526,
+   "dur": 128
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "송도",
+   "fromSec": 21.806,
+   "durSec": 5.539,
+   "words": [
+    {
+     "text": "반면",
+     "startMs": -138,
+     "endMs": 255
+    },
+    {
+     "text": "송도는",
+     "startMs": 265,
+     "endMs": 842
+    },
+    {
+     "text": "PBD로",
+     "startMs": 991,
+     "endMs": 1333
+    },
+    {
+     "text": "진흙",
+     "startMs": 1343,
+     "endMs": 1606
+    },
+    {
+     "text": "속",
+     "startMs": 1616,
+     "endMs": 1849
+    },
+    {
+     "text": "물을",
+     "startMs": 1859,
+     "endMs": 2051
+    },
+    {
+     "text": "먼저",
+     "startMs": 2061,
+     "endMs": 2304
+    },
+    {
+     "text": "빼고",
+     "startMs": 2314,
+     "endMs": 2776
+    },
+    {
+     "text": "콘크리트",
+     "startMs": 2883,
+     "endMs": 3184
+    },
+    {
+     "text": "말뚝을",
+     "startMs": 3194,
+     "endMs": 3588
+    },
+    {
+     "text": "바위층까지",
+     "startMs": 3598,
+     "endMs": 4215
+    },
+    {
+     "text": "박는",
+     "startMs": 4225,
+     "endMs": 4498
+    },
+    {
+     "text": "지지말뚝을",
+     "startMs": 4508,
+     "endMs": 5054
+    },
+    {
+     "text": "씁니다",
+     "startMs": 5064,
+     "endMs": 5579
+    }
+   ],
+   "from": 654,
+   "dur": 166
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "정리",
+   "fromSec": 27.345,
+   "durSec": 5.214,
+   "words": [
+    {
+     "text": "물을",
+     "startMs": -186,
+     "endMs": 228
+    },
+    {
+     "text": "품고",
+     "startMs": 239,
+     "endMs": 542
+    },
+    {
+     "text": "버티는",
+     "startMs": 552,
+     "endMs": 947
+    },
+    {
+     "text": "도시와",
+     "startMs": 957,
+     "endMs": 1536
+    },
+    {
+     "text": "물을",
+     "startMs": 1643,
+     "endMs": 1829
+    },
+    {
+     "text": "빼고",
+     "startMs": 1840,
+     "endMs": 2083
+    },
+    {
+     "text": "버티는",
+     "startMs": 2093,
+     "endMs": 2508
+    },
+    {
+     "text": "도시",
+     "startMs": 2518,
+     "endMs": 3014
+    },
+    {
+     "text": "방법은",
+     "startMs": 3179,
+     "endMs": 3487
+    },
+    {
+     "text": "달라도",
+     "startMs": 3497,
+     "endMs": 3861
+    },
+    {
+     "text": "둘",
+     "startMs": 3871,
+     "endMs": 4074
+    },
+    {
+     "text": "다",
+     "startMs": 4084,
+     "endMs": 4185
+    },
+    {
+     "text": "진흙을",
+     "startMs": 4195,
+     "endMs": 4570
+    },
+    {
+     "text": "이겼네요",
+     "startMs": 4580,
+     "endMs": 5390
+    }
+   ],
+   "from": 820,
+   "dur": 157
+  },
+  {
+   "kind": "cta",
+   "fromSec": 32.56,
+   "durSec": 1.864,
+   "words": [
+    {
+     "text": "다음엔",
+     "startMs": -173,
+     "endMs": 404
+    },
+    {
+     "text": "어느",
+     "startMs": 415,
+     "endMs": 585
+    },
+    {
+     "text": "도시가",
+     "startMs": 596,
+     "endMs": 947
+    },
+    {
+     "text": "궁금하세요",
+     "startMs": 959,
+     "endMs": 2012
+    }
+   ],
+   "from": 977,
+   "dur": 56
+  },
+  {
+   "kind": "outro",
+   "fromSec": 34.424,
+   "durSec": 1.818,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -137,
+     "endMs": 704
+    },
+    {
+     "text": "구독",
+     "startMs": 714,
+     "endMs": 1180
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1285,
+     "endMs": 1932
+    }
+   ],
+   "from": 1033,
+   "dur": 72
+  }
+ ]
+}
