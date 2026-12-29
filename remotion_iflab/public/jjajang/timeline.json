@@ -1,7 +1,7 @@
 {
  "fps": 30,
- "durationInFrames": 1086,
- "voice": "ko-KR-HyunsuMultilingualNeural",
+ "durationInFrames": 969,
+ "voice": "ko-KR-InJoonNeural",
  "title": "짜장면 가격과 배달 변천사",
  "scenes": [
   {
@@ -12,51 +12,51 @@
    "tag": "1970년 첫 조사",
    "deliv": "자전거 + 철가방",
    "fromSec": 0.0,
-   "durSec": 5.63,
+   "durSec": 5.252,
    "words": [
     {
      "text": "짜장면",
-     "startMs": 25,
-     "endMs": 638
+     "startMs": -147,
+     "endMs": 614
     },
     {
      "text": "100원",
-     "startMs": 638,
-     "endMs": 1238
+     "startMs": 627,
+     "endMs": 1477
     },
     {
      "text": "자전거로",
-     "startMs": 1563,
-     "endMs": 2350
+     "startMs": 1589,
+     "endMs": 2377
     },
     {
      "text": "배달하던",
-     "startMs": 2350,
-     "endMs": 3050
+     "startMs": 2389,
+     "endMs": 2939
     },
     {
      "text": "시절",
-     "startMs": 3050,
-     "endMs": 3625
+     "startMs": 2952,
+     "endMs": 3589
     },
     {
      "text": "지금은",
-     "startMs": 3691,
-     "endMs": 4329
+     "startMs": 3369,
+     "endMs": 4007
     },
     {
      "text": "몇",
-     "startMs": 4329,
-     "endMs": 4579
+     "startMs": 4019,
+     "endMs": 4232
     },
     {
      "text": "배일까요",
-     "startMs": 4579,
-     "endMs": 5529
+     "startMs": 4244,
+     "endMs": 5257
     }
    ],
    "from": 0,
-   "dur": 169
+   "dur": 158
   },
   {
    "kind": "item",
@@ -65,42 +65,42 @@
    "era": 1,
    "tag": "전국 평균",
    "deliv": "오토바이 + 전화 주문",
-   "fromSec": 5.63,
-   "durSec": 6.099,
+   "fromSec": 5.252,
+   "durSec": 5.253,
    "words": [
     {
      "text": "2000년",
-     "startMs": -14,
-     "endMs": 898
+     "startMs": -94,
+     "endMs": 867
     },
     {
      "text": "2,742원",
-     "startMs": 1223,
-     "endMs": 3173
+     "startMs": 1005,
+     "endMs": 2767
     },
     {
      "text": "전화",
-     "startMs": 3232,
-     "endMs": 3644
+     "startMs": 2484,
+     "endMs": 2959
     },
     {
      "text": "주문에",
-     "startMs": 3644,
-     "endMs": 4344
+     "startMs": 2971,
+     "endMs": 3646
     },
     {
      "text": "오토바이",
-     "startMs": 4707,
-     "endMs": 5344
+     "startMs": 3796,
+     "endMs": 4534
     },
     {
      "text": "배달",
-     "startMs": 5344,
-     "endMs": 5919
+     "startMs": 4546,
+     "endMs": 5109
     }
    ],
-   "from": 169,
-   "dur": 183
+   "from": 158,
+   "dur": 157
   },
   {
    "kind": "item",
@@ -109,42 +109,42 @@
    "era": 2,
    "tag": "서울 평균",
    "deliv": "배달앱 주문",
-   "fromSec": 11.729,
-   "durSec": 5.824,
+   "fromSec": 10.505,
+   "durSec": 4.891,
    "words": [
     {
      "text": "2014년",
-     "startMs": -12,
-     "endMs": 1087
+     "startMs": -131,
+     "endMs": 868
     },
     {
      "text": "서울",
-     "startMs": 1087,
-     "endMs": 1650
+     "startMs": 881,
+     "endMs": 1543
     },
     {
      "text": "4,500원",
-     "startMs": 1962,
-     "endMs": 3312
+     "startMs": 1593,
+     "endMs": 2893
     },
     {
      "text": "주문은",
-     "startMs": 3361,
-     "endMs": 4074
+     "startMs": 2605,
+     "endMs": 3343
     },
     {
      "text": "배달앱으로",
-     "startMs": 4074,
-     "endMs": 4811
+     "startMs": 3355,
+     "endMs": 3993
     },
     {
      "text": "바뀌죠",
-     "startMs": 4811,
-     "endMs": 5686
+     "startMs": 4005,
+     "endMs": 4805
     }
    ],
-   "from": 352,
-   "dur": 175
+   "from": 315,
+   "dur": 147
   },
   {
    "kind": "twist",
@@ -153,33 +153,33 @@
    "era": 3,
    "tag": "서울 평균",
    "deliv": "실외 이동로봇",
-   "fromSec": 17.552,
-   "durSec": 4.958,
+   "fromSec": 15.396,
+   "durSec": 3.932,
    "words": [
     {
      "text": "그리고",
-     "startMs": 16,
-     "endMs": 654
+     "startMs": -144,
+     "endMs": 405
     },
     {
      "text": "작년",
-     "startMs": 654,
-     "endMs": 1179
+     "startMs": 417,
+     "endMs": 792
     },
     {
      "text": "서울은",
-     "startMs": 1179,
-     "endMs": 1941
+     "startMs": 805,
+     "endMs": 1442
     },
     {
      "text": "7,577원입니다",
-     "startMs": 2269,
-     "endMs": 4944
+     "startMs": 1648,
+     "endMs": 3848
     }
    ],
-   "revealSec": 2.388,
-   "from": 527,
-   "dur": 148
+   "revealSec": 1.921,
+   "from": 462,
+   "dur": 118
   },
   {
    "kind": "item",
@@ -188,32 +188,32 @@
    "era": 3,
    "tag": "서울 평균",
    "deliv": "실외 이동로봇",
-   "fromSec": 22.511,
-   "durSec": 4.223,
+   "fromSec": 19.329,
+   "durSec": 3.862,
    "words": [
     {
      "text": "2023년부터는",
-     "startMs": -39,
-     "endMs": 1748
+     "startMs": -109,
+     "endMs": 1727
     },
     {
      "text": "로봇도",
-     "startMs": 2048,
-     "endMs": 2760
+     "startMs": 1840,
+     "endMs": 2540
     },
     {
      "text": "인도로",
-     "startMs": 2760,
-     "endMs": 3273
+     "startMs": 2552,
+     "endMs": 2940
     },
     {
      "text": "배달해요",
-     "startMs": 3273,
-     "endMs": 4098
+     "startMs": 2952,
+     "endMs": 3890
     }
    ],
-   "from": 675,
-   "dur": 127
+   "from": 580,
+   "dur": 116
   },
   {
    "kind": "item",
@@ -221,91 +221,91 @@
    "price": 7577,
    "era": 3,
    "big": "약 75배",
-   "fromSec": 26.734,
-   "durSec": 3.411,
+   "fromSec": 23.19,
+   "durSec": 3.221,
    "words": [
     {
      "text": "100원에서",
-     "startMs": 0,
-     "endMs": 963
+     "startMs": -160,
+     "endMs": 1002
     },
     {
      "text": "약",
-     "startMs": 1263,
-     "endMs": 1625
+     "startMs": 1152,
+     "endMs": 1489
     },
     {
      "text": "75배",
-     "startMs": 1625,
-     "endMs": 2388
+     "startMs": 1502,
+     "endMs": 2177
     },
     {
      "text": "올랐어요",
-     "startMs": 2388,
-     "endMs": 3300
+     "startMs": 2189,
+     "endMs": 3252
     }
    ],
-   "from": 802,
-   "dur": 102
+   "from": 696,
+   "dur": 96
   },
   {
    "kind": "ask",
    "year": 2025,
    "price": 7577,
    "era": 3,
-   "fromSec": 30.145,
-   "durSec": 2.737,
+   "fromSec": 26.411,
+   "durSec": 2.522,
    "words": [
     {
      "text": "여러분",
-     "startMs": -51,
-     "endMs": 610
+     "startMs": -145,
+     "endMs": 467
     },
     {
      "text": "첫",
-     "startMs": 610,
-     "endMs": 835
+     "startMs": 479,
+     "endMs": 667
     },
     {
      "text": "짜장면은",
-     "startMs": 835,
-     "endMs": 1560
+     "startMs": 679,
+     "endMs": 1304
     },
     {
      "text": "얼마였나요",
-     "startMs": 1560,
-     "endMs": 2773
+     "startMs": 1317,
+     "endMs": 2529
     }
    ],
-   "from": 904,
-   "dur": 82
+   "from": 792,
+   "dur": 76
   },
   {
    "kind": "outro",
    "year": 2025,
    "price": 7577,
    "era": 3,
-   "fromSec": 32.882,
-   "durSec": 2.729,
+   "fromSec": 28.933,
+   "durSec": 2.775,
    "words": [
     {
      "text": "유익하셨다면",
-     "startMs": -24,
-     "endMs": 1038
+     "startMs": -115,
+     "endMs": 947
     },
     {
      "text": "구독",
-     "startMs": 1038,
-     "endMs": 1575
+     "startMs": 959,
+     "endMs": 1647
     },
     {
      "text": "좋아요",
-     "startMs": 1825,
-     "endMs": 2638
+     "startMs": 1747,
+     "endMs": 2809
     }
    ],
-   "from": 986,
-   "dur": 100
+   "from": 868,
+   "dur": 101
   }
  ]
 }
