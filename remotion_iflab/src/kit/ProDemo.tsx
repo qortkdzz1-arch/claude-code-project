@@ -3,7 +3,8 @@ import * as THREE from "three";
 import { useThree } from "@react-three/fiber";
 import { ThreeCanvas } from "@remotion/three";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { Boats, Construction, FilmGrade, Mountains, Sky, Traffic, useGroundTexture, useWaterTex, Water, YearTag } from "./realism";
+import { Boats, Construction, FilmGrade, Mountains, Sky, Traffic, useGroundTexture, YearTag } from "./realism";
+import { Clouds, HDREnvironment, ProBuilding, ProPost, ProTree, ProWater, useFacade, useGrass, useSoftPatch, useWaterNormals } from "./pro";
 
 // 8 s continuous timelapse demo of the realism kit (잠실-like island): fields -> landfill -> apartments -> towers.
 type V3 = [number, number, number];
@@ -59,9 +60,13 @@ const World: React.FC<{ t: number }> = ({ t }) => {
   const dirt = useGroundTexture("#b8a07a", ["#a88e66", "#c9b38c", "#9c8460"], 4, 4);
   const urban = useGroundTexture("#a9a7a0", ["#9a9891", "#b8b5ad", "#8e8c86"], 6, 5);
   const fieldsFar = useGroundTexture("#76865a", ["#68784c", "#8c9466", "#5c6a42", "#9c9a6c"], 9, 30, true);
-  const water = useWaterTex();
+  const normals = useWaterNormals(24);
+  const sand = useSoftPatch();
+  const grass = useGrass(70);
   const fac5 = useMemo(() => facadeTex(5), []);
   const facHi = useMemo(() => facadeTex(22), []);
+  const pbr5 = useFacade(5, { wall: "#e6e1d5", seed: 1 });
+  const pbrHi = useFacade(22, { wall: "#dedfdc", glass: "#4b6474", seed: 2 });
   const landfill = interpolate(t, [0.2, 0.3, 0.55, 0.65], [0, 1, 1, 0], clamp);
   const build5 = interpolate(t, [0.4, 0.68], [0, 1], clamp);
   const city = interpolate(t, [0.6, 0.72], [0, 1], clamp);
@@ -75,21 +80,24 @@ const World: React.FC<{ t: number }> = ({ t }) => {
   const len = ISLAND.zTip - ISLAND.zFar, midZ = (ISLAND.zTip + ISLAND.zFar) / 2, wid = ISLAND.x1 - ISLAND.x0;
   return (
     <>
-      <fog attach="fog" args={["#d9dcd6", 40, 230]} />
+      <fog attach="fog" args={["#cfd3cf", 45, 260]} />
       <Rig pos={pos} look={look} />
-      <Sky top="#a9c6dc" horizon="#e6e4dc" radius={160} />
-      <Mountains radius={120} height={8} color="#5f6f5c" seed={5} />
-      <hemisphereLight args={["#fdf8ee", "#6b6a5c", 0.75]} />
+      <Mountains radius={150} height={9} color="#55665a" seed={5} />
+      <HDREnvironment file="kit/quarry_01_1k.hdr" intensity={0.85} />
+      <Sky top="#7fa8cc" horizon="#dfe2dc" radius={300} />
+      <Clouds frame={frame} />
+      <ProPost />
+      <hemisphereLight args={["#fdf8ee", "#6b6a5c", 0.3]} />
       <directionalLight position={[-14, 16, 6]} intensity={2.2} color="#fff3dc" castShadow shadow-mapSize-width={2048} shadow-mapSize-height={2048} shadow-camera-left={-22} shadow-camera-right={22} shadow-camera-top={22} shadow-camera-bottom={-22} shadow-bias={-0.0004} />
       <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
         <planeGeometry args={[400, 400]} />
-        <meshStandardMaterial map={fieldsFar} roughness={1} />
+        <meshStandardMaterial map={grass ?? fieldsFar} color="#b7b48a" roughness={1} />
       </mesh>
-      <Water p={[0, 0.02, -60]} size={[26, 160]} frame={frame} tex={water} />
+      <ProWater p={[0, 0.02, -60]} size={[26, 160]} frame={frame} normals={normals} color="#4c7181" />
       {[[-10.5, -40, 1.4, 7], [11, -60, 1.6, 9], [-10, -85, 1.3, 8]].map(([x, z, rx, rz], i) => (
         <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.025, z]} scale={[rx, rz, 1]}>
-          <circleGeometry args={[1, 32]} />
-          <meshStandardMaterial color="#d9cfb6" />
+          <planeGeometry args={[2, 2]} />
+          <meshStandardMaterial map={sand} transparent depthWrite={false} roughness={1} />
         </mesh>
       ))}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.03, midZ]} receiveShadow>
@@ -136,14 +144,15 @@ const World: React.FC<{ t: number }> = ({ t }) => {
       {[-1, 1].map((x, i) => (
         <Traffic key={x} path={[[x, 0.04, 7], [x, 0.04, -25]]} count={10} on={city} seed={`r${i}`} speed={0.0025} />
       ))}
+      {city > 0.5 &&
+        Array.from({ length: 30 }, (_, i) => (
+          <ProTree key={`st${i}`} p={[(i % 2 ? 1.45 : -1.45), 0.03, 6 - Math.floor(i / 2) * 2.1]} s={0.9 * city} seed={`st${i}`} />
+        ))}
       {t < 0.3 &&
         Array.from({ length: 70 }, (_, i) => {
           const x = -4 + (i % 7) * 1.3, z = 5 - Math.floor(i / 7) * 2.6;
           return (
-            <mesh key={i} position={[x, 0.3, z]} scale={0.32 * (1 - interpolate(t, [0.2, 0.3], [0, 1], clamp))} castShadow>
-              <icosahedronGeometry args={[1, 0]} />
-              <meshStandardMaterial color="#4d6b37" flatShading />
-            </mesh>
+            <ProTree key={i} p={[x, 0.03, z]} s={1.3 * (1 - interpolate(t, [0.2, 0.3], [0, 1], clamp))} seed={`o${i}`} />
           );
         })}
       {BLOCKS.map((b) => {
@@ -151,7 +160,10 @@ const World: React.FC<{ t: number }> = ({ t }) => {
         const c5 = interpolate(build5, [k * 0.6, k * 0.6 + 0.4], [0, 1], clamp);
         const cH = interpolate(hi, [k * 0.5, k * 0.5 + 0.5], [0, 1], clamp);
         const tall = cH > 0;
-        return <Construction key={b.d} p={[b.x, 0.03, b.z]} w={1.2} d={0.7} h={tall ? 2.4 + (b.d % 4) * 0.6 : 0.85} c={tall ? 0.25 + cH * 0.75 : c5} facade={tall ? facHi : fac5} crane={b.d % 5 === 0} />;
+        const h = tall ? 2.4 + (b.d % 4) * 0.6 : 0.85;
+        const c = tall ? 0.25 + cH * 0.75 : c5;
+        if (c >= 0.999) return <ProBuilding key={b.d} p={[b.x, 0.03, b.z]} w={1.2} d={0.7} h={h} facade={tall ? pbrHi : pbr5} seed={b.d} />;
+        return <Construction key={b.d} p={[b.x, 0.03, b.z]} w={1.2} d={0.7} h={h} c={c} facade={tall ? facHi : fac5} crane={b.d % 5 === 0} />;
       })}
       {tower > 0 && (
         <group position={[2.6, 0.03, -3]} scale={[1, tower, 1]}>
@@ -176,7 +188,7 @@ export const ProDemo: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <FilmGrade warm={warm}>
-        <ThreeCanvas width={width} height={height} shadows gl={{ antialias: true, preserveDrawingBuffer: true }}>
+        <ThreeCanvas width={width} height={height} shadows flat gl={{ antialias: false, preserveDrawingBuffer: true }}>
           <World t={t} />
         </ThreeCanvas>
       </FilmGrade>

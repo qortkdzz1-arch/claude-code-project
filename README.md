@@ -9,7 +9,7 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
-- `.claude/skills/premium-3d-timelapse/`: 고퀄 3D 기준 스킬 (여의도 100년 AI 타임랩스 분석). 키트 `remotion_iflab/src/kit/realism.tsx`, 예제 `src/kit/ProDemo.tsx`, 데모 영상 `benchmark/realism_kit_demo.mp4`
+- `.claude/skills/premium-3d-timelapse/`: 고퀄 3D 기준 스킬 (여의도 100년 AI 타임랩스 분석). 키트 `remotion_iflab/src/kit/realism.tsx`, 예제 `src/kit/ProDemo.tsx`, 데모 영상 `benchmark/realism_kit_demo.mp4`, Pro 레이어 `benchmark/realism_kit_demo_pro.mp4`, 비교 `benchmark/realism_before_after.mp4` (타임랩스 요청 때 사용)
 - `benchmark/인기쇼츠_분석_2026-12-29.md`: 같은 장르 한국 쇼츠 약 290개 조회수 비교와 도입 규칙 (스킬 0-1번에 반영)
 - `shorts_jamsil/`: 잠실이 원래 섬이었다? (3D 타임랩스 쇼츠, 33초). 벤치마크 적용 첫 편: 아는 장소 3D 타임랩스 + "석촌호수의 정체" 반전
   - `잠실이_섬이었다_3D_쇼츠.mp4`, 썸네일 2종(조선 섬 / 지금 분할 + "진짜!" 도장), `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/jamsil/`

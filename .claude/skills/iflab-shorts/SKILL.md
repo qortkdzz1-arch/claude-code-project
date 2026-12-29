@@ -68,7 +68,7 @@ description: 만약연구소(@iflab2100) 유튜브 쇼츠 기획·대본·편집
 - 업로드한 뒤 2~3일이 지나면 유튜브 스튜디오에서 "계속 시청 비율"과 "평균 시청 지속률"을 받아 이 스킬의 표(0번)를 갱신한다.
 
 ## 7. 렌더링 엔진: Remotion (2026-12-26부터 기본)
-- **3D 장면은 `premium-3d-timelapse` 스킬 기준을 따른다** (드론 고정 구도, 3단계 성장, 잔움직임, FilmGrade, 작은 YearTag). 키트: `src/kit/realism.tsx`.
+- **"타임랩스 식으로" 만들어 달라고 하면 `premium-3d-timelapse` 스킬을 쓴다** (드론 고정 구도, 3단계 성장, 잔움직임, Pro 레이어, 작은 YearTag). 키트: `src/kit/realism.tsx`, `src/kit/pro.tsx`. 사용자가 2026-12-29에 저장해 두고 타임랩스 요청 때 쓰자고 함.
 기존 방식(PIL로 한 프레임씩 그려 ffmpeg로 넘김)은 도형이 계단처럼 보이고, 모양을 좌표로 직접 계산하느라 고칠 때마다 시간이 오래 걸렸다. 새 영상은 **Remotion**(React로 영상을 만드는 도구)으로 만든다.
 - 작업 폴더: `remotion_iflab/`. 브랜드 헤더, 설계도 배경, 단어별 자막(`Captions`), 테두리 글자(`Stroked`)가 들어 있다. 예시는 `src/Hook.tsx`(캐피털 게이트 훅 장면).
 - 코드를 쓰기 전에 `remotion-best-practices` 스킬을 불러서 규칙을 따른다. 애니메이션은 `useCurrentFrame()`과 `interpolate()`/`Easing.spring()`으로만 만든다. CSS transition은 렌더링에 안 나온다.

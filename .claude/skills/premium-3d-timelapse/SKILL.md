@@ -1,6 +1,6 @@
 ---
 name: premium-3d-timelapse
-description: 잡학연구소 쇼츠의 "고퀄 3D" 기준. 장소·도시·시대 변화(타임랩스, 변천사, 만약에)를 3D로 보여줄 때, 또는 "퀄리티 높게", "그 여의도 영상처럼"이라고 할 때 사용. 2026-12-29 분석한 여의도 100년 AI 타임랩스 쇼츠에서 뽑은 화면·카메라·움직임·색·소리 규칙과, remotion_iflab/src/kit/realism.tsx 사용법.
+description: 잡학연구소 쇼츠의 "고퀄 3D 타임랩스" 기준. 사용자가 "타임랩스 식으로" 영상을 만들어 달라고 할 때(장소·도시가 시대에 따라 바뀌는 영상), 또는 "그 여의도 영상처럼"이라고 할 때 사용. 2026-12-29 분석한 여의도 100년 AI 타임랩스 쇼츠에서 뽑은 화면·카메라·움직임·색·소리 규칙과, remotion_iflab/src/kit/realism.tsx 사용법.
 ---
 
 # 고퀄 3D 타임랩스 스킬
@@ -52,6 +52,19 @@ import { Boats, Construction, FilmGrade, Mountains, Sky, Traffic, useGroundTextu
 - 렌더링: `npx remotion render ProDemo out/x.mp4 --gl=swangle` (이 클라우드에는 GPU가 없어서 swangle 필수). 1초에 약 10~15초 걸린다.
 - 모든 움직임은 `useCurrentFrame()`으로만 만든다(remotion-best-practices 3d 규칙).
 
+## 3-1. Pro 레이어 (2026-12-29 추가, 무료로 한 단계 더 사실적으로) — `src/kit/pro.tsx`
+새 영상은 기본으로 이 레이어까지 쓴다. 렌더링은 약 3배 느려진다(1080x1920 한 프레임 약 7초, 4코어 동시 렌더링으로 8초 영상 약 10분).
+- `HDREnvironment file="kit/quarry_01_1k.hdr"`: 실제 하늘 사진(HDR)으로 조명. 유리와 물이 하늘을 반사한다. 배경으로는 쓰지 않는다(사진 속 풍경이 장면과 안 맞음). 불러온 뒤 invalidate로 다시 그려야 첫 프레임이 검게 안 나온다(코드에 반영됨).
+- `ProWater`: 사진 물결 노멀맵(`kit/waternormals.jpg`)이 프레임마다 흐르고 하늘을 반사.
+- `useGrass()`: 사진 잔디 질감(`kit/grasslight-big.jpg`). 먼 들판에 색을 살짝 입혀서 쓴다.
+- `useFacade(층수)` + `ProBuilding`: 외벽 색과 거칠기 맵(창문은 매끈해서 반사, 벽은 무광), 발코니 띠, 얼룩. 옥상에 물탱크, 계단실, 실외기.
+- `ProTree`: 줄기와 잎 덩어리 3개, 색 차이. 거리 가로수로도 쓴다.
+- `useSoftPatch()`: 가장자리가 부드러운 모래톱·진흙(딱딱한 타원 금지).
+- `Clouds`: 높은 곳의 구름층이 천천히 흐름.
+- `ProPost`: 접지 그림자(N8AO), 반짝임(Bloom), 미니어처 같은 위아래 흐림(TiltShift2), 영화 톤(ACES), 비네트. `<ThreeCanvas flat gl={{ antialias: false }}>`와 함께 쓴다(톤 매핑은 한 번만).
+- 자산 출처: three.js 예제(MIT), HDR은 Poly Haven(CC0). GitHub raw에서 받을 수 있다.
+- 비교 영상: `benchmark/realism_before_after.mp4` (왼쪽 기본 키트, 오른쪽 Pro 레이어).
+
 ## 4. 한계와 진짜 실사로 가는 길
 - three.js 로우폴리로는 구도, 움직임, 색, 성장 방식까지는 기준 영상에 가깝게 만들 수 있지만 **실사 질감은 못 낸다.** 기준 영상은 AI 영상 생성으로 만든 것이다.
 - 실사가 꼭 필요하면 사용자가 AI 영상 도구(이 환경에서는 접속과 키가 없어 직접 실행 불가)로 시대별 장면을 만든다:
@@ -68,4 +81,5 @@ import { Boats, Construction, FilmGrade, Mountains, Sky, Traffic, useGroundTextu
 - [ ] 땅과 물에 질감이 있는가 (단색 평면 0개)
 - [ ] FilmGrade, YearTag를 썼고 글자가 화면을 덮지 않는가
 - [ ] 가장 큰 변화 순간에 음악이 커지는가
+- [ ] Pro 레이어(HDR 조명, 사진 물결, PBR 외벽, ProPost)를 썼는가
 - [ ] 장면별 프레임을 뽑아 확인했는가
