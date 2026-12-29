@@ -1,0 +1,448 @@
+{
+ "fps": 30,
+ "durationInFrames": 1050,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "왕이 죽을 때마다 길어진 건물, 종묘 정전",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.021,
+   "words": [
+    {
+     "text": "왕이",
+     "startMs": -179,
+     "endMs": 278
+    },
+    {
+     "text": "죽을",
+     "startMs": 289,
+     "endMs": 562
+    },
+    {
+     "text": "때마다",
+     "startMs": 573,
+     "endMs": 923
+    },
+    {
+     "text": "길어진",
+     "startMs": 933,
+     "endMs": 1348
+    },
+    {
+     "text": "건물이",
+     "startMs": 1359,
+     "endMs": 1958
+    },
+    {
+     "text": "서울",
+     "startMs": 2073,
+     "endMs": 2309
+    },
+    {
+     "text": "한복판에",
+     "startMs": 2320,
+     "endMs": 2789
+    },
+    {
+     "text": "있다는",
+     "startMs": 2800,
+     "endMs": 3062
+    },
+    {
+     "text": "거",
+     "startMs": 3073,
+     "endMs": 3259
+    },
+    {
+     "text": "아시나요",
+     "startMs": 3270,
+     "endMs": 4176
+    }
+   ],
+   "from": 0,
+   "dur": 121
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "정전",
+   "fromSec": 4.021,
+   "durSec": 6.716,
+   "words": [
+    {
+     "text": "바로",
+     "startMs": -178,
+     "endMs": 222
+    },
+    {
+     "text": "조선",
+     "startMs": 233,
+     "endMs": 551
+    },
+    {
+     "text": "왕실의",
+     "startMs": 562,
+     "endMs": 932
+    },
+    {
+     "text": "사당",
+     "startMs": 942,
+     "endMs": 1402
+    },
+    {
+     "text": "종묘의",
+     "startMs": 1510,
+     "endMs": 1868
+    },
+    {
+     "text": "정전",
+     "startMs": 1879,
+     "endMs": 2438
+    },
+    {
+     "text": "왕과",
+     "startMs": 2586,
+     "endMs": 2835
+    },
+    {
+     "text": "왕비의",
+     "startMs": 2845,
+     "endMs": 3226
+    },
+    {
+     "text": "신주를",
+     "startMs": 3236,
+     "endMs": 3606
+    },
+    {
+     "text": "모시는",
+     "startMs": 3616,
+     "endMs": 3956
+    },
+    {
+     "text": "방",
+     "startMs": 3966,
+     "endMs": 4372
+    },
+    {
+     "text": "신실이",
+     "startMs": 4481,
+     "endMs": 4866
+    },
+    {
+     "text": "옆으로",
+     "startMs": 4876,
+     "endMs": 5164
+    },
+    {
+     "text": "줄지어",
+     "startMs": 5174,
+     "endMs": 5555
+    },
+    {
+     "text": "이어진",
+     "startMs": 5565,
+     "endMs": 5894
+    },
+    {
+     "text": "건물이에요",
+     "startMs": 5904,
+     "endMs": 6819
+    }
+   ],
+   "from": 121,
+   "dur": 201
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "증축",
+   "fromSec": 10.737,
+   "durSec": 7.052,
+   "words": [
+    {
+     "text": "처음엔",
+     "startMs": -173,
+     "endMs": 402
+    },
+    {
+     "text": "7칸이었는데",
+     "startMs": 413,
+     "endMs": 1355
+    },
+    {
+     "text": "모실",
+     "startMs": 1487,
+     "endMs": 1709
+    },
+    {
+     "text": "분이",
+     "startMs": 1720,
+     "endMs": 1908
+    },
+    {
+     "text": "늘",
+     "startMs": 1918,
+     "endMs": 2096
+    },
+    {
+     "text": "때마다",
+     "startMs": 2107,
+     "endMs": 2494
+    },
+    {
+     "text": "옆으로",
+     "startMs": 2505,
+     "endMs": 2861
+    },
+    {
+     "text": "덧붙여",
+     "startMs": 2871,
+     "endMs": 3258
+    },
+    {
+     "text": "지어서",
+     "startMs": 3269,
+     "endMs": 3858
+    },
+    {
+     "text": "11칸",
+     "startMs": 3969,
+     "endMs": 4578
+    },
+    {
+     "text": "15칸",
+     "startMs": 4702,
+     "endMs": 5476
+    },
+    {
+     "text": "지금은",
+     "startMs": 5587,
+     "endMs": 5893
+    },
+    {
+     "text": "19칸이",
+     "startMs": 5904,
+     "endMs": 6417
+    },
+    {
+     "text": "됐습니다",
+     "startMs": 6427,
+     "endMs": 7129
+    }
+   ],
+   "from": 322,
+   "dur": 212
+  },
+  {
+   "kind": "twist",
+   "fromSec": 17.789,
+   "durSec": 6.265,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -163,
+     "endMs": 240
+    },
+    {
+     "text": "끝없이",
+     "startMs": 250,
+     "endMs": 634
+    },
+    {
+     "text": "길어졌을까요",
+     "startMs": 644,
+     "endMs": 1733
+    },
+    {
+     "text": "아니요",
+     "startMs": 1655,
+     "endMs": 2367
+    },
+    {
+     "text": "자리가",
+     "startMs": 2539,
+     "endMs": 2796
+    },
+    {
+     "text": "모자라면",
+     "startMs": 2806,
+     "endMs": 3486
+    },
+    {
+     "text": "일부",
+     "startMs": 3661,
+     "endMs": 3839
+    },
+    {
+     "text": "신주를",
+     "startMs": 3850,
+     "endMs": 4264
+    },
+    {
+     "text": "바로",
+     "startMs": 4275,
+     "endMs": 4498
+    },
+    {
+     "text": "곁의",
+     "startMs": 4508,
+     "endMs": 4891
+    },
+    {
+     "text": "영녕전으로",
+     "startMs": 4901,
+     "endMs": 5475
+    },
+    {
+     "text": "옮겼어요",
+     "startMs": 5486,
+     "endMs": 6378
+    }
+   ],
+   "revealSec": 1.847,
+   "from": 534,
+   "dur": 188
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "101미터",
+   "fromSec": 24.054,
+   "durSec": 6.381,
+   "words": [
+    {
+     "text": "그렇게",
+     "startMs": -186,
+     "endMs": 322
+    },
+    {
+     "text": "늘어난",
+     "startMs": 334,
+     "endMs": 696
+    },
+    {
+     "text": "길이가",
+     "startMs": 707,
+     "endMs": 1160
+    },
+    {
+     "text": "약",
+     "startMs": 1171,
+     "endMs": 1364
+    },
+    {
+     "text": "101미터",
+     "startMs": 1670,
+     "endMs": 2420
+    },
+    {
+     "text": "지붕이",
+     "startMs": 2583,
+     "endMs": 2886
+    },
+    {
+     "text": "끝없이",
+     "startMs": 2897,
+     "endMs": 3339
+    },
+    {
+     "text": "이어지는",
+     "startMs": 3350,
+     "endMs": 3757
+    },
+    {
+     "text": "듯한",
+     "startMs": 3769,
+     "endMs": 4267
+    },
+    {
+     "text": "세계에서",
+     "startMs": 4442,
+     "endMs": 4916
+    },
+    {
+     "text": "보기",
+     "startMs": 4927,
+     "endMs": 5210
+    },
+    {
+     "text": "드문",
+     "startMs": 5222,
+     "endMs": 5493
+    },
+    {
+     "text": "모습이",
+     "startMs": 5505,
+     "endMs": 5822
+    },
+    {
+     "text": "됐죠",
+     "startMs": 5833,
+     "endMs": 6467
+    }
+   ],
+   "from": 722,
+   "dur": 191
+  },
+  {
+   "kind": "cta",
+   "fromSec": 30.435,
+   "durSec": 2.117,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -154,
+     "endMs": 492
+    },
+    {
+     "text": "이",
+     "startMs": 501,
+     "endMs": 569
+    },
+    {
+     "text": "건물",
+     "startMs": 578,
+     "endMs": 1077
+    },
+    {
+     "text": "직접",
+     "startMs": 1178,
+     "endMs": 1425
+    },
+    {
+     "text": "보셨나요",
+     "startMs": 1435,
+     "endMs": 2216
+    }
+   ],
+   "from": 913,
+   "dur": 64
+  },
+  {
+   "kind": "outro",
+   "fromSec": 32.551,
+   "durSec": 1.833,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -138,
+     "endMs": 708
+    },
+    {
+     "text": "구독",
+     "startMs": 718,
+     "endMs": 1187
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1292,
+     "endMs": 1944
+    }
+   ],
+   "from": 977,
+   "dur": 73
+  }
+ ]
+}
