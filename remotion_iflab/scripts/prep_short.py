@@ -13,10 +13,11 @@ LEAD, TAIL, SEG_GAP, REVEAL_PAUSE = 0.12, 0.22, 0.18, 0.5
 script = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]; os.makedirs(OUT, exist_ok=True)
 VOICE = sys.argv[3] if len(sys.argv) > 3 else random.choice(["ko-KR-InJoonNeural", "ko-KR-SunHiNeural"])
-RATE = "+0%"
+RATE = os.environ.get("TTS_RATE", "+0%")
+PITCH = os.environ.get("TTS_PITCH", "+0Hz")
 
 async def tts(text, mp3):
-    c = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
+    c = edge_tts.Communicate(text, VOICE, rate=RATE, pitch=PITCH, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
     words = []
     with open(mp3, "wb") as f:
         async for ch in c.stream():
@@ -38,7 +39,7 @@ def trim(x, words):
 # ---------- narration + timeline ----------
 cache = os.path.join(OUT, "tts_cache.json")
 cached = json.load(open(cache)) if os.path.exists(cache) else {}
-if cached.get("voice") != VOICE: cached = {"voice": VOICE}
+if cached.get("voice") != [VOICE, RATE, PITCH]: cached = {"voice": [VOICE, RATE, PITCH]}
 voice_parts, scenes, t = [], [], 0.0
 for si, sc in enumerate(script["scenes"]):
     start = t; t += LEAD; words_rel = []

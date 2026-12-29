@@ -1,0 +1,238 @@
+{
+ "fps": 30,
+ "durationInFrames": 809,
+ "voice": "ko-KR-HyunsuMultilingualNeural",
+ "title": "짜장면 한 그릇 가격 변천사",
+ "scenes": [
+  {
+   "kind": "hook",
+   "year": 1970,
+   "price": 100,
+   "era": 0,
+   "tag": "1970년 첫 조사",
+   "fromSec": 0.0,
+   "durSec": 5.067,
+   "words": [
+    {
+     "text": "짜장면",
+     "startMs": 4,
+     "endMs": 622
+    },
+    {
+     "text": "한",
+     "startMs": 622,
+     "endMs": 846
+    },
+    {
+     "text": "그릇",
+     "startMs": 846,
+     "endMs": 1254
+    },
+    {
+     "text": "100원이던",
+     "startMs": 1662,
+     "endMs": 2372
+    },
+    {
+     "text": "시절",
+     "startMs": 2372,
+     "endMs": 2991
+    },
+    {
+     "text": "지금은",
+     "startMs": 3037,
+     "endMs": 3708
+    },
+    {
+     "text": "몇",
+     "startMs": 3708,
+     "endMs": 3971
+    },
+    {
+     "text": "배일까요",
+     "startMs": 3971,
+     "endMs": 4971
+    }
+   ],
+   "from": 0,
+   "dur": 152
+  },
+  {
+   "kind": "item",
+   "year": 2000,
+   "price": 2742,
+   "era": 1,
+   "tag": "전국 평균",
+   "fromSec": 5.067,
+   "durSec": 3.178,
+   "words": [
+    {
+     "text": "2000년엔",
+     "startMs": -62,
+     "endMs": 1002
+    },
+    {
+     "text": "2,742원",
+     "startMs": 1002,
+     "endMs": 3002
+    }
+   ],
+   "from": 152,
+   "dur": 95
+  },
+  {
+   "kind": "item",
+   "year": 2014,
+   "price": 4500,
+   "era": 2,
+   "tag": "서울 평균",
+   "fromSec": 8.244,
+   "durSec": 3.686,
+   "words": [
+    {
+     "text": "2014년",
+     "startMs": -21,
+     "endMs": 1136
+    },
+    {
+     "text": "서울",
+     "startMs": 1136,
+     "endMs": 1728
+    },
+    {
+     "text": "4,500원",
+     "startMs": 2057,
+     "endMs": 3478
+    }
+   ],
+   "from": 247,
+   "dur": 111
+  },
+  {
+   "kind": "twist",
+   "year": 2025,
+   "price": 7577,
+   "era": 3,
+   "tag": "서울 평균",
+   "fromSec": 11.93,
+   "durSec": 5.159,
+   "words": [
+    {
+     "text": "그리고",
+     "startMs": 12,
+     "endMs": 683
+    },
+    {
+     "text": "작년",
+     "startMs": 683,
+     "endMs": 1236
+    },
+    {
+     "text": "서울은",
+     "startMs": 1236,
+     "endMs": 2038
+    },
+    {
+     "text": "7,577원입니다",
+     "startMs": 2346,
+     "endMs": 5162
+    }
+   ],
+   "revealSec": 2.475,
+   "from": 358,
+   "dur": 155
+  },
+  {
+   "kind": "item",
+   "year": 2025,
+   "price": 7577,
+   "era": 3,
+   "big": "약 75배",
+   "fromSec": 17.09,
+   "durSec": 3.567,
+   "words": [
+    {
+     "text": "100원에서",
+     "startMs": -6,
+     "endMs": 1006
+    },
+    {
+     "text": "약",
+     "startMs": 1321,
+     "endMs": 1703
+    },
+    {
+     "text": "75배",
+     "startMs": 1703,
+     "endMs": 2506
+    },
+    {
+     "text": "올랐어요",
+     "startMs": 2506,
+     "endMs": 3466
+    }
+   ],
+   "from": 513,
+   "dur": 107
+  },
+  {
+   "kind": "ask",
+   "year": 2025,
+   "price": 7577,
+   "era": 3,
+   "fromSec": 20.657,
+   "durSec": 2.86,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -60,
+     "endMs": 636
+    },
+    {
+     "text": "첫",
+     "startMs": 636,
+     "endMs": 873
+    },
+    {
+     "text": "짜장면은",
+     "startMs": 873,
+     "endMs": 1636
+    },
+    {
+     "text": "얼마였나요",
+     "startMs": 1636,
+     "endMs": 2912
+    }
+   ],
+   "from": 620,
+   "dur": 86
+  },
+  {
+   "kind": "outro",
+   "year": 2025,
+   "price": 7577,
+   "era": 3,
+   "fromSec": 23.517,
+   "durSec": 2.861,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -32,
+     "endMs": 1086
+    },
+    {
+     "text": "구독",
+     "startMs": 1086,
+     "endMs": 1651
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1915,
+     "endMs": 2770
+    }
+   ],
+   "from": 706,
+   "dur": 103
+  }
+ ]
+}
