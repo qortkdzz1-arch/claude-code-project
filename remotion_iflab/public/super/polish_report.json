@@ -1,0 +1,59 @@
+{
+ "target_rate": 7.48,
+ "segments": [
+  {
+   "text": "만약 대한민국이 상온 초전도체를 상용화한다면",
+   "rate_before": 7.6,
+   "tempo": 0.985,
+   "gain_db": 0.5
+  },
+  {
+   "text": "초전도체는 전기 저항이 0이 되고, 자석 위",
+   "rate_before": 7.74,
+   "tempo": 0.967,
+   "gain_db": 0.2
+  },
+  {
+   "text": "이게 상온에서 된다면, 전선에서 새는 전기가",
+   "rate_before": 7.11,
+   "tempo": 1.053,
+   "gain_db": 0.6
+  },
+  {
+   "text": "그럼 패권은요?",
+   "rate_before": 7.43,
+   "tempo": 1.007,
+   "gain_db": -1.2
+  },
+  {
+   "text": "기술만으론 부족합니다! 특허는 20년이면 끝",
+   "rate_before": 7.86,
+   "tempo": 0.953,
+   "gain_db": -0.4
+  },
+  {
+   "text": "결국 먼저 공장을 짓고, 세계 표준을 잡는 ",
+   "rate_before": 7.48,
+   "tempo": 1.0,
+   "gain_db": -0.6
+  },
+  {
+   "text": "참고로 2023년 화제였던 LK-99는, 검",
+   "rate_before": 6.6,
+   "tempo": 1.08,
+   "gain_db": 0.0
+  },
+  {
+   "text": "여러분은 상온 초전도체, 나올 거라고 보시나",
+   "rate_before": 7.62,
+   "tempo": 0.983,
+   "gain_db": 0.3
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.066,
+   "gain_db": -0.2
+  }
+ ]
+}

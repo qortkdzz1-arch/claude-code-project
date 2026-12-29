@@ -10,6 +10,8 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_super/`: 만약 한국이 상온 초전도체를 상용화한다면? (10컷, 40.1초, 썸네일 3종)
+  - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/superc/`
 - `shorts_life5/`: 알고 보면 이유가 있던 생활 속 비밀 TOP 5 (목록형 카운트다운, 40.2초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/life5/`
 - `shorts_top5/`: 알고 보면 이유가 있던 건물 속 비밀 TOP 5 (인기 영상 분석 후 목록형 카운트다운, 39.6초, 썸네일 3종)

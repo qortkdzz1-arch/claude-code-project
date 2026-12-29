@@ -1,0 +1,494 @@
+{
+ "fps": 30,
+ "durationInFrames": 1202,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 한국이 상온 초전도체를 상용화한다면?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.344,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -158,
+     "endMs": 306
+    },
+    {
+     "text": "대한민국이",
+     "startMs": 317,
+     "endMs": 856
+    },
+    {
+     "text": "상온",
+     "startMs": 867,
+     "endMs": 1142
+    },
+    {
+     "text": "초전도체를",
+     "startMs": 1152,
+     "endMs": 1776
+    },
+    {
+     "text": "상용화한다면",
+     "startMs": 1787,
+     "endMs": 2654
+    },
+    {
+     "text": "세계",
+     "startMs": 2790,
+     "endMs": 3040
+    },
+    {
+     "text": "패권도",
+     "startMs": 3051,
+     "endMs": 3495
+    },
+    {
+     "text": "가능할까요",
+     "startMs": 3505,
+     "endMs": 4467
+    }
+   ],
+   "from": 0,
+   "dur": 130
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "초전도체",
+   "fromSec": 4.344,
+   "durSec": 7.463,
+   "words": [
+    {
+     "text": "초전도체는",
+     "startMs": -177,
+     "endMs": 705
+    },
+    {
+     "text": "전기",
+     "startMs": 716,
+     "endMs": 996
+    },
+    {
+     "text": "저항이",
+     "startMs": 1006,
+     "endMs": 1351
+    },
+    {
+     "text": "0이",
+     "startMs": 1362,
+     "endMs": 1534
+    },
+    {
+     "text": "되고",
+     "startMs": 1545,
+     "endMs": 2004
+    },
+    {
+     "text": "자석",
+     "startMs": 2117,
+     "endMs": 2352
+    },
+    {
+     "text": "위에",
+     "startMs": 2363,
+     "endMs": 2546
+    },
+    {
+     "text": "둥",
+     "startMs": 2557,
+     "endMs": 2718
+    },
+    {
+     "text": "뜨는",
+     "startMs": 2729,
+     "endMs": 3041
+    },
+    {
+     "text": "마이스너",
+     "startMs": 3052,
+     "endMs": 3504
+    },
+    {
+     "text": "효과가",
+     "startMs": 3515,
+     "endMs": 3903
+    },
+    {
+     "text": "생기는",
+     "startMs": 3913,
+     "endMs": 4247
+    },
+    {
+     "text": "물질이에요",
+     "startMs": 4258,
+     "endMs": 5063
+    },
+    {
+     "text": "지금은",
+     "startMs": 5218,
+     "endMs": 5681
+    },
+    {
+     "text": "아주",
+     "startMs": 5692,
+     "endMs": 5918
+    },
+    {
+     "text": "차갑게",
+     "startMs": 5929,
+     "endMs": 6327
+    },
+    {
+     "text": "얼려야만",
+     "startMs": 6338,
+     "endMs": 6876
+    },
+    {
+     "text": "됩니다",
+     "startMs": 6887,
+     "endMs": 7511
+    }
+   ],
+   "from": 130,
+   "dur": 224
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "변화",
+   "fromSec": 11.807,
+   "durSec": 6.842,
+   "words": [
+    {
+     "text": "이게",
+     "startMs": -157,
+     "endMs": 218
+    },
+    {
+     "text": "상온에서",
+     "startMs": 228,
+     "endMs": 634
+    },
+    {
+     "text": "된다면",
+     "startMs": 644,
+     "endMs": 1218
+    },
+    {
+     "text": "전선에서",
+     "startMs": 1369,
+     "endMs": 1748
+    },
+    {
+     "text": "새는",
+     "startMs": 1757,
+     "endMs": 2025
+    },
+    {
+     "text": "전기가",
+     "startMs": 2035,
+     "endMs": 2371
+    },
+    {
+     "text": "사라지고",
+     "startMs": 2381,
+     "endMs": 2975
+    },
+    {
+     "text": "자기부상열차",
+     "startMs": 3079,
+     "endMs": 4010
+    },
+    {
+     "text": "MRI",
+     "startMs": 4115,
+     "endMs": 4675
+    },
+    {
+     "text": "핵융합",
+     "startMs": 4779,
+     "endMs": 5050
+    },
+    {
+     "text": "자석까지",
+     "startMs": 5060,
+     "endMs": 5515
+    },
+    {
+     "text": "훨씬",
+     "startMs": 5525,
+     "endMs": 5832
+    },
+    {
+     "text": "싸고",
+     "startMs": 5842,
+     "endMs": 6079
+    },
+    {
+     "text": "강해집니다",
+     "startMs": 6089,
+     "endMs": 6881
+    }
+   ],
+   "from": 354,
+   "dur": 205
+  },
+  {
+   "kind": "twist",
+   "fromSec": 18.649,
+   "durSec": 6.301,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -157,
+     "endMs": 225
+    },
+    {
+     "text": "패권은요",
+     "startMs": 235,
+     "endMs": 1001
+    },
+    {
+     "text": "기술만으론",
+     "startMs": 917,
+     "endMs": 1737
+    },
+    {
+     "text": "부족합니다",
+     "startMs": 1748,
+     "endMs": 2590
+    },
+    {
+     "text": "특허는",
+     "startMs": 2763,
+     "endMs": 3154
+    },
+    {
+     "text": "20년이면",
+     "startMs": 3164,
+     "endMs": 3777
+    },
+    {
+     "text": "끝나고",
+     "startMs": 3788,
+     "endMs": 4444
+    },
+    {
+     "text": "다른",
+     "startMs": 4569,
+     "endMs": 4736
+    },
+    {
+     "text": "나라도",
+     "startMs": 4747,
+     "endMs": 5075
+    },
+    {
+     "text": "금방",
+     "startMs": 5086,
+     "endMs": 5425
+    },
+    {
+     "text": "따라오거든요",
+     "startMs": 5435,
+     "endMs": 6343
+    }
+   ],
+   "revealSec": 1.147,
+   "from": 559,
+   "dur": 189
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "승부",
+   "fromSec": 24.95,
+   "durSec": 4.735,
+   "words": [
+    {
+     "text": "결국",
+     "startMs": -165,
+     "endMs": 303
+    },
+    {
+     "text": "먼저",
+     "startMs": 313,
+     "endMs": 574
+    },
+    {
+     "text": "공장을",
+     "startMs": 584,
+     "endMs": 990
+    },
+    {
+     "text": "짓고",
+     "startMs": 1001,
+     "endMs": 1649
+    },
+    {
+     "text": "세계",
+     "startMs": 1759,
+     "endMs": 1991
+    },
+    {
+     "text": "표준을",
+     "startMs": 2001,
+     "endMs": 2345
+    },
+    {
+     "text": "잡는",
+     "startMs": 2355,
+     "endMs": 2637
+    },
+    {
+     "text": "나라가",
+     "startMs": 2647,
+     "endMs": 2949
+    },
+    {
+     "text": "이깁니다",
+     "startMs": 2959,
+     "endMs": 3616
+    },
+    {
+     "text": "반도체처럼요",
+     "startMs": 3769,
+     "endMs": 4766
+    }
+   ],
+   "from": 748,
+   "dur": 143
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "LK-99",
+   "fromSec": 29.685,
+   "durSec": 5.102,
+   "words": [
+    {
+     "text": "참고로",
+     "startMs": -161,
+     "endMs": 340
+    },
+    {
+     "text": "2023년",
+     "startMs": 349,
+     "endMs": 1073
+    },
+    {
+     "text": "화제였던",
+     "startMs": 1082,
+     "endMs": 1574
+    },
+    {
+     "text": "LK-99는",
+     "startMs": 1584,
+     "endMs": 2481
+    },
+    {
+     "text": "검증",
+     "startMs": 2623,
+     "endMs": 2845
+    },
+    {
+     "text": "결과",
+     "startMs": 2855,
+     "endMs": 3125
+    },
+    {
+     "text": "초전도체가",
+     "startMs": 3134,
+     "endMs": 3761
+    },
+    {
+     "text": "아닌",
+     "startMs": 3771,
+     "endMs": 3954
+    },
+    {
+     "text": "것으로",
+     "startMs": 3964,
+     "endMs": 4234
+    },
+    {
+     "text": "결론",
+     "startMs": 4244,
+     "endMs": 4504
+    },
+    {
+     "text": "났어요",
+     "startMs": 4514,
+     "endMs": 5227
+    }
+   ],
+   "from": 891,
+   "dur": 153
+  },
+  {
+   "kind": "cta",
+   "fromSec": 34.788,
+   "durSec": 2.871,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -164,
+     "endMs": 471
+    },
+    {
+     "text": "상온",
+     "startMs": 482,
+     "endMs": 768
+    },
+    {
+     "text": "초전도체",
+     "startMs": 779,
+     "endMs": 1546
+    },
+    {
+     "text": "나올",
+     "startMs": 1658,
+     "endMs": 1879
+    },
+    {
+     "text": "거라고",
+     "startMs": 1890,
+     "endMs": 2187
+    },
+    {
+     "text": "보시나요",
+     "startMs": 2197,
+     "endMs": 3014
+    }
+   ],
+   "from": 1044,
+   "dur": 86
+  },
+  {
+   "kind": "outro",
+   "fromSec": 37.658,
+   "durSec": 1.799,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -134,
+     "endMs": 695
+    },
+    {
+     "text": "구독",
+     "startMs": 705,
+     "endMs": 1165
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1268,
+     "endMs": 1906
+    }
+   ],
+   "from": 1130,
+   "dur": 72
+  }
+ ]
+}
