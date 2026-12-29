@@ -1,0 +1,332 @@
+{
+ "fps": 30,
+ "durationInFrames": 1001,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "잠실이 원래 섬이었다?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "era": 0,
+   "year": "조선",
+   "fromSec": 0.0,
+   "durSec": 2.961,
+   "words": [
+    {
+     "text": "잠실이",
+     "startMs": -149,
+     "endMs": 575
+    },
+    {
+     "text": "원래",
+     "startMs": 587,
+     "endMs": 875
+    },
+    {
+     "text": "섬이었다는",
+     "startMs": 887,
+     "endMs": 1512
+    },
+    {
+     "text": "거",
+     "startMs": 1525,
+     "endMs": 1937
+    },
+    {
+     "text": "알았어요",
+     "startMs": 1784,
+     "endMs": 3009
+    }
+   ],
+   "from": 0,
+   "dur": 89
+  },
+  {
+   "kind": "item",
+   "era": 0,
+   "year": "조선",
+   "key": "蠶室",
+   "term": "잠실: 누에 치는 방 (세종 때 양잠 장려)",
+   "fromSec": 2.961,
+   "durSec": 3.455,
+   "words": [
+    {
+     "text": "이름도",
+     "startMs": -142,
+     "endMs": 507
+    },
+    {
+     "text": "누에",
+     "startMs": 520,
+     "endMs": 845
+    },
+    {
+     "text": "치는",
+     "startMs": 857,
+     "endMs": 1182
+    },
+    {
+     "text": "방",
+     "startMs": 1195,
+     "endMs": 1707
+    },
+    {
+     "text": "잠실에서",
+     "startMs": 1807,
+     "endMs": 2570
+    },
+    {
+     "text": "왔어요",
+     "startMs": 2582,
+     "endMs": 3532
+    }
+   ],
+   "from": 89,
+   "dur": 103
+  },
+  {
+   "kind": "item",
+   "era": 1,
+   "year": "1971",
+   "key": "송파강 매립",
+   "term": "물막이 공사: 강을 막고 흙으로 메우기 (1971~1978)",
+   "fromSec": 6.416,
+   "durSec": 4.535,
+   "words": [
+    {
+     "text": "1971년",
+     "startMs": -150,
+     "endMs": 1424
+    },
+    {
+     "text": "남쪽",
+     "startMs": 1586,
+     "endMs": 2161
+    },
+    {
+     "text": "송파강을",
+     "startMs": 2174,
+     "endMs": 2686
+    },
+    {
+     "text": "막고",
+     "startMs": 2699,
+     "endMs": 3124
+    },
+    {
+     "text": "메우기",
+     "startMs": 3136,
+     "endMs": 3561
+    },
+    {
+     "text": "시작해요",
+     "startMs": 3574,
+     "endMs": 4561
+    }
+   ],
+   "from": 192,
+   "dur": 137
+  },
+  {
+   "kind": "item",
+   "era": 2,
+   "year": "1976",
+   "key": "주공아파트",
+   "fromSec": 10.951,
+   "durSec": 3.523,
+   "words": [
+    {
+     "text": "1976년엔",
+     "startMs": -142,
+     "endMs": 1295
+    },
+    {
+     "text": "주공아파트가",
+     "startMs": 1307,
+     "endMs": 2132
+    },
+    {
+     "text": "줄지어",
+     "startMs": 2145,
+     "endMs": 2607
+    },
+    {
+     "text": "들어서고",
+     "startMs": 2620,
+     "endMs": 3407
+    }
+   ],
+   "from": 329,
+   "dur": 105
+  },
+  {
+   "kind": "item",
+   "era": 3,
+   "year": "1984",
+   "key": "올림픽주경기장",
+   "fromSec": 14.474,
+   "durSec": 4.058,
+   "words": [
+    {
+     "text": "1984년",
+     "startMs": -152,
+     "endMs": 1435
+    },
+    {
+     "text": "올림픽주경기장이",
+     "startMs": 1585,
+     "endMs": 2997
+    },
+    {
+     "text": "완공돼요",
+     "startMs": 3010,
+     "endMs": 4047
+    }
+   ],
+   "from": 434,
+   "dur": 122
+  },
+  {
+   "kind": "item",
+   "era": 4,
+   "year": "2017",
+   "key": "555m",
+   "term": "123층, 국내 최고층 (2017년 개장)",
+   "fromSec": 18.532,
+   "durSec": 3.256,
+   "words": [
+    {
+     "text": "2017년엔",
+     "startMs": -103,
+     "endMs": 1133
+    },
+    {
+     "text": "555미터",
+     "startMs": 1146,
+     "endMs": 2233
+    },
+    {
+     "text": "타워까지",
+     "startMs": 2246,
+     "endMs": 3196
+    }
+   ],
+   "from": 556,
+   "dur": 98
+  },
+  {
+   "kind": "twist",
+   "era": 4,
+   "year": "지금",
+   "key": "석촌호수 = 옛 송파강",
+   "fromSec": 21.788,
+   "durSec": 3.754,
+   "words": [
+    {
+     "text": "근데",
+     "startMs": -131,
+     "endMs": 405
+    },
+    {
+     "text": "석촌호수",
+     "startMs": 418,
+     "endMs": 1480
+    },
+    {
+     "text": "메우고",
+     "startMs": 1523,
+     "endMs": 2123
+    },
+    {
+     "text": "남은",
+     "startMs": 2136,
+     "endMs": 2461
+    },
+    {
+     "text": "그",
+     "startMs": 2473,
+     "endMs": 2698
+    },
+    {
+     "text": "강이에요",
+     "startMs": 2711,
+     "endMs": 3798
+    }
+   ],
+   "revealSec": 1.803,
+   "from": 654,
+   "dur": 112
+  },
+  {
+   "kind": "tap",
+   "era": 4,
+   "year": "지금",
+   "fromSec": 25.542,
+   "durSec": 2.878,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -116,
+     "endMs": 1158
+    },
+    {
+     "text": "화면",
+     "startMs": 1258,
+     "endMs": 1771
+    },
+    {
+     "text": "두",
+     "startMs": 1783,
+     "endMs": 1933
+    },
+    {
+     "text": "번",
+     "startMs": 1946,
+     "endMs": 2146
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2158,
+     "endMs": 2771
+    }
+   ],
+   "from": 766,
+   "dur": 87
+  },
+  {
+   "kind": "outro",
+   "era": 4,
+   "year": "지금",
+   "fromSec": 28.419,
+   "durSec": 4.358,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "구독",
+     "startMs": 1197,
+     "endMs": 2072
+    },
+    {
+     "text": "알림",
+     "startMs": 2172,
+     "endMs": 2660
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2672,
+     "endMs": 3322
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 3335,
+     "endMs": 4410
+    }
+   ],
+   "from": 853,
+   "dur": 148
+  }
+ ]
+}
