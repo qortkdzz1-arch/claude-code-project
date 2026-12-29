@@ -1,0 +1,565 @@
+{
+ "fps": 30,
+ "durationInFrames": 1205,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "알고 보면 이유가 있던 생활 속 비밀 TOP 5",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.464,
+   "words": [
+    {
+     "text": "늘",
+     "startMs": -187,
+     "endMs": 199
+    },
+    {
+     "text": "쓰는데",
+     "startMs": 209,
+     "endMs": 769
+    },
+    {
+     "text": "알고",
+     "startMs": 910,
+     "endMs": 1079
+    },
+    {
+     "text": "보면",
+     "startMs": 1089,
+     "endMs": 1385
+    },
+    {
+     "text": "이유가",
+     "startMs": 1395,
+     "endMs": 1680
+    },
+    {
+     "text": "있던",
+     "startMs": 1690,
+     "endMs": 1945
+    },
+    {
+     "text": "생활",
+     "startMs": 1955,
+     "endMs": 2199
+    },
+    {
+     "text": "속",
+     "startMs": 2210,
+     "endMs": 2383
+    },
+    {
+     "text": "비밀",
+     "startMs": 2393,
+     "endMs": 2698
+    },
+    {
+     "text": "다섯",
+     "startMs": 2709,
+     "endMs": 2984
+    },
+    {
+     "text": "가지",
+     "startMs": 2994,
+     "endMs": 3523
+    }
+   ],
+   "from": 0,
+   "dur": 104
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "5위",
+   "fromSec": 3.464,
+   "durSec": 5.61,
+   "words": [
+    {
+     "text": "5위",
+     "startMs": -166,
+     "endMs": 515
+    },
+    {
+     "text": "청바지",
+     "startMs": 633,
+     "endMs": 1026
+    },
+    {
+     "text": "작은",
+     "startMs": 1038,
+     "endMs": 1364
+    },
+    {
+     "text": "주머니",
+     "startMs": 1375,
+     "endMs": 2016
+    },
+    {
+     "text": "동전용이",
+     "startMs": 2188,
+     "endMs": 2677
+    },
+    {
+     "text": "아니라",
+     "startMs": 2688,
+     "endMs": 3194
+    },
+    {
+     "text": "원래",
+     "startMs": 3354,
+     "endMs": 3542
+    },
+    {
+     "text": "회중시계를",
+     "startMs": 3553,
+     "endMs": 4183
+    },
+    {
+     "text": "넣던",
+     "startMs": 4194,
+     "endMs": 4498
+    },
+    {
+     "text": "시계",
+     "startMs": 4509,
+     "endMs": 4802
+    },
+    {
+     "text": "주머니예요",
+     "startMs": 4813,
+     "endMs": 5713
+    }
+   ],
+   "from": 104,
+   "dur": 168
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "4위",
+   "fromSec": 9.074,
+   "durSec": 5.675,
+   "words": [
+    {
+     "text": "4위",
+     "startMs": -101,
+     "endMs": 558
+    },
+    {
+     "text": "운동화",
+     "startMs": 664,
+     "endMs": 944
+    },
+    {
+     "text": "맨",
+     "startMs": 954,
+     "endMs": 1174
+    },
+    {
+     "text": "위",
+     "startMs": 1184,
+     "endMs": 1355
+    },
+    {
+     "text": "구멍",
+     "startMs": 1365,
+     "endMs": 1873
+    },
+    {
+     "text": "끈을",
+     "startMs": 2018,
+     "endMs": 2179
+    },
+    {
+     "text": "고리처럼",
+     "startMs": 2189,
+     "endMs": 2729
+    },
+    {
+     "text": "엮어",
+     "startMs": 2739,
+     "endMs": 2969
+    },
+    {
+     "text": "뒤꿈치를",
+     "startMs": 2979,
+     "endMs": 3569
+    },
+    {
+     "text": "꽉",
+     "startMs": 3579,
+     "endMs": 3769
+    },
+    {
+     "text": "잡는",
+     "startMs": 3779,
+     "endMs": 4220
+    },
+    {
+     "text": "힐락",
+     "startMs": 4380,
+     "endMs": 4566
+    },
+    {
+     "text": "매듭용",
+     "startMs": 4576,
+     "endMs": 4936
+    },
+    {
+     "text": "구멍입니다",
+     "startMs": 4946,
+     "endMs": 5696
+    }
+   ],
+   "from": 272,
+   "dur": 170
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "3위",
+   "fromSec": 14.749,
+   "durSec": 6.245,
+   "words": [
+    {
+     "text": "3위",
+     "startMs": -108,
+     "endMs": 565
+    },
+    {
+     "text": "자동차",
+     "startMs": 674,
+     "endMs": 1010
+    },
+    {
+     "text": "기름",
+     "startMs": 1020,
+     "endMs": 1247
+    },
+    {
+     "text": "표시",
+     "startMs": 1258,
+     "endMs": 1660
+    },
+    {
+     "text": "옆",
+     "startMs": 1671,
+     "endMs": 1815
+    },
+    {
+     "text": "작은",
+     "startMs": 1826,
+     "endMs": 2063
+    },
+    {
+     "text": "화살표",
+     "startMs": 2073,
+     "endMs": 2795
+    },
+    {
+     "text": "기름",
+     "startMs": 2944,
+     "endMs": 3095
+    },
+    {
+     "text": "넣는",
+     "startMs": 3105,
+     "endMs": 3446
+    },
+    {
+     "text": "구멍이",
+     "startMs": 3456,
+     "endMs": 3817
+    },
+    {
+     "text": "차의",
+     "startMs": 3828,
+     "endMs": 4107
+    },
+    {
+     "text": "어느",
+     "startMs": 4117,
+     "endMs": 4344
+    },
+    {
+     "text": "쪽에",
+     "startMs": 4354,
+     "endMs": 4561
+    },
+    {
+     "text": "있는지",
+     "startMs": 4571,
+     "endMs": 5036
+    },
+    {
+     "text": "알려",
+     "startMs": 5046,
+     "endMs": 5294
+    },
+    {
+     "text": "주는",
+     "startMs": 5304,
+     "endMs": 5500
+    },
+    {
+     "text": "표시예요",
+     "startMs": 5511,
+     "endMs": 6316
+    }
+   ],
+   "from": 442,
+   "dur": 188
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "2위",
+   "fromSec": 20.994,
+   "durSec": 7.57,
+   "words": [
+    {
+     "text": "2위",
+     "startMs": -180,
+     "endMs": 496
+    },
+    {
+     "text": "물에",
+     "startMs": 616,
+     "endMs": 817
+    },
+    {
+     "text": "빠진",
+     "startMs": 829,
+     "endMs": 1134
+    },
+    {
+     "text": "휴대폰",
+     "startMs": 1146,
+     "endMs": 2159
+    },
+    {
+     "text": "휴대폰",
+     "startMs": 2322,
+     "endMs": 2644
+    },
+    {
+     "text": "회사는",
+     "startMs": 2656,
+     "endMs": 3188
+    },
+    {
+     "text": "오히려",
+     "startMs": 3199,
+     "endMs": 3550
+    },
+    {
+     "text": "쌀에",
+     "startMs": 3561,
+     "endMs": 3799
+    },
+    {
+     "text": "넣지",
+     "startMs": 3810,
+     "endMs": 4093
+    },
+    {
+     "text": "말라고",
+     "startMs": 4105,
+     "endMs": 4512
+    },
+    {
+     "text": "안내합니다",
+     "startMs": 4524,
+     "endMs": 5409
+    },
+    {
+     "text": "쌀가루가",
+     "startMs": 5572,
+     "endMs": 6034
+    },
+    {
+     "text": "구멍에",
+     "startMs": 6045,
+     "endMs": 6430
+    },
+    {
+     "text": "들어갈",
+     "startMs": 6442,
+     "endMs": 6770
+    },
+    {
+     "text": "수",
+     "startMs": 6781,
+     "endMs": 6895
+    },
+    {
+     "text": "있거든요",
+     "startMs": 6906,
+     "endMs": 7597
+    }
+   ],
+   "from": 630,
+   "dur": 227
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "key": "1위",
+   "fromSec": 28.564,
+   "durSec": 5.701,
+   "words": [
+    {
+     "text": "1위",
+     "startMs": -120,
+     "endMs": 490
+    },
+    {
+     "text": "볼펜",
+     "startMs": 600,
+     "endMs": 893
+    },
+    {
+     "text": "뚜껑",
+     "startMs": 904,
+     "endMs": 1237
+    },
+    {
+     "text": "구멍",
+     "startMs": 1248,
+     "endMs": 1737
+    },
+    {
+     "text": "아이가",
+     "startMs": 1890,
+     "endMs": 2147
+    },
+    {
+     "text": "뚜껑을",
+     "startMs": 2157,
+     "endMs": 2563
+    },
+    {
+     "text": "삼켜도",
+     "startMs": 2574,
+     "endMs": 2949
+    },
+    {
+     "text": "숨",
+     "startMs": 2959,
+     "endMs": 3116
+    },
+    {
+     "text": "쉴",
+     "startMs": 3126,
+     "endMs": 3303
+    },
+    {
+     "text": "수",
+     "startMs": 3314,
+     "endMs": 3418
+    },
+    {
+     "text": "있게",
+     "startMs": 3428,
+     "endMs": 3585
+    },
+    {
+     "text": "만든",
+     "startMs": 3595,
+     "endMs": 4085
+    },
+    {
+     "text": "질식",
+     "startMs": 4231,
+     "endMs": 4478
+    },
+    {
+     "text": "방지",
+     "startMs": 4488,
+     "endMs": 4791
+    },
+    {
+     "text": "숨구멍입니다",
+     "startMs": 4801,
+     "endMs": 5708
+    }
+   ],
+   "from": 857,
+   "dur": 171
+  },
+  {
+   "kind": "cta",
+   "fromSec": 34.265,
+   "durSec": 3.392,
+   "words": [
+    {
+     "text": "몇",
+     "startMs": -174,
+     "endMs": 151
+    },
+    {
+     "text": "개나",
+     "startMs": 162,
+     "endMs": 398
+    },
+    {
+     "text": "알고",
+     "startMs": 409,
+     "endMs": 656
+    },
+    {
+     "text": "있었어요",
+     "startMs": 667,
+     "endMs": 1527
+    },
+    {
+     "text": "댓글로",
+     "startMs": 1743,
+     "endMs": 2069
+    },
+    {
+     "text": "숫자만",
+     "startMs": 2080,
+     "endMs": 2507
+    },
+    {
+     "text": "남겨",
+     "startMs": 2518,
+     "endMs": 2788
+    },
+    {
+     "text": "주세요",
+     "startMs": 2799,
+     "endMs": 3506
+    }
+   ],
+   "from": 1028,
+   "dur": 102
+  },
+  {
+   "kind": "outro",
+   "fromSec": 37.657,
+   "durSec": 1.907,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -146,
+     "endMs": 738
+    },
+    {
+     "text": "구독",
+     "startMs": 748,
+     "endMs": 1239
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1349,
+     "endMs": 2030
+    }
+   ],
+   "from": 1130,
+   "dur": 75
+  }
+ ]
+}

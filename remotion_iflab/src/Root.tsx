@@ -36,6 +36,9 @@ import { CrownShort } from "./crown/Crown";
 import { Songdo } from "./songdo/Songdo";
 import { Venice } from "./venice/Venice";
 import { Top5 } from "./top5/Top5";
+import { Life5 } from "./life5/Life5";
+import { Life5ThumbPro } from "./life5/ThumbPro";
+import life5 from "../public/life5/timeline.json";
 import { Top5ThumbPro } from "./top5/ThumbPro";
 import top5 from "../public/top5/timeline.json";
 import { VeniceThumbPro } from "./venice/ThumbPro";
@@ -207,6 +210,13 @@ export const RemotionRoot = () => {
       <Composition id="T5Pro-compare-v" component={Top5ThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="T5Pro-number-h" component={Top5ThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="T5Pro-number-v" component={Top5ThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="L5Pro-circle-h" component={Life5ThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="L5Pro-circle-v" component={Life5ThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="L5Pro-compare-h" component={Life5ThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="L5Pro-compare-v" component={Life5ThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="L5Pro-number-h" component={Life5ThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="L5Pro-number-v" component={Life5ThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Life5" component={Life5} durationInFrames={life5.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Top5" component={Top5} durationInFrames={top5.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Venice" component={Venice} durationInFrames={venice.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Songdo" component={Songdo} durationInFrames={songdo.durationInFrames} fps={30} width={1080} height={1920} />
