@@ -9,6 +9,7 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `benchmark/인기쇼츠_분석_2026-12-29.md`: 같은 장르 한국 쇼츠 약 290개 조회수 비교와 도입 규칙 (스킬 0-1번에 반영)
 - `shorts_amazon/`: 만약 아마존이 없다면? (3D 쇼츠, 39초). 숲이 사라지는 훅, 산소 오해 반전, 증산작용·날아다니는 강·커피·탄소·티핑 포인트
   - `만약_아마존이_없다면_3D_쇼츠.mp4`, 디자인 썸네일 2종(`thumbnail_vertical.png`, `thumbnail_16x9.png`: 숲/황무지 분할 + '숨 못 쉰다? 아님!'), `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/amazon/`, 썸네일은 `npx remotion still AmazonThumbV/AmazonThumbH --gl=swangle`. 공통 아웃트로는 `src/outro.tsx`
