@@ -5,6 +5,8 @@ import { Genes9Thumb } from "./genes9/Thumb";
 import genes9 from "../public/genes9/timeline.json";
 import { Jjajang } from "./jjajang/Jjajang";
 import jjajang from "../public/jjajang/timeline.json";
+import { Ramen } from "./ramen/Ramen";
+import ramen from "../public/ramen/timeline.json";
 
 export const RemotionRoot = () => {
   return (
@@ -12,6 +14,7 @@ export const RemotionRoot = () => {
       <Composition id="HookDemo" component={Hook} durationInFrames={192} fps={30} width={1080} height={1920} />
       <Composition id="Genes9" component={Genes9} durationInFrames={genes9.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Jjajang" component={Jjajang} durationInFrames={jjajang.durationInFrames} fps={30} width={1080} height={1920} />
+      <Composition id="Ramen" component={Ramen} durationInFrames={ramen.durationInFrames} fps={30} width={1080} height={1920} />
       <Still id="Genes9ThumbV" component={Genes9Thumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="Genes9ThumbH" component={Genes9Thumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
     </>

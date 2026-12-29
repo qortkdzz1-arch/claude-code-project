@@ -2,7 +2,7 @@ import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { useThree } from "@react-three/fiber";
 import { continueRender, delayRender, Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { appTexture, menuTexture, signTexture, SignStyle, windowTexture } from "./textures";
+import { appTexture, menuTexture, packetTexture, signTexture, SignStyle, windowTexture } from "./textures";
 
 type V3 = [number, number, number];
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -64,6 +64,28 @@ export const ERAS: Era[] = [
     people: ["#e9e4da", "#1e1e1e", "#9fb7cf", "#d77", "#5a6a4a"], car: "#3d4b5c", menu: "7,577원",
   },
 ];
+
+// ramen: 1963, 1970, 1981, 2023 (shop sign text set per theme)
+export const RAMEN_ERAS: Era[] = [
+  { ...ERAS[0], menu: "10원" },
+  {
+    ...ERAS[0], sky: "#e9dcc0", wall: "#e6e9ee", awning: "#2b4f9a",
+    sign: { bg: "#2b4f9a", fg: "#ffffff", sub: "#ffe14d" },
+    side: [
+      { wall: "#9a5a40", glass: "#4a5a66", h: 4.4, cols: 3, rows: 3, modern: false },
+      { wall: "#c4b294", glass: "#4a5a66", h: 3.6, cols: 3, rows: 2, modern: false },
+      { wall: "#8b5a44", glass: "#4a5a66", h: 5.4, cols: 4, rows: 4, modern: false },
+    ],
+    people: ["#4a4a5e", "#7a5a40", "#2e2e2e", "#8a3a3a", "#3a5a4a"], menu: "20원",
+  },
+  { ...ERAS[1], sign: { bg: "#1f7a3a", fg: "#ffffff", sub: "#ffe14d" }, awning: "#1f7a3a", menu: "100원" },
+  { ...ERAS[3], sign: { bg: "#ffffff", fg: "#1f6feb", sub: "#e0242b", glow: true }, menu: "910원" },
+];
+const THEMES = {
+  jjajang: { eras: ERAS, main: ["홍반점", "홍반점", "홍반점", "홍반점"], sub: ["중화요리", "중화요리", "중화요리", "중화요리"], board: "차림표", items: ["짜장면", "짬뽕", "탕수육"] },
+  ramen: { eras: RAMEN_ERAS, main: ["행복상회", "행복슈퍼", "행복슈퍼", "행복24"], sub: ["식료품", "연쇄점", "식료품", "편의점"], board: "가격표", items: ["라면", "사이다", "과자"] },
+};
+export type Theme = keyof typeof THEMES;
 
 // ---------- primitives ----------
 const Box: React.FC<{ p: V3; s: V3; c: string; r?: V3; rough?: number; metal?: number; map?: THREE.Texture; emissive?: string }> = ({ p, s, c, r, rough = 0.85, metal = 0, map, emissive }) => (
@@ -324,21 +346,122 @@ const Tree: React.FC<{ p: V3; s: number }> = ({ p, s }) => (
   </group>
 );
 
+// ---------- ramen props ----------
+// yellow aluminium pot with noodles, broth, egg and spring onion
+const Pot: React.FC<{ y: number; squash: number; spin: number; frame: number }> = ({ y, squash, spin, frame }) => (
+  <group position={[0, y, 0]} scale={[1 + squash, 1 - squash, 1 + squash]} rotation={[0, spin, 0]}>
+    <mesh castShadow receiveShadow position={[0, 0.2, 0]}>
+      <cylinderGeometry args={[0.55, 0.5, 0.4, 40, 1, true]} />
+      <meshStandardMaterial color="#e3b347" metalness={0.55} roughness={0.32} side={THREE.DoubleSide} />
+    </mesh>
+    <Cyl p={[0, 0.01, 0]} rt={0.5} h={0.02} c="#c99a36" metal={0.5} rough={0.35} seg={40} />
+    <mesh position={[0, 0.4, 0]} rotation={[Math.PI / 2, 0, 0]}>
+      <torusGeometry args={[0.55, 0.02, 8, 48]} />
+      <meshStandardMaterial color="#f0c860" metalness={0.6} roughness={0.3} />
+    </mesh>
+    {[-1, 1].map((sx) => (
+      <mesh key={sx} position={[sx * 0.62, 0.33, 0]} rotation={[0, 0, sx * 0.2]}>
+        <torusGeometry args={[0.08, 0.02, 6, 16, Math.PI]} />
+        <meshStandardMaterial color="#e3b347" metalness={0.55} roughness={0.32} />
+      </mesh>
+    ))}
+    {/* broth */}
+    <Cyl p={[0, 0.3, 0]} rt={0.53} h={0.04} c="#c8502a" rough={0.25} seg={40} />
+    {/* curly noodles */}
+    {Array.from({ length: 12 }).map((_, i) => (
+      <mesh key={i} position={[Math.cos(i * 2.4) * 0.15, 0.34, Math.sin(i * 2.4) * 0.15]} rotation={[Math.PI / 2 + Math.sin(i) * 0.2, 0, i * 0.7]}>
+        <torusGeometry args={[0.1 + (i % 4) * 0.05, 0.016, 6, 24, Math.PI * 1.5]} />
+        <meshStandardMaterial color="#f2cf78" roughness={0.55} />
+      </mesh>
+    ))}
+    {/* egg */}
+    <mesh position={[0.18, 0.345, 0.1]} scale={[1, 0.25, 1]}>
+      <sphereGeometry args={[0.15, 20, 12]} />
+      <meshStandardMaterial color="#fbfbf5" roughness={0.4} />
+    </mesh>
+    <mesh position={[0.18, 0.38, 0.1]} scale={[1, 0.5, 1]}>
+      <sphereGeometry args={[0.065, 16, 10]} />
+      <meshStandardMaterial color="#f5b82e" roughness={0.3} />
+    </mesh>
+    {Array.from({ length: 8 }).map((_, i) => (
+      <Cyl key={i} p={[-0.2 + Math.cos(i * 1.7) * 0.12, 0.37, -0.05 + Math.sin(i * 1.7) * 0.12]} rt={0.025} h={0.02} c="#5fa83a" seg={8} />
+    ))}
+    {/* steam, frame driven */}
+    {[0, 1, 2].map((i) => {
+      const k = ((frame * 0.02 + i / 3) % 1);
+      return (
+        <mesh key={i} position={[(i - 1) * 0.18, 0.5 + k * 0.9, Math.sin(frame * 0.05 + i) * 0.05]} scale={0.12 + k * 0.18}>
+          <sphereGeometry args={[1, 12, 10]} />
+          <meshStandardMaterial color="#ffffff" transparent opacity={0.35 * (1 - k)} depthWrite={false} />
+        </mesh>
+      );
+    })}
+  </group>
+);
+
+// ramen packet standing beside the pot, pops in at each era
+const Packet: React.FC<{ map: THREE.Texture; since: number }> = ({ map, since }) => {
+  const s = interpolate(since, [0, 10], [0.3, 1], { ...clamp, easing: Easing.out(Easing.back(2.2)) });
+  return (
+    <group position={[-0.78, 0.4 * s, -0.3]} rotation={[0, 0.45, 0]} scale={s}>
+      <mesh castShadow>
+        <boxGeometry args={[0.55, 0.78, 0.1]} />
+        <meshStandardMaterial attach="material-0" color="#c8202a" />
+        <meshStandardMaterial attach="material-1" color="#c8202a" />
+        <meshStandardMaterial attach="material-2" color="#c8202a" />
+        <meshStandardMaterial attach="material-3" color="#c8202a" />
+        <meshStandardMaterial attach="material-4" map={map} roughness={0.4} />
+        <meshStandardMaterial attach="material-5" color="#c8202a" />
+      </mesh>
+    </group>
+  );
+};
+
+// 1960s city bus, two-tone, drives in from the right and stops
+const Bus: React.FC<{ x: number; frame: number; moving: boolean }> = ({ x, frame, moving }) => {
+  const bob = moving ? Math.sin(frame * 1.1) * 0.02 : 0;
+  return (
+    <group position={[x, bob, 3.4]}>
+      <Box p={[0, 1.15, 0]} s={[4.2, 1.4, 1.9]} c="#e9e2c8" rough={0.5} />
+      <Box p={[0, 0.55, 0]} s={[4.22, 0.4, 1.92]} c="#2b5fa8" rough={0.5} />
+      <Box p={[0, 1.95, 0]} s={[4.0, 0.25, 1.8]} c="#2b5fa8" rough={0.5} />
+      {/* windows */}
+      {Array.from({ length: 5 }).map((_, i) => (
+        <Box key={i} p={[-1.6 + i * 0.75, 1.35, 0.96]} s={[0.6, 0.55, 0.02]} c="#8fb6d1" rough={0.1} />
+      ))}
+      <Box p={[-2.11, 1.3, 0]} s={[0.02, 0.7, 1.5]} c="#8fb6d1" rough={0.1} />
+      {/* rounded nose */}
+      <Box p={[-2.35, 0.75, 0]} s={[0.5, 0.8, 1.8]} c="#2b5fa8" rough={0.5} />
+      {[-0.6, 0.6].map((z) => (
+        <mesh key={z} position={[-2.61, 0.8, z]} rotation={[0, 0, Math.PI / 2]}>
+          <cylinderGeometry args={[0.1, 0.1, 0.03, 16]} />
+          <meshStandardMaterial color="#fff6c0" emissive="#fff6c0" emissiveIntensity={0.6} />
+        </mesh>
+      ))}
+      {[-1.4, 1.4].map((wx) =>
+        [-0.95, 0.95].map((wz) => <Cyl key={`${wx}${wz}`} p={[wx, 0.38, wz]} rt={0.38} h={0.25} c="#151515" r={[Math.PI / 2, 0, 0]} />),
+      )}
+    </group>
+  );
+};
+
 // ---------- textures loaded after fonts ----------
-const useTextures = () => {
-  const [t, setT] = useState<null | { signs: THREE.Texture[]; windows: THREE.Texture[][]; menus: THREE.Texture[]; app: THREE.Texture }>(null);
+const useTextures = (theme: Theme) => {
+  const [t, setT] = useState<null | { signs: THREE.Texture[]; windows: THREE.Texture[][]; menus: THREE.Texture[]; app: THREE.Texture; packets: THREE.Texture[] }>(null);
+  const TH = THEMES[theme];
   const [handle] = useState(() => delayRender("textures"));
   useLayoutEffect(() => {
     Promise.all([document.fonts.load("150px BlackHanSans"), document.fonts.load("900 54px NotoSansKR"), document.fonts.load("700 34px NotoSansKR")]).then(() => {
       setT({
-        signs: ERAS.map((e) => signTexture("홍반점", "중화요리", e.sign)),
-        windows: ERAS.map((e, ei) => e.side.map((s, i) => windowTexture(s.wall, s.glass, s.cols, s.rows, ei * 10 + i + 3, s.modern))),
-        menus: ERAS.map((e, i) => menuTexture(e.menu, i === 2 ? "#1b1b1d" : "#fbf6ea", i === 2 ? "#e2b04a" : "#222")),
+        signs: TH.eras.map((e, i) => signTexture(TH.main[i], TH.sub[i], e.sign)),
+        windows: TH.eras.map((e, ei) => e.side.map((s, i) => windowTexture(s.wall, s.glass, s.cols, s.rows, ei * 10 + i + 3, s.modern))),
+        menus: TH.eras.map((e, i) => menuTexture(e.menu, theme === "jjajang" && i === 2 ? "#1b1b1d" : "#fbf6ea", theme === "jjajang" && i === 2 ? "#e2b04a" : "#222", TH.board, TH.items)),
         app: appTexture(),
+        packets: [["#d9362b", "#fff", "1963"], ["#e0582a", "#fff", "1970"], ["#c8202a", "#ffe14d", "1981"], ["#e23b2e", "#fff", "2023"]].map(([b, f, y]) => packetTexture(b, f, y)),
       });
       continueRender(handle);
     });
-  }, [handle]);
+  }, [handle, theme]);
   return t;
 };
 
@@ -353,14 +476,15 @@ export type SceneState = {
   shake: number;
   drive: number; // 0 = off screen left, 1 = parked
   phone: number; // app phone pop scale
+  bus?: number; // ramen twist: 0 = off screen right, 1 = stopped
 };
 
-export const Street: React.FC<{ st: SceneState }> = ({ st }) => {
+export const Street: React.FC<{ st: SceneState; theme?: Theme }> = ({ st, theme = "jjajang" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const T = useTextures();
+  const T = useTextures(theme);
   if (!T) return null;
-  const e = ERAS[st.era];
+  const e = THEMES[theme].eras[st.era];
   const since = frame - st.eraT;
   // new era rises out of the ground
   const rise = interpolate(since, [0, 14], [0.05, 1], { ...clamp, easing: Easing.out(Easing.back(1.4)) });
@@ -433,8 +557,9 @@ export const Street: React.FC<{ st: SceneState }> = ({ st }) => {
       )}
       {st.era >= 1 && <Cyl p={[3.6, 1.8, 1.7]} rt={0.07} h={3.6} c="#9a9a9a" metal={0.5} seg={8} />}
 
-      <Delivery era={st.era} drive={st.drive} frame={frame} />
-      {st.era === 2 && st.phone > 0 && <Phone s={st.phone} map={T.app} frame={frame} />}
+      {theme === "jjajang" && <Delivery era={st.era} drive={st.drive} frame={frame} />}
+      {theme === "jjajang" && st.era === 2 && st.phone > 0 && <Phone s={st.phone} map={T.app} frame={frame} />}
+      {theme === "ramen" && (st.bus ?? 0) > 0 && <Bus x={interpolate(st.bus!, [0, 1], [12, -3.0])} frame={frame} moving={st.bus! < 1} />}
 
       {/* passers-by */}
       {e.people.map((c, i) => {
@@ -444,17 +569,28 @@ export const Street: React.FC<{ st: SceneState }> = ({ st }) => {
         return <Person key={i} x={x} z={i % 2 ? -2.3 : -2.75} c={c} step={t * 7 + i} dir={dir} />;
       })}
       {/* a car crossing every few seconds */}
-      <Car x={((t * 6 + 30) % 40) - 20} c={e.car} era={st.era} />
+      {!(theme === "ramen" && (st.bus ?? 0) > 0 && st.era === 0) && <Car x={((t * 6 + 30) % 40) - 20} c={e.car} era={st.era} />}
 
       {/* hero: table + bowl + coin tower */}
       <group position={[0, 0, -0.4]}>
         <Table era={st.era} />
         <group position={[0, 0.75, 0]}>
-          <Bowl y={st.bowlY} squash={st.squash} spin={frame * 0.004} />
+          {theme === "jjajang" ? (
+            <Bowl y={st.bowlY} squash={st.squash} spin={frame * 0.004} />
+          ) : (
+            <>
+              <Pot y={st.bowlY} squash={st.squash} spin={frame * 0.004} frame={frame} />
+              <Packet map={T.packets[st.era]} since={since} />
+            </>
+          )}
         </group>
-        {Array.from({ length: st.coins }).map((_, i) => (
-          <Cyl key={i} p={[1.5, 0.02 + i * 0.034, 0.6]} rt={0.22} h={0.03} c={i % 2 ? "#e3e6ea" : "#c4c8ce"} metal={0.35} rough={0.35} r={[0, i, 0]} seg={24} />
-        ))}
+        {Array.from({ length: st.coins }).map((_, i) =>
+          theme === "jjajang" ? (
+            <Cyl key={i} p={[1.5, 0.02 + i * 0.034, 0.6]} rt={0.22} h={0.03} c={i % 2 ? "#e3e6ea" : "#c4c8ce"} metal={0.35} rough={0.35} r={[0, i, 0]} seg={24} />
+          ) : (
+            <Cyl key={i} p={[1.5, 0.02 + i * 0.026, 0.6]} rt={0.2} h={0.022} c={i % 2 ? "#d08a52" : "#b8723e"} metal={0.4} rough={0.35} r={[0, i, 0]} seg={24} />
+          ),
+        )}
       </group>
     </>
   );

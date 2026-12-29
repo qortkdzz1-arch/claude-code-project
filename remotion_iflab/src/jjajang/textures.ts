@@ -64,7 +64,7 @@ export const windowTexture = (wall: string, glass: string, cols: number, rows: n
   return tex(c);
 };
 
-export const menuTexture = (price: string, bg: string, fg: string) => {
+export const menuTexture = (price: string, bg: string, fg: string, title = "차림표", items = ["짜장면", "짬뽕", "탕수육"]) => {
   const c = document.createElement("canvas");
   c.width = 256;
   c.height = 384;
@@ -74,9 +74,9 @@ export const menuTexture = (price: string, bg: string, fg: string) => {
   g.fillStyle = fg;
   g.textAlign = "center";
   g.font = "900 44px NotoSansKR";
-  g.fillText("차림표", 128, 64);
+  g.fillText(title, 128, 64);
   g.font = "700 34px NotoSansKR";
-  ["짜장면", "짬뽕", "탕수육"].forEach((m, i) => g.fillText(m, 128, 150 + i * 80));
+  items.forEach((m, i) => g.fillText(m, 128, 150 + i * 80));
   g.font = "900 30px NotoSansKR";
   g.fillText(price, 128, 186);
   return tex(c);
@@ -113,5 +113,28 @@ export const appTexture = () => {
   g.fillStyle = "#fff";
   g.font = "900 34px NotoSansKR";
   g.fillText("주문하기", 128, 447);
+  return tex(c);
+};
+
+// generic ramen packet front (no real brand)
+export const packetTexture = (bg: string, fg: string, year: string) => {
+  const c = document.createElement("canvas");
+  c.width = 256;
+  c.height = 360;
+  const g = c.getContext("2d")!;
+  g.fillStyle = bg;
+  g.fillRect(0, 0, 256, 360);
+  g.fillStyle = "rgba(255,255,255,0.18)";
+  g.fillRect(0, 250, 256, 110);
+  g.fillStyle = "#f6c64a";
+  g.beginPath();
+  g.ellipse(128, 300, 80, 34, 0, 0, Math.PI * 2);
+  g.fill();
+  g.fillStyle = fg;
+  g.textAlign = "center";
+  g.font = "120px BlackHanSans";
+  g.fillText("라면", 128, 170);
+  g.font = "900 34px NotoSansKR";
+  g.fillText(year, 128, 225);
   return tex(c);
 };

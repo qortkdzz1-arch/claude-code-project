@@ -1,0 +1,308 @@
+{
+ "fps": 30,
+ "durationInFrames": 855,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "라면 한 봉지 가격 변천사",
+ "scenes": [
+  {
+   "kind": "hook",
+   "year": 1963,
+   "price": 10,
+   "era": 0,
+   "tag": "1963년 첫 라면",
+   "fromSec": 0.0,
+   "durSec": 4.54,
+   "words": [
+    {
+     "text": "라면",
+     "startMs": -155,
+     "endMs": 444
+    },
+    {
+     "text": "한",
+     "startMs": 456,
+     "endMs": 681
+    },
+    {
+     "text": "봉지",
+     "startMs": 694,
+     "endMs": 1581
+    },
+    {
+     "text": "10원",
+     "startMs": 1681,
+     "endMs": 2494
+    },
+    {
+     "text": "근데",
+     "startMs": 2196,
+     "endMs": 2746
+    },
+    {
+     "text": "이게",
+     "startMs": 2759,
+     "endMs": 3034
+    },
+    {
+     "text": "싼",
+     "startMs": 3046,
+     "endMs": 3259
+    },
+    {
+     "text": "게",
+     "startMs": 3271,
+     "endMs": 3421
+    },
+    {
+     "text": "아니었어요",
+     "startMs": 3434,
+     "endMs": 4609
+    }
+   ],
+   "from": 0,
+   "dur": 136
+  },
+  {
+   "kind": "twist",
+   "year": 1963,
+   "price": 10,
+   "era": 0,
+   "tag": "1963년 첫 라면",
+   "fromSec": 4.54,
+   "durSec": 2.9,
+   "words": [
+    {
+     "text": "그때",
+     "startMs": -138,
+     "endMs": 399
+    },
+    {
+     "text": "버스비가",
+     "startMs": 411,
+     "endMs": 1199
+    },
+    {
+     "text": "5원이었거든요",
+     "startMs": 1379,
+     "endMs": 2841
+    }
+   ],
+   "revealSec": 1.654,
+   "from": 136,
+   "dur": 87
+  },
+  {
+   "kind": "item",
+   "year": 1970,
+   "price": 20,
+   "era": 1,
+   "tag": "밀가루값 올라 인상",
+   "fromSec": 7.44,
+   "durSec": 2.401,
+   "words": [
+    {
+     "text": "1970년",
+     "startMs": -146,
+     "endMs": 1316
+    },
+    {
+     "text": "20원",
+     "startMs": 1466,
+     "endMs": 2366
+    }
+   ],
+   "from": 223,
+   "dur": 72
+  },
+  {
+   "kind": "item",
+   "year": 1981,
+   "price": 100,
+   "era": 2,
+   "tag": "처음 100원 돌파",
+   "fromSec": 9.841,
+   "durSec": 2.142,
+   "words": [
+    {
+     "text": "1981년엔",
+     "startMs": -152,
+     "endMs": 1372
+    },
+    {
+     "text": "100원",
+     "startMs": 1385,
+     "endMs": 2097
+    }
+   ],
+   "from": 295,
+   "dur": 64
+  },
+  {
+   "kind": "item",
+   "year": 2023,
+   "price": 910,
+   "era": 3,
+   "tag": "같은 라면 기준",
+   "fromSec": 11.983,
+   "durSec": 3.189,
+   "words": [
+    {
+     "text": "그리고",
+     "startMs": -144,
+     "endMs": 480
+    },
+    {
+     "text": "2023년",
+     "startMs": 492,
+     "endMs": 1817
+    },
+    {
+     "text": "910원",
+     "startMs": 1967,
+     "endMs": 3167
+    }
+   ],
+   "from": 359,
+   "dur": 96
+  },
+  {
+   "kind": "item",
+   "year": 2023,
+   "price": 910,
+   "era": 3,
+   "big": "91배",
+   "fromSec": 15.172,
+   "durSec": 2.855,
+   "words": [
+    {
+     "text": "처음보다",
+     "startMs": -162,
+     "endMs": 950
+    },
+    {
+     "text": "91배",
+     "startMs": 1112,
+     "endMs": 1812
+    },
+    {
+     "text": "올랐어요",
+     "startMs": 1825,
+     "endMs": 2912
+    }
+   ],
+   "from": 455,
+   "dur": 86
+  },
+  {
+   "kind": "ask",
+   "year": 2023,
+   "price": 910,
+   "era": 3,
+   "fromSec": 18.027,
+   "durSec": 2.648,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -150,
+     "endMs": 462
+    },
+    {
+     "text": "기억",
+     "startMs": 474,
+     "endMs": 812
+    },
+    {
+     "text": "속",
+     "startMs": 824,
+     "endMs": 1012
+    },
+    {
+     "text": "라면값은",
+     "startMs": 1024,
+     "endMs": 1662
+    },
+    {
+     "text": "얼마예요",
+     "startMs": 1674,
+     "endMs": 2687
+    }
+   ],
+   "from": 541,
+   "dur": 79
+  },
+  {
+   "kind": "tap",
+   "year": 2023,
+   "price": 910,
+   "era": 3,
+   "fromSec": 20.675,
+   "durSec": 2.878,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -116,
+     "endMs": 1158
+    },
+    {
+     "text": "화면",
+     "startMs": 1258,
+     "endMs": 1771
+    },
+    {
+     "text": "두",
+     "startMs": 1783,
+     "endMs": 1933
+    },
+    {
+     "text": "번",
+     "startMs": 1946,
+     "endMs": 2146
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2158,
+     "endMs": 2771
+    }
+   ],
+   "from": 620,
+   "dur": 87
+  },
+  {
+   "kind": "outro",
+   "year": 2023,
+   "price": 910,
+   "era": 3,
+   "fromSec": 23.552,
+   "durSec": 4.358,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "구독",
+     "startMs": 1197,
+     "endMs": 2072
+    },
+    {
+     "text": "알림",
+     "startMs": 2172,
+     "endMs": 2660
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2672,
+     "endMs": 3322
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 3335,
+     "endMs": 4410
+    }
+   ],
+   "from": 707,
+   "dur": 148
+  }
+ ]
+}
