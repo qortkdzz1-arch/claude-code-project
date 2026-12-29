@@ -11,6 +11,7 @@ import { Amazon } from "./amazon/Amazon";
 import { AmazonThumb } from "./amazon/Thumb";
 import { Jamsil } from "./jamsil/Jamsil";
 import { JamsilThumb } from "./jamsil/Thumb";
+import { ProDemo } from "./kit/ProDemo";
 import jamsil from "../public/jamsil/timeline.json";
 import amazon from "../public/amazon/timeline.json";
 
@@ -23,6 +24,7 @@ export const RemotionRoot = () => {
       <Composition id="Ramen" component={Ramen} durationInFrames={ramen.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Amazon" component={Amazon} durationInFrames={amazon.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Jamsil" component={Jamsil} durationInFrames={jamsil.durationInFrames} fps={30} width={1080} height={1920} />
+      <Composition id="ProDemo" component={ProDemo} durationInFrames={240} fps={30} width={1080} height={1920} />
       <Still id="JamsilThumbV" component={JamsilThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="JamsilThumbH" component={JamsilThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
       <Still id="AmazonThumbV" component={AmazonThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
