@@ -1,0 +1,446 @@
+{
+ "fps": 30,
+ "durationInFrames": 1167,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 아마존이 없다면?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "mode": "vanish",
+   "fromSec": 0.0,
+   "durSec": 3.383,
+   "words": [
+    {
+     "text": "아마존이",
+     "startMs": -129,
+     "endMs": 620
+    },
+    {
+     "text": "사라지면",
+     "startMs": 632,
+     "endMs": 1445
+    },
+    {
+     "text": "숨",
+     "startMs": 1338,
+     "endMs": 1750
+    },
+    {
+     "text": "쉬기",
+     "startMs": 1763,
+     "endMs": 2063
+    },
+    {
+     "text": "힘들어질까요",
+     "startMs": 2075,
+     "endMs": 3400
+    }
+   ],
+   "from": 0,
+   "dur": 101
+  },
+  {
+   "kind": "twist",
+   "mode": "oxygen",
+   "key": "산소는 거의 그대로",
+   "fromSec": 3.383,
+   "durSec": 2.931,
+   "words": [
+    {
+     "text": "사실",
+     "startMs": -85,
+     "endMs": 464
+    },
+    {
+     "text": "산소는",
+     "startMs": 476,
+     "endMs": 1214
+    },
+    {
+     "text": "거의",
+     "startMs": 1388,
+     "endMs": 1888
+    },
+    {
+     "text": "그대로예요",
+     "startMs": 1900,
+     "endMs": 2938
+    }
+   ],
+   "revealSec": 1.672,
+   "from": 101,
+   "dur": 88
+  },
+  {
+   "kind": "item",
+   "mode": "oxygen",
+   "term": "숲이 만든 산소 ≈ 숲이 쓰는 산소",
+   "fromSec": 6.314,
+   "durSec": 3.476,
+   "words": [
+    {
+     "text": "숲이",
+     "startMs": -145,
+     "endMs": 379
+    },
+    {
+     "text": "만든",
+     "startMs": 391,
+     "endMs": 754
+    },
+    {
+     "text": "산소",
+     "startMs": 766,
+     "endMs": 1429
+    },
+    {
+     "text": "숲이",
+     "startMs": 1491,
+     "endMs": 1954
+    },
+    {
+     "text": "거의",
+     "startMs": 1966,
+     "endMs": 2291
+    },
+    {
+     "text": "다",
+     "startMs": 2304,
+     "endMs": 2491
+    },
+    {
+     "text": "쓰거든요",
+     "startMs": 2504,
+     "endMs": 3379
+    }
+   ],
+   "from": 189,
+   "dur": 105
+  },
+  {
+   "kind": "item",
+   "mode": "vapor",
+   "key": "하루 약 200억 톤",
+   "term": "증산작용: 나무가 잎으로 물을 내뿜는 것",
+   "fromSec": 9.79,
+   "durSec": 5.269,
+   "words": [
+    {
+     "text": "진짜",
+     "startMs": -147,
+     "endMs": 427
+    },
+    {
+     "text": "문제는",
+     "startMs": 440,
+     "endMs": 1052
+    },
+    {
+     "text": "비",
+     "startMs": 1065,
+     "endMs": 1915
+    },
+    {
+     "text": "나무가",
+     "startMs": 1447,
+     "endMs": 2060
+    },
+    {
+     "text": "뿜는",
+     "startMs": 2072,
+     "endMs": 2410
+    },
+    {
+     "text": "수증기",
+     "startMs": 2422,
+     "endMs": 3310
+    },
+    {
+     "text": "하루",
+     "startMs": 3435,
+     "endMs": 3910
+    },
+    {
+     "text": "약",
+     "startMs": 3922,
+     "endMs": 4147
+    },
+    {
+     "text": "200억",
+     "startMs": 4160,
+     "endMs": 4572
+    },
+    {
+     "text": "톤이",
+     "startMs": 4585,
+     "endMs": 5172
+    }
+   ],
+   "from": 294,
+   "dur": 158
+  },
+  {
+   "kind": "item",
+   "mode": "river",
+   "key": "날아다니는 강",
+   "term": "아마존강보다 많은 물이 하늘로 흘러요",
+   "fromSec": 15.058,
+   "durSec": 2.423,
+   "words": [
+    {
+     "text": "하늘에",
+     "startMs": -140,
+     "endMs": 397
+    },
+    {
+     "text": "날아다니는",
+     "startMs": 409,
+     "endMs": 1072
+    },
+    {
+     "text": "강을",
+     "startMs": 1084,
+     "endMs": 1459
+    },
+    {
+     "text": "만들어요",
+     "startMs": 1472,
+     "endMs": 2384
+    }
+   ],
+   "from": 452,
+   "dur": 72
+  },
+  {
+   "kind": "item",
+   "mode": "coffee",
+   "key": "커피 4잔 중 1잔+",
+   "term": "한국에 들어온 커피 4분의 1 이상이 브라질산(2023)",
+   "fromSec": 17.482,
+   "durSec": 5.42,
+   "words": [
+    {
+     "text": "이",
+     "startMs": -121,
+     "endMs": 253
+    },
+    {
+     "text": "비가",
+     "startMs": 266,
+     "endMs": 616
+    },
+    {
+     "text": "브라질",
+     "startMs": 628,
+     "endMs": 1103
+    },
+    {
+     "text": "농장을",
+     "startMs": 1116,
+     "endMs": 1616
+    },
+    {
+     "text": "적시고",
+     "startMs": 1628,
+     "endMs": 2316
+    },
+    {
+     "text": "한국",
+     "startMs": 2191,
+     "endMs": 2741
+    },
+    {
+     "text": "커피",
+     "startMs": 2753,
+     "endMs": 3091
+    },
+    {
+     "text": "4분의",
+     "startMs": 3103,
+     "endMs": 3541
+    },
+    {
+     "text": "1",
+     "startMs": 3553,
+     "endMs": 3741
+    },
+    {
+     "text": "이상이",
+     "startMs": 3753,
+     "endMs": 4141
+    },
+    {
+     "text": "브라질산이죠",
+     "startMs": 4153,
+     "endMs": 5328
+    }
+   ],
+   "from": 524,
+   "dur": 163
+  },
+  {
+   "kind": "item",
+   "mode": "carbon",
+   "key": "탄소 5% 흡수",
+   "term": "해마다 전 세계 배출량의 약 5%",
+   "fromSec": 22.902,
+   "durSec": 4.315,
+   "words": [
+    {
+     "text": "탄소도",
+     "startMs": -157,
+     "endMs": 505
+    },
+    {
+     "text": "해마다",
+     "startMs": 517,
+     "endMs": 1205
+    },
+    {
+     "text": "세계",
+     "startMs": 1305,
+     "endMs": 1780
+    },
+    {
+     "text": "배출의",
+     "startMs": 1792,
+     "endMs": 2267
+    },
+    {
+     "text": "5%쯤",
+     "startMs": 2280,
+     "endMs": 3180
+    },
+    {
+     "text": "빨아들이고요",
+     "startMs": 3192,
+     "endMs": 4305
+    }
+   ],
+   "from": 687,
+   "dur": 130
+  },
+  {
+   "kind": "item",
+   "mode": "savanna",
+   "key": "20~25%",
+   "term": "티핑 포인트: 이걸 넘으면 숲이 스스로 못 돌아와요",
+   "fromSec": 27.217,
+   "durSec": 3.863,
+   "words": [
+    {
+     "text": "숲의",
+     "startMs": -147,
+     "endMs": 414
+    },
+    {
+     "text": "4분의",
+     "startMs": 427,
+     "endMs": 889
+    },
+    {
+     "text": "1이",
+     "startMs": 902,
+     "endMs": 1114
+    },
+    {
+     "text": "사라지면",
+     "startMs": 1127,
+     "endMs": 1864
+    },
+    {
+     "text": "초원으로",
+     "startMs": 1769,
+     "endMs": 2482
+    },
+    {
+     "text": "바뀔",
+     "startMs": 2494,
+     "endMs": 2869
+    },
+    {
+     "text": "수",
+     "startMs": 2882,
+     "endMs": 3007
+    },
+    {
+     "text": "있대요",
+     "startMs": 3019,
+     "endMs": 3869
+    }
+   ],
+   "from": 817,
+   "dur": 115
+  },
+  {
+   "kind": "tap",
+   "mode": "forest",
+   "fromSec": 31.079,
+   "durSec": 2.878,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -116,
+     "endMs": 1158
+    },
+    {
+     "text": "화면",
+     "startMs": 1258,
+     "endMs": 1771
+    },
+    {
+     "text": "두",
+     "startMs": 1783,
+     "endMs": 1933
+    },
+    {
+     "text": "번",
+     "startMs": 1946,
+     "endMs": 2146
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2158,
+     "endMs": 2771
+    }
+   ],
+   "from": 932,
+   "dur": 87
+  },
+  {
+   "kind": "outro",
+   "mode": "forest",
+   "fromSec": 33.957,
+   "durSec": 4.358,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "구독",
+     "startMs": 1197,
+     "endMs": 2072
+    },
+    {
+     "text": "알림",
+     "startMs": 2172,
+     "endMs": 2660
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2672,
+     "endMs": 3322
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 3335,
+     "endMs": 4410
+    }
+   ],
+   "from": 1019,
+   "dur": 148
+  }
+ ]
+}

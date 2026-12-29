@@ -9,6 +9,9 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
+- `shorts_amazon/`: 만약 아마존이 없다면? (3D 쇼츠, 39초). 숲이 사라지는 훅, 산소 오해 반전, 증산작용·날아다니는 강·커피·탄소·티핑 포인트
+  - `만약_아마존이_없다면_3D_쇼츠.mp4`, 디자인 썸네일 2종(`thumbnail_vertical.png`, `thumbnail_16x9.png`: 숲/황무지 분할 + '숨 못 쉰다? 아님!'), `유튜브_업로드_가이드.md`, `script.json`
+  - 코드는 `remotion_iflab/src/amazon/`, 썸네일은 `npx remotion still AmazonThumbV/AmazonThumbH --gl=swangle`. 공통 아웃트로는 `src/outro.tsx`
 - `shorts_ramen/`: 라면 한 봉지 가격 변천사 (3D 쇼츠, 28초). 짜장면 편과 같은 3D 엔진(`theme="ramen"`), 1963년 버스와 비교하는 반전, 화면 두 번 톡톡 + 좋아요·구독·알림 설정 아웃트로
   - `라면_가격_3D_쇼츠.mp4`, `thumbnail_vertical.png`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/ramen/`
 - `shorts_jjajang/`: 짜장면 가격과 배달 변천사 (3D 쇼츠, 32초). three.js(@remotion/three)로 만든 로우폴리 3D 거리, 연도별로 가게, 건물, 배달 수단(자전거 → 오토바이 → 배달앱 → 배달로봇)이 바뀜
