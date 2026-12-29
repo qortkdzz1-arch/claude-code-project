@@ -7,7 +7,7 @@ import { SceneState, Street } from "./Scene3D";
 import timeline from "../../public/jjajang/timeline.json";
 
 type Scene = {
-  kind: string; year: number; price: number; era: number; tag?: string; big?: string;
+  kind: string; year: number; price: number; era: number; tag?: string; big?: string; deliv?: string;
   from: number; dur: number; words: Word[]; revealSec?: number;
 };
 type V3 = [number, number, number];
@@ -22,6 +22,18 @@ const sceneAt = (f: number) => {
   return i;
 };
 const revealFrame = (s: Scene) => s.from + Math.round((s.revealSec ?? 0) * 30);
+
+// frame where the delivery line starts in each era (first word that names it)
+const DELIV_WORDS = ["자전거로", "전화", "주문은", "2023년부터는"];
+const delivStart = (era: number) => {
+  for (const sc of SCENES) {
+    if (sc.era !== era) continue;
+    const w = sc.words.find((x) => DELIV_WORDS.includes(x.text));
+    if (w) return sc.from + Math.round((w.startMs / 1000) * 30);
+  }
+  return 0;
+};
+const DELIV_T = [0, 1, 2, 3].map(delivStart);
 
 const lerp3 = (a: V3, b: V3, t: number): V3 => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 
@@ -40,10 +52,15 @@ export const stateAt = (frame: number): SceneState => {
     pos = lerp3([0, 1.9, 2.6], [0, 2.7, 6.4], k);
     look = lerp3([0, 1.25, -0.4], [0, 1.45, -1.2], k);
     pos[2] -= interpolate(frame, [70, s.dur], [0, 0.5], clamp);
+  } else if (s.kind === "item" && s.era === 3 && !s.big) {
+    // robot line: swing left and lower to feature the robot by the table
+    const k = interpolate(local, [0, 22], [0, 1], { ...clamp, easing: inOut });
+    pos = lerp3([0, 2.6, 5.6], [-1.3, 1.9, 4.6], k);
+    look = lerp3([0, 1.4, -1.0], [-0.9, 0.95, -0.9], k);
   } else if (s.big) {
     const k = interpolate(local, [0, 20], [0, 1], { ...clamp, easing: inOut });
-    pos = lerp3([0, 2.7, 5.8], [2.2, 2.4, 5.4], k);
-    look = lerp3([0, 1.45, -1.2], [0.9, 1.5, -0.4], k);
+    pos = lerp3([-1.3, 1.9, 4.6], [2.2, 2.4, 5.4], k);
+    look = lerp3([-0.9, 0.95, -0.9], [0.9, 1.5, -0.4], k);
   } else if (s.kind === "ask" || s.kind === "outro") {
     const a = interpolate(frame, [SCENES[i - (s.kind === "outro" ? 1 : 0)].from, timeline.durationInFrames], [0.35, -0.35]);
     const r = 5.8;
@@ -82,7 +99,15 @@ export const stateAt = (frame: number): SceneState => {
   const rf = revealFrame(tw);
   const shake = frame >= rf && frame < rf + 12 ? (1 - (frame - rf) / 12) * 3 : 0;
 
-  return { era, eraT, cam: { pos, look, fov }, bowlY, squash, coins, shake };
+  // delivery vehicle drives in when its line starts and stays parked
+  const ds = DELIV_T[era] - (era === 0 ? 4 : 8);
+  const drive = interpolate(frame, [ds, ds + 34], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const ap = SCENES.find((x) => x.era === 2)!;
+  const appW = ap.words.find((w) => w.text.startsWith("배달앱"));
+  const appF = ap.from + Math.round(((appW?.startMs ?? 0) / 1000) * 30);
+  const phone = era === 2 ? interpolate(frame, [appF - 6, appF + 6], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2)) }) : 0;
+
+  return { era, eraT, cam: { pos, look, fov }, bowlY, squash, coins, shake, drive, phone };
 };
 
 // ---------- overlays ----------
@@ -95,7 +120,7 @@ const YearCounter: React.FC = () => {
   const changed = prev !== s.year;
   const bump = changed ? interpolate(frame - s.from, [0, 5, 14], [1, 1.12, 1], clamp) : 1;
   return (
-    <div style={{ position: "absolute", top: 150, left: 0, right: 0, textAlign: "center", fontFamily: TITLE, fontSize: 200, scale: bump, lineHeight: 1 }}>
+    <div style={{ position: "absolute", top: 205, left: 0, right: 0, textAlign: "center", fontFamily: TITLE, fontSize: 190, scale: bump, lineHeight: 1 }}>
       <Stroked color={C.white} stroke={12}>{Math.round(y)}</Stroked>
     </div>
   );
@@ -131,6 +156,22 @@ const PriceTag: React.FC = () => {
           짜장면 한 그릇 · {s.tag}
         </div>
       )}
+    </div>
+  );
+};
+
+const DelivChip: React.FC = () => {
+  const frame = useCurrentFrame();
+  const s = SCENES[sceneAt(frame)];
+  if (!s.deliv) return null;
+  const t0 = DELIV_T[s.era];
+  if (frame < t0) return null;
+  const k = interpolate(frame, [t0, t0 + 8], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
+  return (
+    <div style={{ position: "absolute", top: 120, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ scale: k, fontFamily: BODY, fontWeight: 900, fontSize: 42, color: "#fff", background: "#1f6feb", padding: "8px 28px", borderRadius: 30, boxShadow: "0 6px 0 rgba(0,0,0,0.3)" }}>
+        배달 · {s.deliv}
+      </div>
     </div>
   );
 };
@@ -190,6 +231,7 @@ export const Jjajang: React.FC = () => {
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.45) 80%)" }} />
       <YearCounter />
       <PriceTag />
+      <DelivChip />
       <BigRatio />
       <Outro />
       <Captions words={s.words.map((w) => ({ ...w, startMs: w.startMs + s.from * (1000 / 30), endMs: w.endMs + s.from * (1000 / 30) }))} y={1220} />

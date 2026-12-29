@@ -2,7 +2,7 @@ import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { useThree } from "@react-three/fiber";
 import { continueRender, delayRender, Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { menuTexture, signTexture, SignStyle, windowTexture } from "./textures";
+import { appTexture, menuTexture, signTexture, SignStyle, windowTexture } from "./textures";
 
 type V3 = [number, number, number];
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -66,10 +66,10 @@ export const ERAS: Era[] = [
 ];
 
 // ---------- primitives ----------
-const Box: React.FC<{ p: V3; s: V3; c: string; r?: V3; rough?: number; map?: THREE.Texture; emissive?: string }> = ({ p, s, c, r, rough = 0.85, map, emissive }) => (
+const Box: React.FC<{ p: V3; s: V3; c: string; r?: V3; rough?: number; metal?: number; map?: THREE.Texture; emissive?: string }> = ({ p, s, c, r, rough = 0.85, metal = 0, map, emissive }) => (
   <mesh position={p} rotation={r} castShadow receiveShadow>
     <boxGeometry args={s} />
-    <meshStandardMaterial color={c} roughness={rough} map={map} emissive={emissive ?? "#000"} emissiveMap={emissive ? map : undefined} emissiveIntensity={emissive ? 0.6 : 0} />
+    <meshStandardMaterial color={c} roughness={rough} metalness={metal} map={map} emissive={emissive ?? "#000"} emissiveMap={emissive ? map : undefined} emissiveIntensity={emissive ? 0.6 : 0} />
   </mesh>
 );
 const Cyl: React.FC<{ p: V3; rt: number; rb?: number; h: number; c: string; r?: V3; seg?: number; metal?: number; rough?: number }> = ({ p, rt, rb, h, c, r, seg = 24, metal = 0, rough = 0.7 }) => (
@@ -209,12 +209,61 @@ const Car: React.FC<{ x: number; c: string; era: number }> = ({ x, c, era }) => 
   );
 };
 
-// delivery vehicle parked by the shop, one per era
-const Delivery: React.FC<{ era: number }> = ({ era }) => {
-  const box = (c: string, p: V3) => <Box p={p} s={[0.5, 0.42, 0.42]} c={c} rough={era === 0 ? 0.25 : 0.6} />;
+// rider sitting on a bike or motorcycle
+const Rider: React.FC<{ c: string; x: number; y: number; helmet: boolean }> = ({ c, x, y, helmet }) => (
+  <group position={[x, y, 0]}>
+    <Box p={[0, 0.3, 0]} s={[0.24, 0.5, 0.34]} c={c} r={[0, 0, -0.25]} />
+    <mesh position={[0.08, 0.68, 0]} castShadow>
+      <sphereGeometry args={[0.14, 12, 10]} />
+      <meshStandardMaterial color={helmet ? "#f3f3f3" : "#f1c9a0"} roughness={helmet ? 0.3 : 0.8} />
+    </mesh>
+    {!helmet && <Box p={[0.06, 0.79, 0]} s={[0.26, 0.08, 0.28]} c="#1d1d1d" />}
+    <Box p={[0.2, 0.05, 0.12]} s={[0.45, 0.12, 0.12]} c="#2d3442" />
+    <Box p={[0.2, 0.05, -0.12]} s={[0.45, 0.12, 0.12]} c="#2d3442" />
+    <Box p={[0.28, 0.4, 0]} s={[0.4, 0.08, 0.36]} c={c} r={[0, 0, -0.5]} />
+  </group>
+);
+
+// delivery robot (sidewalk robot: six wheels, cargo box, flag)
+const Robot: React.FC<{ wheel: number; lid: number }> = ({ wheel, lid }) => (
+  <group>
+    <Box p={[0, 0.45, 0]} s={[0.9, 0.55, 0.62]} c="#f4f5f7" rough={0.35} />
+    <Box p={[0, 0.2, 0]} s={[0.92, 0.12, 0.64]} c="#2b2f36" />
+    <group position={[-0.45, 0.73, 0]} rotation={[0, 0, lid]}>
+      <Box p={[0.45, 0.02, 0]} s={[0.9, 0.05, 0.62]} c="#39c5a8" rough={0.4} />
+    </group>
+    <Box p={[0.46, 0.5, 0]} s={[0.02, 0.16, 0.44]} c="#111" />
+    {[-0.12, 0.12].map((z) => (
+      <mesh key={z} position={[0.475, 0.5, z]}>
+        <boxGeometry args={[0.01, 0.05, 0.1]} />
+        <meshStandardMaterial color="#6ff" emissive="#6ff" emissiveIntensity={1.5} />
+      </mesh>
+    ))}
+    {[-0.32, 0, 0.32].map((x) =>
+      [-0.34, 0.34].map((z) => <Cyl key={`${x}${z}`} p={[x, 0.13, z]} rt={0.13} h={0.08} c="#151515" r={[Math.PI / 2, wheel, 0]} seg={12} />),
+    )}
+    <Cyl p={[-0.35, 1.05, 0.22]} rt={0.008} h={0.7} c="#888" seg={6} />
+    <Box p={[-0.27, 1.32, 0.22]} s={[0.16, 0.11, 0.01]} c="#ff5a3c" />
+  </group>
+);
+
+// delivery vehicle, one per era; drives in (x offset) and parks by the shop
+const Delivery: React.FC<{ era: number; drive: number; frame: number }> = ({ era, drive, frame }) => {
+  const box = (c: string, p: V3) => <Box p={p} s={[0.5, 0.42, 0.42]} c={c} rough={era <= 1 ? 0.25 : 0.6} metal={era <= 1 ? 0.6 : 0} />;
+  const x = interpolate(drive, [0, 1], [-6.5, -1.45]);
+  const rot = interpolate(drive, [0.75, 1], [0, 0.4], clamp);
+  const moving = drive > 0 && drive < 1;
+  const bob = moving ? Math.sin(frame * 1.3) * 0.015 : 0;
+  if (era === 3)
+    return (
+      <group position={[x - 0.1, bob, -1.05]} rotation={[0, rot * 0.6, 0]}>
+        <Robot wheel={frame * 0.4 * (moving ? 1 : 0)} lid={interpolate(drive, [0.98, 1], [0, 0.7], clamp)} />
+      </group>
+    );
+  const rider = drive > 0;
   if (era === 0)
     return (
-      <group position={[-2.3, 0, -1.6]} rotation={[0, 0.4, 0]}>
+      <group position={[x, bob, -2.0]} rotation={[0, rot, 0]}>
         {[-0.55, 0.55].map((x) => (
           <mesh key={x} position={[x, 0.36, 0]}>
             <torusGeometry args={[0.34, 0.03, 8, 24]} />
@@ -225,12 +274,13 @@ const Delivery: React.FC<{ era: number }> = ({ era }) => {
         <Box p={[0.45, 0.85, 0]} s={[0.05, 0.5, 0.05]} c="#2a2a2a" />
         <Box p={[0.45, 1.1, 0]} s={[0.05, 0.05, 0.5]} c="#2a2a2a" />
         {box("#c9ccd0", [-0.5, 0.95, 0])}
+        {rider && <Rider c="#f2efe6" x={-0.05} y={0.72} helmet={false} />}
       </group>
     );
-  const color = ["", "#c62828", "#f2f2f2", "#2b2f36"][era];
-  const boxC = ["", "#d0d3d6", "#d0d3d6", "#39c5a8"][era];
+  const color = ["", "#c62828", "#f2f2f2"][era];
+  const boxC = ["", "#c9ccd0", "#d0d3d6"][era];
   return (
-    <group position={[-2.3, 0, -1.6]} rotation={[0, 0.4, 0]}>
+    <group position={[x, bob, -2.0]} rotation={[0, rot, 0]}>
       {[-0.5, 0.5].map((x) => (
         <Cyl key={x} p={[x, 0.26, 0]} rt={0.25} h={0.14} c="#151515" r={[Math.PI / 2, 0, 0]} />
       ))}
@@ -238,9 +288,21 @@ const Delivery: React.FC<{ era: number }> = ({ era }) => {
       <Box p={[0.45, 0.8, 0]} s={[0.12, 0.6, 0.12]} c={color} r={[0, 0, -0.3]} />
       <Box p={[0.55, 1.1, 0]} s={[0.05, 0.05, 0.6]} c="#222" />
       {box(boxC, [-0.4, 0.92, 0])}
+      {rider && <Rider c={era === 1 ? "#2f5d9a" : "#222"} x={0.0} y={0.62} helmet />}
     </group>
   );
 };
+
+// floating phone with a delivery-app screen (2014 era)
+const Phone: React.FC<{ s: number; map: THREE.Texture; frame: number }> = ({ s, map, frame }) => (
+  <group position={[1.1, 1.75 + Math.sin(frame * 0.08) * 0.04, 0.5]} scale={s * 0.8} rotation={[0, -0.3, -0.06]}>
+    <Box p={[0, 0, 0]} s={[0.62, 1.2, 0.06]} c="#111" rough={0.3} />
+    <mesh position={[0, 0, 0.032]}>
+      <planeGeometry args={[0.56, 1.12]} />
+      <meshBasicMaterial map={map} toneMapped={false} />
+    </mesh>
+  </group>
+);
 
 const Building: React.FC<{ x: number; z: number; w: number; d: number; h: number; map: THREE.Texture; rise: number }> = ({ x, z, w, d, h, map, rise }) => (
   <group position={[x, 0, z]} scale={[1, Math.max(0.001, rise), 1]}>
@@ -264,7 +326,7 @@ const Tree: React.FC<{ p: V3; s: number }> = ({ p, s }) => (
 
 // ---------- textures loaded after fonts ----------
 const useTextures = () => {
-  const [t, setT] = useState<null | { signs: THREE.Texture[]; windows: THREE.Texture[][]; menus: THREE.Texture[] }>(null);
+  const [t, setT] = useState<null | { signs: THREE.Texture[]; windows: THREE.Texture[][]; menus: THREE.Texture[]; app: THREE.Texture }>(null);
   const [handle] = useState(() => delayRender("textures"));
   useLayoutEffect(() => {
     Promise.all([document.fonts.load("150px BlackHanSans"), document.fonts.load("900 54px NotoSansKR"), document.fonts.load("700 34px NotoSansKR")]).then(() => {
@@ -272,6 +334,7 @@ const useTextures = () => {
         signs: ERAS.map((e) => signTexture("홍반점", "중화요리", e.sign)),
         windows: ERAS.map((e, ei) => e.side.map((s, i) => windowTexture(s.wall, s.glass, s.cols, s.rows, ei * 10 + i + 3, s.modern))),
         menus: ERAS.map((e, i) => menuTexture(e.menu, i === 2 ? "#1b1b1d" : "#fbf6ea", i === 2 ? "#e2b04a" : "#222")),
+        app: appTexture(),
       });
       continueRender(handle);
     });
@@ -288,6 +351,8 @@ export type SceneState = {
   squash: number;
   coins: number;
   shake: number;
+  drive: number; // 0 = off screen left, 1 = parked
+  phone: number; // app phone pop scale
 };
 
 export const Street: React.FC<{ st: SceneState }> = ({ st }) => {
@@ -368,7 +433,8 @@ export const Street: React.FC<{ st: SceneState }> = ({ st }) => {
       )}
       {st.era >= 1 && <Cyl p={[3.6, 1.8, 1.7]} rt={0.07} h={3.6} c="#9a9a9a" metal={0.5} seg={8} />}
 
-      <Delivery era={st.era} />
+      <Delivery era={st.era} drive={st.drive} frame={frame} />
+      {st.era === 2 && st.phone > 0 && <Phone s={st.phone} map={T.app} frame={frame} />}
 
       {/* passers-by */}
       {e.people.map((c, i) => {

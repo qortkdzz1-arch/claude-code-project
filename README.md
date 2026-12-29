@@ -9,7 +9,7 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
-- `shorts_jjajang/`: 짜장면 한 그릇 가격 변천사 (3D 쇼츠, 27초). three.js(@remotion/three)로 만든 로우폴리 3D 거리, 연도별로 가게와 건물이 바뀜
+- `shorts_jjajang/`: 짜장면 가격과 배달 변천사 (3D 쇼츠, 36초). three.js(@remotion/three)로 만든 로우폴리 3D 거리, 연도별로 가게, 건물, 배달 수단(자전거 → 오토바이 → 배달앱 → 배달로봇)이 바뀜
   - `짜장면_가격_3D_쇼츠.mp4`, `thumbnail_vertical.png`, `유튜브_업로드_가이드.md`(다시 만드는 명령 포함), `script.json`
   - 코드는 `remotion_iflab/src/jjajang/`. 클라우드에는 GPU가 없어 `--gl=swangle`로 렌더링
 - `shorts_yisunsin/`: 이순신 · 12척의 기적 쇼츠

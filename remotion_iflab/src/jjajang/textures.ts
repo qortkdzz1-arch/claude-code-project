@@ -81,3 +81,37 @@ export const menuTexture = (price: string, bg: string, fg: string) => {
   g.fillText(price, 128, 186);
   return tex(c);
 };
+
+// delivery-app screen: generic, no real brand
+export const appTexture = () => {
+  const c = document.createElement("canvas");
+  c.width = 256;
+  c.height = 512;
+  const g = c.getContext("2d")!;
+  g.fillStyle = "#ffffff";
+  g.fillRect(0, 0, 256, 512);
+  g.fillStyle = "#ff7a3c";
+  g.fillRect(0, 0, 256, 70);
+  g.fillStyle = "#fff";
+  g.textAlign = "center";
+  g.font = "900 34px NotoSansKR";
+  g.fillText("배달 주문", 128, 48);
+  g.fillStyle = "#2e1a0c";
+  g.beginPath();
+  g.arc(128, 190, 70, 0, Math.PI * 2);
+  g.fill();
+  g.strokeStyle = "#2c5aa8";
+  g.lineWidth = 10;
+  g.stroke();
+  g.fillStyle = "#222";
+  g.font = "900 38px NotoSansKR";
+  g.fillText("짜장면", 128, 310);
+  g.font = "700 30px NotoSansKR";
+  g.fillText("4,500원", 128, 352);
+  g.fillStyle = "#ff7a3c";
+  g.fillRect(28, 400, 200, 70);
+  g.fillStyle = "#fff";
+  g.font = "900 34px NotoSansKR";
+  g.fillText("주문하기", 128, 447);
+  return tex(c);
+};
