@@ -1,0 +1,301 @@
+{
+ "fps": 30,
+ "durationInFrames": 860,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "부산역, 처음엔 여기가 아니었다?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "era": 0,
+   "year": "1908",
+   "fromSec": 0.0,
+   "durSec": 3.598,
+   "words": [
+    {
+     "text": "부산역",
+     "startMs": -142,
+     "endMs": 970
+    },
+    {
+     "text": "처음엔",
+     "startMs": 1057,
+     "endMs": 1770
+    },
+    {
+     "text": "지금",
+     "startMs": 1782,
+     "endMs": 2145
+    },
+    {
+     "text": "자리가",
+     "startMs": 2157,
+     "endMs": 2557
+    },
+    {
+     "text": "아니었어요",
+     "startMs": 2570,
+     "endMs": 3657
+    }
+   ],
+   "from": 0,
+   "dur": 108
+  },
+  {
+   "kind": "item",
+   "era": 1,
+   "year": "1910",
+   "key": "붉은 벽돌 역사",
+   "term": "중앙동 바닷가, 연락선 부두 앞",
+   "fromSec": 3.598,
+   "durSec": 4.54,
+   "words": [
+    {
+     "text": "1910년",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "중앙동",
+     "startMs": 1222,
+     "endMs": 1922
+    },
+    {
+     "text": "바닷가에",
+     "startMs": 1935,
+     "endMs": 2510
+    },
+    {
+     "text": "붉은",
+     "startMs": 2522,
+     "endMs": 2910
+    },
+    {
+     "text": "벽돌",
+     "startMs": 2922,
+     "endMs": 3335
+    },
+    {
+     "text": "역사가",
+     "startMs": 3347,
+     "endMs": 3747
+    },
+    {
+     "text": "섰죠",
+     "startMs": 3760,
+     "endMs": 4435
+    }
+   ],
+   "from": 108,
+   "dur": 136
+  },
+  {
+   "kind": "twist",
+   "era": 2,
+   "year": "1953",
+   "key": "부산역전 대화재",
+   "fromSec": 8.138,
+   "durSec": 4.563,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -147,
+     "endMs": 515
+    },
+    {
+     "text": "1953년",
+     "startMs": 527,
+     "endMs": 1915
+    },
+    {
+     "text": "큰불에",
+     "startMs": 2036,
+     "endMs": 2699
+    },
+    {
+     "text": "역사가",
+     "startMs": 2711,
+     "endMs": 3174
+    },
+    {
+     "text": "몽땅",
+     "startMs": 3186,
+     "endMs": 3599
+    },
+    {
+     "text": "타",
+     "startMs": 3611,
+     "endMs": 3761
+    },
+    {
+     "text": "버려요",
+     "startMs": 3774,
+     "endMs": 4574
+    }
+   ],
+   "revealSec": 2.326,
+   "from": 244,
+   "dur": 137
+  },
+  {
+   "kind": "item",
+   "era": 3,
+   "year": "1969",
+   "key": "초량으로 이전",
+   "fromSec": 12.702,
+   "durSec": 3.877,
+   "words": [
+    {
+     "text": "1969년",
+     "startMs": -150,
+     "endMs": 1374
+    },
+    {
+     "text": "초량으로",
+     "startMs": 1499,
+     "endMs": 2224
+    },
+    {
+     "text": "옮겨",
+     "startMs": 2236,
+     "endMs": 2536
+    },
+    {
+     "text": "새",
+     "startMs": 2549,
+     "endMs": 2724
+    },
+    {
+     "text": "역사를",
+     "startMs": 2736,
+     "endMs": 3136
+    },
+    {
+     "text": "짓고",
+     "startMs": 3149,
+     "endMs": 3736
+    }
+   ],
+   "from": 381,
+   "dur": 116
+  },
+  {
+   "kind": "item",
+   "era": 4,
+   "year": "2004",
+   "key": "KTX 개통",
+   "fromSec": 16.579,
+   "durSec": 4.259,
+   "words": [
+    {
+     "text": "2004년",
+     "startMs": -119,
+     "endMs": 1005
+    },
+    {
+     "text": "KTX와",
+     "startMs": 1118,
+     "endMs": 1805
+    },
+    {
+     "text": "함께",
+     "startMs": 1818,
+     "endMs": 2255
+    },
+    {
+     "text": "지금의",
+     "startMs": 2268,
+     "endMs": 2730
+    },
+    {
+     "text": "유리",
+     "startMs": 2743,
+     "endMs": 3018
+    },
+    {
+     "text": "역사가",
+     "startMs": 3030,
+     "endMs": 3405
+    },
+    {
+     "text": "됐어요",
+     "startMs": 3418,
+     "endMs": 4318
+    }
+   ],
+   "from": 497,
+   "dur": 128
+  },
+  {
+   "kind": "tap",
+   "era": 4,
+   "year": "지금",
+   "fromSec": 20.838,
+   "durSec": 2.878,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -116,
+     "endMs": 1158
+    },
+    {
+     "text": "화면",
+     "startMs": 1258,
+     "endMs": 1771
+    },
+    {
+     "text": "두",
+     "startMs": 1783,
+     "endMs": 1933
+    },
+    {
+     "text": "번",
+     "startMs": 1946,
+     "endMs": 2146
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2158,
+     "endMs": 2771
+    }
+   ],
+   "from": 625,
+   "dur": 86
+  },
+  {
+   "kind": "outro",
+   "era": 4,
+   "year": "지금",
+   "fromSec": 23.715,
+   "durSec": 4.358,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "구독",
+     "startMs": 1197,
+     "endMs": 2072
+    },
+    {
+     "text": "알림",
+     "startMs": 2172,
+     "endMs": 2660
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2672,
+     "endMs": 3322
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 3335,
+     "endMs": 4410
+    }
+   ],
+   "from": 711,
+   "dur": 149
+  }
+ ]
+}
