@@ -1,0 +1,363 @@
+{
+ "fps": 30,
+ "durationInFrames": 812,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "DDP 자리, 원래 뭐가 있었을까?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "era": 0,
+   "year": "1920",
+   "fromSec": 0.0,
+   "durSec": 2.489,
+   "words": [
+    {
+     "text": "동대문",
+     "startMs": -149,
+     "endMs": 361
+    },
+    {
+     "text": "DDP",
+     "startMs": 371,
+     "endMs": 709
+    },
+    {
+     "text": "자리",
+     "startMs": 718,
+     "endMs": 1151
+    },
+    {
+     "text": "원래",
+     "startMs": 1252,
+     "endMs": 1441
+    },
+    {
+     "text": "뭐가",
+     "startMs": 1451,
+     "endMs": 1692
+    },
+    {
+     "text": "있었을까요",
+     "startMs": 1702,
+     "endMs": 2579
+    }
+   ],
+   "from": 0,
+   "dur": 75
+  },
+  {
+   "kind": "item",
+   "era": 1,
+   "year": "1925",
+   "key": "경성운동장",
+   "term": "1945년 서울운동장 → 1985년 동대문운동장",
+   "fromSec": 2.489,
+   "durSec": 3.617,
+   "words": [
+    {
+     "text": "1925년",
+     "startMs": -160,
+     "endMs": 1078
+    },
+    {
+     "text": "서울",
+     "startMs": 1200,
+     "endMs": 1408
+    },
+    {
+     "text": "성벽",
+     "startMs": 1418,
+     "endMs": 1703
+    },
+    {
+     "text": "바로",
+     "startMs": 1713,
+     "endMs": 1926
+    },
+    {
+     "text": "옆에",
+     "startMs": 1936,
+     "endMs": 2150
+    },
+    {
+     "text": "거대한",
+     "startMs": 2160,
+     "endMs": 2546
+    },
+    {
+     "text": "운동장이",
+     "startMs": 2556,
+     "endMs": 3013
+    },
+    {
+     "text": "생겨요",
+     "startMs": 3023,
+     "endMs": 3673
+    }
+   ],
+   "from": 75,
+   "dur": 108
+  },
+  {
+   "kind": "item",
+   "era": 2,
+   "year": "1985",
+   "key": "동대문운동장",
+   "fromSec": 6.106,
+   "durSec": 4.731,
+   "words": [
+    {
+     "text": "이름이",
+     "startMs": -187,
+     "endMs": 304
+    },
+    {
+     "text": "바뀌어",
+     "startMs": 315,
+     "endMs": 718
+    },
+    {
+     "text": "동대문운동장이",
+     "startMs": 729,
+     "endMs": 1612
+    },
+    {
+     "text": "됐고",
+     "startMs": 1623,
+     "endMs": 2305
+    },
+    {
+     "text": "80년",
+     "startMs": 2423,
+     "endMs": 2793
+    },
+    {
+     "text": "넘게",
+     "startMs": 2804,
+     "endMs": 3184
+    },
+    {
+     "text": "수많은",
+     "startMs": 3196,
+     "endMs": 3598
+    },
+    {
+     "text": "경기가",
+     "startMs": 3609,
+     "endMs": 4034
+    },
+    {
+     "text": "열렸죠",
+     "startMs": 4046,
+     "endMs": 4761
+    }
+   ],
+   "from": 183,
+   "dur": 142
+  },
+  {
+   "kind": "twist",
+   "era": 3,
+   "year": "2008",
+   "key": "이간수문 발굴",
+   "term": "성 안의 물을 성 밖으로 빼던 두 칸짜리 수문",
+   "fromSec": 10.837,
+   "durSec": 5.327,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -176,
+     "endMs": 381
+    },
+    {
+     "text": "운동장을",
+     "startMs": 392,
+     "endMs": 950
+    },
+    {
+     "text": "철거하고",
+     "startMs": 961,
+     "endMs": 1497
+    },
+    {
+     "text": "땅을",
+     "startMs": 1508,
+     "endMs": 1815
+    },
+    {
+     "text": "파",
+     "startMs": 1826,
+     "endMs": 1935
+    },
+    {
+     "text": "보니",
+     "startMs": 1946,
+     "endMs": 2384
+    },
+    {
+     "text": "땅속에서",
+     "startMs": 2570,
+     "endMs": 3285
+    },
+    {
+     "text": "조선",
+     "startMs": 3296,
+     "endMs": 3620
+    },
+    {
+     "text": "성벽과",
+     "startMs": 3631,
+     "endMs": 4133
+    },
+    {
+     "text": "이간수문이",
+     "startMs": 4144,
+     "endMs": 4691
+    },
+    {
+     "text": "나와요",
+     "startMs": 4702,
+     "endMs": 5450
+    }
+   ],
+   "revealSec": 2.821,
+   "from": 325,
+   "dur": 160
+  },
+  {
+   "kind": "item",
+   "era": 4,
+   "year": "2014",
+   "key": "DDP 개관",
+   "term": "동대문디자인플라자 · 설계 자하 하디드",
+   "fromSec": 16.165,
+   "durSec": 5.249,
+   "words": [
+    {
+     "text": "그리고",
+     "startMs": -142,
+     "endMs": 320
+    },
+    {
+     "text": "2014년",
+     "startMs": 330,
+     "endMs": 1227
+    },
+    {
+     "text": "은빛",
+     "startMs": 1355,
+     "endMs": 1576
+    },
+    {
+     "text": "건물",
+     "startMs": 1586,
+     "endMs": 1898
+    },
+    {
+     "text": "DDP가",
+     "startMs": 1908,
+     "endMs": 2322
+    },
+    {
+     "text": "들어서고",
+     "startMs": 2332,
+     "endMs": 2956
+    },
+    {
+     "text": "성벽과",
+     "startMs": 3066,
+     "endMs": 3496
+    },
+    {
+     "text": "이간수문은",
+     "startMs": 3506,
+     "endMs": 4090
+    },
+    {
+     "text": "공원으로",
+     "startMs": 4100,
+     "endMs": 4544
+    },
+    {
+     "text": "남았어요",
+     "startMs": 4554,
+     "endMs": 5420
+    }
+   ],
+   "from": 485,
+   "dur": 157
+  },
+  {
+   "kind": "tap",
+   "era": 4,
+   "year": "지금",
+   "fromSec": 21.414,
+   "durSec": 2.362,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -151,
+     "endMs": 934
+    },
+    {
+     "text": "화면",
+     "startMs": 1092,
+     "endMs": 1313
+    },
+    {
+     "text": "두",
+     "startMs": 1323,
+     "endMs": 1451
+    },
+    {
+     "text": "번",
+     "startMs": 1462,
+     "endMs": 1632
+    },
+    {
+     "text": "톡톡",
+     "startMs": 1643,
+     "endMs": 2379
+    }
+   ],
+   "from": 642,
+   "dur": 71
+  },
+  {
+   "kind": "outro",
+   "era": 4,
+   "year": "지금",
+   "fromSec": 23.776,
+   "durSec": 2.698,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -165,
+     "endMs": 616
+    },
+    {
+     "text": "구독",
+     "startMs": 724,
+     "endMs": 1086
+    },
+    {
+     "text": "알림",
+     "startMs": 1193,
+     "endMs": 1412
+    },
+    {
+     "text": "설정까지",
+     "startMs": 1422,
+     "endMs": 1952
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 1962,
+     "endMs": 2838
+    }
+   ],
+   "from": 713,
+   "dur": 99
+  }
+ ]
+}

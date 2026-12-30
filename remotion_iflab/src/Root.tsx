@@ -39,6 +39,9 @@ import { Top5 } from "./top5/Top5";
 import { Life5 } from "./life5/Life5";
 import { Superc } from "./superc/Superc";
 import { Jongmyo } from "./jongmyo/Jongmyo";
+import { Ddp, DdpPlate } from "./ddp/Ddp";
+import { DdpThumbPro } from "./ddp/ThumbPro";
+import ddp from "../public/ddp/timeline.json";
 import { JongmyoThumbPro } from "./jongmyo/ThumbPro";
 import jongmyo from "../public/jongmyo/timeline.json";
 import { SupercThumbPro } from "./superc/ThumbPro";
@@ -234,6 +237,14 @@ export const RemotionRoot = () => {
       <Composition id="JmPro-compare-v" component={JongmyoThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="JmPro-number-h" component={JongmyoThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="JmPro-number-v" component={JongmyoThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="DdPro-circle-h" component={DdpThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="DdPro-circle-v" component={DdpThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="DdPro-compare-h" component={DdpThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="DdPro-compare-v" component={DdpThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="DdPro-number-h" component={DdpThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="DdPro-number-v" component={DdpThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="DdpPlate" component={DdpPlate} durationInFrames={ddp.durationInFrames} fps={30} width={1080} height={1920} />
+      <Composition id="Ddp" component={Ddp} durationInFrames={ddp.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Jongmyo" component={Jongmyo} durationInFrames={jongmyo.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Superc" component={Superc} durationInFrames={superc.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Life5" component={Life5} durationInFrames={life5.durationInFrames} fps={30} width={1080} height={1920} />

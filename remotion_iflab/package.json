@@ -6,13 +6,20 @@
     "render": "remotion render Short out/short.mp4 --props=public/props.json --concurrency=100%"
   },
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.4",
     "@remotion/cli": "4.0.551",
     "@remotion/fonts": "4.0.551",
     "@remotion/google-fonts": "4.0.551",
     "@remotion/media": "4.0.551",
+    "@remotion/three": "^4.0.551",
+    "@types/three": "^0.171.0",
+    "n8ao": "^2.1.2",
+    "postprocessing": "^6.39.6",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "remotion": "4.0.551"
+    "remotion": "4.0.551",
+    "three": "^0.171.0"
   },
   "devDependencies": {
     "@types/react": "19.2.2",
