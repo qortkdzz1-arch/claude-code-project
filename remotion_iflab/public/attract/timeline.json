@@ -1,0 +1,305 @@
+{
+ "fps": 30,
+ "durationInFrames": 855,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "여자가 남자 볼 때 1순위는?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "vis": "rank",
+   "fromSec": 0.0,
+   "durSec": 2.997,
+   "words": [
+    {
+     "text": "여자가",
+     "startMs": -141,
+     "endMs": 445
+    },
+    {
+     "text": "남자",
+     "startMs": 458,
+     "endMs": 770
+    },
+    {
+     "text": "볼",
+     "startMs": 783,
+     "endMs": 958
+    },
+    {
+     "text": "때",
+     "startMs": 970,
+     "endMs": 1145
+    },
+    {
+     "text": "1순위",
+     "startMs": 1158,
+     "endMs": 1970
+    },
+    {
+     "text": "뭘까요",
+     "startMs": 1791,
+     "endMs": 3016
+    }
+   ],
+   "from": 0,
+   "dur": 90
+  },
+  {
+   "kind": "item",
+   "vis": "height",
+   "key": "약 21cm",
+   "term": "여성이 가장 만족한 키 차이 (대학생 650명 연구)",
+   "fromSec": 2.997,
+   "durSec": 5.408,
+   "words": [
+    {
+     "text": "키는",
+     "startMs": -157,
+     "endMs": 430
+    },
+    {
+     "text": "진짜",
+     "startMs": 442,
+     "endMs": 830
+    },
+    {
+     "text": "중요했어요",
+     "startMs": 842,
+     "endMs": 2005
+    },
+    {
+     "text": "약",
+     "startMs": 1639,
+     "endMs": 2126
+    },
+    {
+     "text": "21센티",
+     "startMs": 2139,
+     "endMs": 2889
+    },
+    {
+     "text": "큰",
+     "startMs": 2901,
+     "endMs": 3139
+    },
+    {
+     "text": "남자에게",
+     "startMs": 3151,
+     "endMs": 3801
+    },
+    {
+     "text": "가장",
+     "startMs": 3814,
+     "endMs": 4164
+    },
+    {
+     "text": "만족했거든요",
+     "startMs": 4176,
+     "endMs": 5339
+    }
+   ],
+   "from": 90,
+   "dur": 162
+  },
+  {
+   "kind": "item",
+   "vis": "strength",
+   "key": "70%",
+   "term": "넓은 어깨·팔 = 상체 힘 신호 (남성 몸 사진 평가 연구)",
+   "fromSec": 8.405,
+   "durSec": 4.103,
+   "words": [
+    {
+     "text": "몸",
+     "startMs": -150,
+     "endMs": 249
+    },
+    {
+     "text": "매력의",
+     "startMs": 262,
+     "endMs": 699
+    },
+    {
+     "text": "70%는",
+     "startMs": 712,
+     "endMs": 1912
+    },
+    {
+     "text": "힘세",
+     "startMs": 2024,
+     "endMs": 2524
+    },
+    {
+     "text": "보이는",
+     "startMs": 2537,
+     "endMs": 2962
+    },
+    {
+     "text": "상체였고요",
+     "startMs": 2974,
+     "endMs": 4099
+    }
+   ],
+   "from": 252,
+   "dur": 123
+  },
+  {
+   "kind": "twist",
+   "vis": "face",
+   "key": "얼굴",
+   "term": "전체 매력은 몸보다 얼굴이 더 잘 예측",
+   "fromSec": 12.508,
+   "durSec": 3.778,
+   "words": [
+    {
+     "text": "근데",
+     "startMs": -157,
+     "endMs": 380
+    },
+    {
+     "text": "몸보다",
+     "startMs": 392,
+     "endMs": 880
+    },
+    {
+     "text": "더",
+     "startMs": 892,
+     "endMs": 1117
+    },
+    {
+     "text": "센",
+     "startMs": 1130,
+     "endMs": 1342
+    },
+    {
+     "text": "게",
+     "startMs": 1355,
+     "endMs": 1492
+    },
+    {
+     "text": "있었어요",
+     "startMs": 1505,
+     "endMs": 2617
+    },
+    {
+     "text": "바로",
+     "startMs": 2522,
+     "endMs": 3034
+    },
+    {
+     "text": "얼굴",
+     "startMs": 3047,
+     "endMs": 3622
+    }
+   ],
+   "revealSec": 2.79,
+   "from": 375,
+   "dur": 114
+  },
+  {
+   "kind": "ask",
+   "vis": "rank2",
+   "fromSec": 16.286,
+   "durSec": 4.364,
+   "words": [
+    {
+     "text": "물론",
+     "startMs": -156,
+     "endMs": 518
+    },
+    {
+     "text": "사람마다",
+     "startMs": 530,
+     "endMs": 1080
+    },
+    {
+     "text": "다르죠",
+     "startMs": 1093,
+     "endMs": 1743
+    },
+    {
+     "text": "여러분",
+     "startMs": 2655,
+     "endMs": 3293
+    },
+    {
+     "text": "1순위는요",
+     "startMs": 3305,
+     "endMs": 4305
+    }
+   ],
+   "from": 489,
+   "dur": 131
+  },
+  {
+   "kind": "tap",
+   "vis": "rank2",
+   "fromSec": 20.65,
+   "durSec": 2.878,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -116,
+     "endMs": 1158
+    },
+    {
+     "text": "화면",
+     "startMs": 1258,
+     "endMs": 1771
+    },
+    {
+     "text": "두",
+     "startMs": 1783,
+     "endMs": 1933
+    },
+    {
+     "text": "번",
+     "startMs": 1946,
+     "endMs": 2146
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2158,
+     "endMs": 2771
+    }
+   ],
+   "from": 620,
+   "dur": 86
+  },
+  {
+   "kind": "outro",
+   "vis": "rank2",
+   "fromSec": 23.528,
+   "durSec": 4.358,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "구독",
+     "startMs": 1197,
+     "endMs": 2072
+    },
+    {
+     "text": "알림",
+     "startMs": 2172,
+     "endMs": 2660
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2672,
+     "endMs": 3322
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 3335,
+     "endMs": 4410
+    }
+   ],
+   "from": 706,
+   "dur": 149
+  }
+ ]
+}
