@@ -1,0 +1,472 @@
+{
+ "fps": 30,
+ "durationInFrames": 1129,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "오마카세 vs 파인다이닝, 뭐가 다를까?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.45,
+   "words": [
+    {
+     "text": "오마카세랑",
+     "startMs": -184,
+     "endMs": 630
+    },
+    {
+     "text": "파인다이닝",
+     "startMs": 640,
+     "endMs": 1467
+    },
+    {
+     "text": "같은",
+     "startMs": 1576,
+     "endMs": 1795
+    },
+    {
+     "text": "말일까요",
+     "startMs": 1805,
+     "endMs": 2576
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 2775,
+     "endMs": 3403
+    }
+   ],
+   "from": 0,
+   "dur": 104
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "오마카세",
+   "fromSec": 3.45,
+   "durSec": 5.142,
+   "words": [
+    {
+     "text": "오마카세는",
+     "startMs": -171,
+     "endMs": 713
+    },
+    {
+     "text": "일본어로",
+     "startMs": 724,
+     "endMs": 1193
+    },
+    {
+     "text": "맡긴다'는",
+     "startMs": 1213,
+     "endMs": 1745
+    },
+    {
+     "text": "뜻",
+     "startMs": 1755,
+     "endMs": 2350
+    },
+    {
+     "text": "셰프가",
+     "startMs": 2540,
+     "endMs": 2860
+    },
+    {
+     "text": "그날",
+     "startMs": 2871,
+     "endMs": 3131
+    },
+    {
+     "text": "들어온",
+     "startMs": 3142,
+     "endMs": 3454
+    },
+    {
+     "text": "제철",
+     "startMs": 3465,
+     "endMs": 3798
+    },
+    {
+     "text": "재료로",
+     "startMs": 3808,
+     "endMs": 4163
+    },
+    {
+     "text": "순서를",
+     "startMs": 4173,
+     "endMs": 4558
+    },
+    {
+     "text": "정해요",
+     "startMs": 4569,
+     "endMs": 5298
+    }
+   ],
+   "from": 104,
+   "dur": 154
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "카운터",
+   "fromSec": 8.592,
+   "durSec": 5.877,
+   "words": [
+    {
+     "text": "카운터",
+     "startMs": -175,
+     "endMs": 371
+    },
+    {
+     "text": "바로",
+     "startMs": 381,
+     "endMs": 613
+    },
+    {
+     "text": "앞에서",
+     "startMs": 623,
+     "endMs": 939
+    },
+    {
+     "text": "셰프가",
+     "startMs": 950,
+     "endMs": 1328
+    },
+    {
+     "text": "한",
+     "startMs": 1339,
+     "endMs": 1486
+    },
+    {
+     "text": "점씩",
+     "startMs": 1497,
+     "endMs": 1791
+    },
+    {
+     "text": "쥐어",
+     "startMs": 1802,
+     "endMs": 2023
+    },
+    {
+     "text": "주면",
+     "startMs": 2033,
+     "endMs": 2475
+    },
+    {
+     "text": "바로",
+     "startMs": 2625,
+     "endMs": 2778
+    },
+    {
+     "text": "먹는",
+     "startMs": 2788,
+     "endMs": 3052
+    },
+    {
+     "text": "게",
+     "startMs": 3062,
+     "endMs": 3220
+    },
+    {
+     "text": "규칙이죠",
+     "startMs": 3230,
+     "endMs": 3979
+    },
+    {
+     "text": "밥",
+     "startMs": 4130,
+     "endMs": 4264
+    },
+    {
+     "text": "온도까지",
+     "startMs": 4274,
+     "endMs": 4779
+    },
+    {
+     "text": "맛의",
+     "startMs": 4790,
+     "endMs": 5105
+    },
+    {
+     "text": "일부거든요",
+     "startMs": 5116,
+     "endMs": 5905
+    }
+   ],
+   "from": 258,
+   "dur": 176
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "파인다이닝",
+   "fromSec": 14.469,
+   "durSec": 6.971,
+   "words": [
+    {
+     "text": "파인다이닝은",
+     "startMs": -188,
+     "endMs": 793
+    },
+    {
+     "text": "고급",
+     "startMs": 804,
+     "endMs": 1190
+    },
+    {
+     "text": "레스토랑",
+     "startMs": 1201,
+     "endMs": 1697
+    },
+    {
+     "text": "전체를",
+     "startMs": 1708,
+     "endMs": 2116
+    },
+    {
+     "text": "말해요",
+     "startMs": 2127,
+     "endMs": 2686
+    },
+    {
+     "text": "미리",
+     "startMs": 2845,
+     "endMs": 3038
+    },
+    {
+     "text": "짠",
+     "startMs": 3049,
+     "endMs": 3236
+    },
+    {
+     "text": "코스를",
+     "startMs": 3247,
+     "endMs": 3644
+    },
+    {
+     "text": "주방에서",
+     "startMs": 3655,
+     "endMs": 4130
+    },
+    {
+     "text": "완성해",
+     "startMs": 4141,
+     "endMs": 4516
+    },
+    {
+     "text": "서버가",
+     "startMs": 4527,
+     "endMs": 4835
+    },
+    {
+     "text": "내오고",
+     "startMs": 4846,
+     "endMs": 5428
+    },
+    {
+     "text": "와인",
+     "startMs": 5545,
+     "endMs": 5752
+    },
+    {
+     "text": "페어링도",
+     "startMs": 5763,
+     "endMs": 6237
+    },
+    {
+     "text": "곁들이죠",
+     "startMs": 6248,
+     "endMs": 6976
+    }
+   ],
+   "from": 434,
+   "dur": 209
+  },
+  {
+   "kind": "twist",
+   "fromSec": 21.44,
+   "durSec": 8.459,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -159,
+     "endMs": 239
+    },
+    {
+     "text": "둘은",
+     "startMs": 249,
+     "endMs": 518
+    },
+    {
+     "text": "반대말일까요",
+     "startMs": 528,
+     "endMs": 1555
+    },
+    {
+     "text": "아니요",
+     "startMs": 1580,
+     "endMs": 2325
+    },
+    {
+     "text": "오마카세는",
+     "startMs": 2505,
+     "endMs": 3160
+    },
+    {
+     "text": "주문",
+     "startMs": 3171,
+     "endMs": 3493
+    },
+    {
+     "text": "방식",
+     "startMs": 3504,
+     "endMs": 4084
+    },
+    {
+     "text": "파인다이닝은",
+     "startMs": 4202,
+     "endMs": 4835
+    },
+    {
+     "text": "식당",
+     "startMs": 4846,
+     "endMs": 5415
+    },
+    {
+     "text": "등급이라",
+     "startMs": 5426,
+     "endMs": 6090
+    },
+    {
+     "text": "고급",
+     "startMs": 6207,
+     "endMs": 6460
+    },
+    {
+     "text": "오마카세는",
+     "startMs": 6471,
+     "endMs": 7182
+    },
+    {
+     "text": "파인다이닝이기도",
+     "startMs": 7193,
+     "endMs": 8049
+    },
+    {
+     "text": "해요",
+     "startMs": 8060,
+     "endMs": 8616
+    }
+   ],
+   "revealSec": 1.78,
+   "from": 643,
+   "dur": 254
+  },
+  {
+   "kind": "tap",
+   "fromSec": 29.899,
+   "durSec": 2.223,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -139,
+     "endMs": 878
+    },
+    {
+     "text": "화면",
+     "startMs": 1027,
+     "endMs": 1233
+    },
+    {
+     "text": "두",
+     "startMs": 1243,
+     "endMs": 1363
+    },
+    {
+     "text": "번",
+     "startMs": 1373,
+     "endMs": 1532
+    },
+    {
+     "text": "톡톡",
+     "startMs": 1542,
+     "endMs": 2233
+    }
+   ],
+   "from": 897,
+   "dur": 67
+  },
+  {
+   "kind": "outro",
+   "fromSec": 32.122,
+   "durSec": 2.562,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -154,
+     "endMs": 586
+    },
+    {
+     "text": "구독",
+     "startMs": 688,
+     "endMs": 1030
+    },
+    {
+     "text": "알림",
+     "startMs": 1132,
+     "endMs": 1339
+    },
+    {
+     "text": "설정까지",
+     "startMs": 1349,
+     "endMs": 1850
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 1860,
+     "endMs": 2690
+    }
+   ],
+   "from": 964,
+   "dur": 77
+  },
+  {
+   "kind": "newyear",
+   "fromSec": 34.685,
+   "durSec": 2.347,
+   "words": [
+    {
+     "text": "그리고",
+     "startMs": -180,
+     "endMs": 319
+    },
+    {
+     "text": "여러분",
+     "startMs": 330,
+     "endMs": 926
+    },
+    {
+     "text": "새해",
+     "startMs": 1051,
+     "endMs": 1240
+    },
+    {
+     "text": "복",
+     "startMs": 1251,
+     "endMs": 1432
+    },
+    {
+     "text": "많이",
+     "startMs": 1442,
+     "endMs": 1655
+    },
+    {
+     "text": "받으세요",
+     "startMs": 1666,
+     "endMs": 2464
+    }
+   ],
+   "from": 1041,
+   "dur": 88
+  }
+ ]
+}

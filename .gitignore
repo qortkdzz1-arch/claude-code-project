@@ -31,3 +31,10 @@ sleep_space_1h/잠들때까지_우주여행_1시간.mp4
 
 # Owner voice sample: never commit (public repo, enables voice cloning)
 voice/
+
+# user-supplied personal photos and the video made from them (repo is public)
+remotion_iflab/public/omakase/photos/
+shorts_omakase/*.mp4
+remotion_iflab/out/omakase*.mp4
+shorts_omakase/thumbnails/
+shorts_omakase/thumbnail_*.png
