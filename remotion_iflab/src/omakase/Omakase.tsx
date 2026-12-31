@@ -10,7 +10,7 @@ import timeline from "../../public/omakase/timeline.json";
 type Scene = { kind: string; id?: number; from: number; dur: number; words: Word[] };
 const SC = timeline.scenes as Scene[];
 const S = (k: string, id?: number) => SC.find((s) => s.kind === k && (id === undefined || s.id === id))!;
-const HOOK = S("hook"), I1 = S("item", 1), I2 = S("item", 2), I3 = S("item", 3), TW = S("twist"), TAP = S("tap"), OUT = S("outro"), NY = S("newyear");
+const HOOK = S("hook"), I1 = S("item", 1), I2 = S("item", 2), I3 = S("item", 3), TW = S("twist"), CTA = S("cta"), TAP = S("tap"), OUT = S("outro"), NY = S("newyear");
 const W = (s: Scene, p: string, fb: number) => {
   const w = s.words.find((x) => x.text.startsWith(p));
   return s.from + (w ? Math.round((w.startMs / 1000) * 30) : fb);
@@ -136,7 +136,7 @@ const Twist: React.FC<{ g: number }> = ({ g }) => {
   const lx = 540 - 200 + 80 * merge, rx = 540 + 200 - 80 * merge;
   return (
     <AbsoluteFill>
-      <Photo n={1} g={g} a={TW.from} b={TAP.from} from={[1.1, 0, -20]} to={[1.2, 0, -60]} blur={18} dim={0.45} />
+      <Photo n={1} g={g} a={TW.from} b={CTA.from} from={[1.1, 0, -20]} to={[1.2, 0, -60]} blur={18} dim={0.45} />
       <svg width={1080} height={1920} style={{ position: "absolute" }}>
         <g opacity={sp(g, pWay)}><circle cx={lx} cy={1000} r={260} fill="rgba(47,138,110,0.55)" stroke="#fff" strokeWidth={6} /></g>
         <g opacity={sp(g, pGrade)}><circle cx={rx} cy={1000} r={260} fill="rgba(200,150,40,0.5)" stroke="#fff" strokeWidth={6} /></g>
@@ -148,6 +148,44 @@ const Twist: React.FC<{ g: number }> = ({ g }) => {
         <div style={{ fontFamily: TITLE, fontSize: 54, color: "#1b1b1f", background: GOLD, padding: "8px 26px", borderRadius: 16, border: "4px solid #fff" }}>고급 오마카세 = 둘 다!</div>
       </div>
       <Chip title="반대말 아님!" s={sp(g, pNoTw)} color="rgba(200,45,30,0.9)" />
+    </AbsoluteFill>
+  );
+};
+const Poll: React.FC<{ g: number }> = ({ g }) => {
+  const card = (n: number | null, label: string, color: string, i: number) => {
+    const k = sp(g, CTA.from + 4 + i * 6, 11);
+    return (
+      <div style={{ scale: 0.6 + 0.4 * k, opacity: k, width: 430, height: 620, borderRadius: 36, overflow: "hidden", border: `8px solid ${color}`, position: "relative", background: "#1b1b1f", boxShadow: "0 12px 0 rgba(0,0,0,0.4)" }}>
+        {n ? <Img src={photo(n)} style={{ width: 465, height: 620, objectFit: "cover", marginLeft: -18 }} /> : (
+          <svg width={430} height={620}>
+            <rect width={430} height={620} fill="#24232a" />
+            <ellipse cx={215} cy={360} rx={170} ry={70} fill="#fff" stroke="#d8d4ca" strokeWidth={5} />
+            <ellipse cx={205} cy={348} rx={60} ry={24} fill="#9a5a3a" />
+            <ellipse cx={205} cy={334} rx={42} ry={12} fill="#5f8d4b" />
+            {[[120, 370], [300, 365], [270, 395]].map(([x, y], j) => <circle key={j} cx={x} cy={y} r={7} fill={j % 2 ? "#b8322a" : "#e8c46a"} />)}
+            <path d="M330 180 Q322 250 350 270 Q378 250 370 180Z" fill="#7a1630" stroke="#e9e6df" strokeWidth={4} />
+            <rect x={347} y={270} width={6} height={60} fill="#e9e6df" />
+          </svg>
+        )}
+        <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, padding: "14px 0", textAlign: "center", fontFamily: TITLE, fontSize: 58, color: "#fff", background: color }}>{label}</div>
+      </div>
+    );
+  };
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 50%, #2b2a30, #0f0f12 75%)" }}>
+      <div style={{ position: "absolute", top: 250, width: "100%", textAlign: "center", lineHeight: 1.1, opacity: sp(g, CTA.from + 2) }}>
+        <Stroked color={C.white} stroke={10} style={{ fontFamily: TITLE, fontSize: 76 }}>시청자분들은</Stroked>
+        <br />
+        <Stroked color={C.yellow} stroke={11} style={{ fontFamily: TITLE, fontSize: 88 }}>어느 쪽이 더 좋아요?</Stroked>
+      </div>
+      <div style={{ position: "absolute", top: 560, left: 0, right: 0, display: "flex", justifyContent: "center", gap: 40 }}>
+        {card(6, "🍣 오마카세", "#2f8a6e", 0)}
+        {card(null, "🍷 파인다이닝", "#b07a1e", 1)}
+      </div>
+      <div style={{ position: "absolute", top: 600 + 330 - 70, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: sp(g, CTA.from + 14) }}>
+        <div style={{ fontFamily: TITLE, fontSize: 80, color: "#fff", background: RED, borderRadius: 999, width: 140, height: 140, display: "flex", alignItems: "center", justifyContent: "center", border: "6px solid #fff" }}>VS</div>
+      </div>
+      <div style={{ position: "absolute", top: 1230, left: 0, right: 0, textAlign: "center", fontFamily: TITLE, fontSize: 52, color: "#fff", opacity: sp(g, W(CTA, "선호하세요", 44)) }}>💬 댓글로 골라 주세요!</div>
     </AbsoluteFill>
   );
 };
@@ -182,7 +220,8 @@ const shots: Shot[] = [
   { from: pEat - 6, to: pRice - 6, el: (g) => <Shot2b g={g} /> },
   { from: pRice - 6, to: I3.from, el: (g) => <Shot2c g={g} /> },
   { from: I3.from, to: TW.from, el: (g) => <FineDining g={g} /> },
-  { from: TW.from, to: TAP.from, el: (g) => <Twist g={g} /> },
+  { from: TW.from, to: CTA.from, el: (g) => <Twist g={g} /> },
+  { from: CTA.from, to: TAP.from, el: (g) => <Poll g={g} /> },
   { from: TAP.from, to: NY.from, el: (g) => <End g={g} /> },
   { from: NY.from, to: NY.from + NY.dur, el: (g) => <NewYear g={g} /> },
 ];
@@ -196,7 +235,7 @@ const ShotView: React.FC<{ shot: Shot; first: boolean }> = ({ shot, first }) => 
 };
 const Title: React.FC = () => {
   const f = useCurrentFrame();
-  if (f >= TAP.from) return null;
+  if (f >= CTA.from) return null;
   const big = f < HOOK.dur;
   return (
     <div style={{ position: "absolute", top: 190, width: 1080, textAlign: "center", fontFamily: TITLE, lineHeight: 1.08 }}>
@@ -210,7 +249,7 @@ const Title: React.FC = () => {
 const CaptionLayer: React.FC = () => {
   const f = useCurrentFrame();
   const s = SC.find((x) => f >= x.from && f < x.from + x.dur);
-  if (!s || s.kind === "outro" || s.kind === "newyear") return null;
+  if (!s || s.kind === "outro" || s.kind === "newyear" || s.kind === "cta") return null;
   return (
     <Sequence from={s.from} durationInFrames={s.dur} layout="none">
       <Captions words={s.words} y={1300} />

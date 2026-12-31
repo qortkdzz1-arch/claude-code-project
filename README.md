@@ -10,7 +10,7 @@
 - `shorts_genes9/`: 엄마 아빠한테 물려받은 9가지 (Remotion으로 만든 첫 쇼츠, 48.6초)
   - `유전_9가지_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
-- `shorts_omakase/`: 오마카세 vs 파인다이닝 (사용자 사진 8장 사용, 37.7초, 새해 인사 엔딩). 개인 사진·영상·썸네일은 공개 저장소라 git 제외
+- `shorts_omakase/`: 오마카세 vs 파인다이닝 (사용자 사진 8장 사용, 39.8초, 시청자 질문 + 새해 인사 엔딩). 개인 사진·영상·썸네일은 공개 저장소라 git 제외
   - `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/omakase/`
 - `shorts_ddp/`: DDP 자리, 원래 뭐가 있었을까? (3D 타임랩스, 27.1초, 썸네일 3종)
   - mp4, `thumbnails/`, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/ddp/`, 3D 키트 `remotion_iflab/src/kit/`

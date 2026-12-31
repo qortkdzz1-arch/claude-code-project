@@ -1,59 +1,65 @@
 {
- "target_rate": 7.45,
+ "target_rate": 7.48,
  "segments": [
   {
    "text": "오마카세랑 파인다이닝, 같은 말일까요? 아닙",
    "rate_before": 7.38,
-   "tempo": 1.009,
+   "tempo": 1.014,
    "gain_db": -0.2
   },
   {
    "text": "오마카세는 일본어로 '맡긴다'는 뜻. 셰프가",
    "rate_before": 7.45,
-   "tempo": 1.0,
-   "gain_db": 0.0
+   "tempo": 1.005,
+   "gain_db": -0.1
   },
   {
    "text": "카운터 바로 앞에서 셰프가 한 점씩 쥐어 주",
    "rate_before": 7.52,
-   "tempo": 0.99,
+   "tempo": 0.995,
    "gain_db": 0.6
   },
   {
    "text": "파인다이닝은 고급 레스토랑 전체를 말해요. ",
    "rate_before": 7.88,
-   "tempo": 0.945,
-   "gain_db": 0.3
+   "tempo": 0.949,
+   "gain_db": 0.2
   },
   {
    "text": "그럼 둘은 반대말일까요?",
    "rate_before": 7.13,
-   "tempo": 1.045,
-   "gain_db": -0.4
+   "tempo": 1.05,
+   "gain_db": -0.5
   },
   {
    "text": "아니요! 오마카세는 주문 방식, 파인다이닝은",
    "rate_before": 7.94,
-   "tempo": 0.937,
-   "gain_db": 1.3
+   "tempo": 0.942,
+   "gain_db": 1.2
+  },
+  {
+   "text": "시청자분들은 어느 쪽을 더 선호하세요?",
+   "rate_before": 7.54,
+   "tempo": 0.992,
+   "gain_db": 0.1
   },
   {
    "text": "유익하셨다면, 화면 두 번 톡톡!",
    "rate_before": 7.14,
-   "tempo": 1.044,
-   "gain_db": -0.5
+   "tempo": 1.049,
+   "gain_db": -0.6
   },
   {
    "text": "좋아요, 구독, 알림 설정까지 부탁해요!",
    "rate_before": 6.82,
    "tempo": 1.08,
-   "gain_db": 1.1
+   "gain_db": 1.0
   },
   {
    "text": "그리고 여러분, 새해 복 많이 받으세요!",
    "rate_before": 7.61,
-   "tempo": 0.979,
-   "gain_db": -1.4
+   "tempo": 0.984,
+   "gain_db": -1.5
   }
  ]
 }
