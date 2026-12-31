@@ -41,6 +41,9 @@ import { Superc } from "./superc/Superc";
 import { Jongmyo } from "./jongmyo/Jongmyo";
 import { Omakase } from "./omakase/Omakase";
 import { Sunright } from "./sunright/Sunright";
+import { WomenPick } from "./womenpick/WomenPick";
+import { WomenPickThumbPro } from "./womenpick/ThumbPro";
+import womenpick from "../public/womenpick/timeline.json";
 import { SunrightThumbPro } from "./sunright/ThumbPro";
 import sunright from "../public/sunright/timeline.json";
 import { OmakaseThumbPro } from "./omakase/ThumbPro";
@@ -263,6 +266,13 @@ export const RemotionRoot = () => {
       <Composition id="SrPro-compare-v" component={SunrightThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="SrPro-number-h" component={SunrightThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="SrPro-number-v" component={SunrightThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="WpPro-circle-h" component={WomenPickThumbPro} defaultProps={{ variant: "circle" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="WpPro-circle-v" component={WomenPickThumbPro} defaultProps={{ variant: "circle" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="WpPro-compare-h" component={WomenPickThumbPro} defaultProps={{ variant: "compare" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="WpPro-compare-v" component={WomenPickThumbPro} defaultProps={{ variant: "compare" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="WpPro-number-h" component={WomenPickThumbPro} defaultProps={{ variant: "number" as const, o: "h" as const }} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="WpPro-number-v" component={WomenPickThumbPro} defaultProps={{ variant: "number" as const, o: "v" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="WomenPick" component={WomenPick} durationInFrames={womenpick.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Sunright" component={Sunright} durationInFrames={sunright.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Omakase" component={Omakase} durationInFrames={omakase.durationInFrames} fps={30} width={1080} height={1920} />
       <Composition id="Jongmyo" component={Jongmyo} durationInFrames={jongmyo.durationInFrames} fps={30} width={1080} height={1920} />

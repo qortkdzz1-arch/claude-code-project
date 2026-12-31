@@ -1,0 +1,402 @@
+{
+ "fps": 30,
+ "durationInFrames": 947,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "여자가 남자 볼 때 1순위는?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.588,
+   "words": [
+    {
+     "text": "여자들이",
+     "startMs": -159,
+     "endMs": 425
+    },
+    {
+     "text": "남자",
+     "startMs": 436,
+     "endMs": 729
+    },
+    {
+     "text": "볼",
+     "startMs": 739,
+     "endMs": 896
+    },
+    {
+     "text": "때",
+     "startMs": 906,
+     "endMs": 1053
+    },
+    {
+     "text": "1순위",
+     "startMs": 1063,
+     "endMs": 1736
+    },
+    {
+     "text": "얼굴일까요",
+     "startMs": 1846,
+     "endMs": 2720
+    },
+    {
+     "text": "키일까요",
+     "startMs": 2920,
+     "endMs": 3711
+    }
+   ],
+   "from": 0,
+   "dur": 108
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "1위 키",
+   "fromSec": 3.588,
+   "durSec": 4.74,
+   "words": [
+    {
+     "text": "미혼남녀",
+     "startMs": -172,
+     "endMs": 483
+    },
+    {
+     "text": "만",
+     "startMs": 493,
+     "endMs": 676
+    },
+    {
+     "text": "4천여",
+     "startMs": 685,
+     "endMs": 1013
+    },
+    {
+     "text": "명",
+     "startMs": 1023,
+     "endMs": 1177
+    },
+    {
+     "text": "조사에서",
+     "startMs": 1187,
+     "endMs": 1836
+    },
+    {
+     "text": "여성이",
+     "startMs": 1938,
+     "endMs": 2188
+    },
+    {
+     "text": "꼽은",
+     "startMs": 2198,
+     "endMs": 2478
+    },
+    {
+     "text": "1순위는",
+     "startMs": 2487,
+     "endMs": 2998
+    },
+    {
+     "text": "키",
+     "startMs": 3008,
+     "endMs": 3373
+    },
+    {
+     "text": "33%였어요",
+     "startMs": 3475,
+     "endMs": 4880
+    }
+   ],
+   "from": 108,
+   "dur": 142
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "2·3위",
+   "fromSec": 8.328,
+   "durSec": 4.458,
+   "words": [
+    {
+     "text": "2위는",
+     "startMs": -147,
+     "endMs": 354
+    },
+    {
+     "text": "몸매",
+     "startMs": 363,
+     "endMs": 901
+    },
+    {
+     "text": "28%",
+     "startMs": 1002,
+     "endMs": 1975
+    },
+    {
+     "text": "3위는",
+     "startMs": 2077,
+     "endMs": 2447
+    },
+    {
+     "text": "피부",
+     "startMs": 2456,
+     "endMs": 2956
+    },
+    {
+     "text": "18%였고요",
+     "startMs": 3058,
+     "endMs": 4514
+    }
+   ],
+   "from": 250,
+   "dur": 134
+  },
+  {
+   "kind": "twist",
+   "fromSec": 12.787,
+   "durSec": 6.697,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -178,
+     "endMs": 263
+    },
+    {
+     "text": "어깨는요",
+     "startMs": 274,
+     "endMs": 1015
+    },
+    {
+     "text": "몸에서",
+     "startMs": 1066,
+     "endMs": 1604
+    },
+    {
+     "text": "가장",
+     "startMs": 1614,
+     "endMs": 1945
+    },
+    {
+     "text": "매력적인",
+     "startMs": 1956,
+     "endMs": 2463
+    },
+    {
+     "text": "부위를",
+     "startMs": 2473,
+     "endMs": 2805
+    },
+    {
+     "text": "묻자",
+     "startMs": 2815,
+     "endMs": 3343
+    },
+    {
+     "text": "20",
+     "startMs": 3452,
+     "endMs": 3899
+    },
+    {
+     "text": "30대",
+     "startMs": 4009,
+     "endMs": 4394
+    },
+    {
+     "text": "여성",
+     "startMs": 4404,
+     "endMs": 4673
+    },
+    {
+     "text": "절반",
+     "startMs": 4683,
+     "endMs": 4994
+    },
+    {
+     "text": "가까이가",
+     "startMs": 5004,
+     "endMs": 5532
+    },
+    {
+     "text": "어깨를",
+     "startMs": 5543,
+     "endMs": 5915
+    },
+    {
+     "text": "꼽았어요",
+     "startMs": 5926,
+     "endMs": 6795
+    }
+   ],
+   "revealSec": 1.286,
+   "from": 384,
+   "dur": 200
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "조사마다 다름",
+   "fromSec": 19.483,
+   "durSec": 4.5,
+   "words": [
+    {
+     "text": "다만",
+     "startMs": -163,
+     "endMs": 326
+    },
+    {
+     "text": "다른",
+     "startMs": 336,
+     "endMs": 597
+    },
+    {
+     "text": "조사에선",
+     "startMs": 607,
+     "endMs": 1190
+    },
+    {
+     "text": "키",
+     "startMs": 1201,
+     "endMs": 1492
+    },
+    {
+     "text": "바로",
+     "startMs": 1789,
+     "endMs": 1975
+    },
+    {
+     "text": "다음이",
+     "startMs": 1985,
+     "endMs": 2339
+    },
+    {
+     "text": "얼굴이라",
+     "startMs": 2350,
+     "endMs": 2954
+    },
+    {
+     "text": "둘",
+     "startMs": 3069,
+     "endMs": 3213
+    },
+    {
+     "text": "다",
+     "startMs": 3223,
+     "endMs": 3338
+    },
+    {
+     "text": "놓칠",
+     "startMs": 3348,
+     "endMs": 3682
+    },
+    {
+     "text": "수",
+     "startMs": 3692,
+     "endMs": 3786
+    },
+    {
+     "text": "없겠네요",
+     "startMs": 3796,
+     "endMs": 4619
+    }
+   ],
+   "from": 584,
+   "dur": 135
+  },
+  {
+   "kind": "cta",
+   "fromSec": 23.983,
+   "durSec": 1.928,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -189,
+     "endMs": 478
+    },
+    {
+     "text": "뭐가",
+     "startMs": 490,
+     "endMs": 773
+    },
+    {
+     "text": "제일",
+     "startMs": 784,
+     "endMs": 1044
+    },
+    {
+     "text": "중요한가요",
+     "startMs": 1056,
+     "endMs": 2086
+    }
+   ],
+   "from": 719,
+   "dur": 58
+  },
+  {
+   "kind": "tap",
+   "fromSec": 25.911,
+   "durSec": 2.352,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -151,
+     "endMs": 932
+    },
+    {
+     "text": "화면",
+     "startMs": 1090,
+     "endMs": 1310
+    },
+    {
+     "text": "두",
+     "startMs": 1321,
+     "endMs": 1448
+    },
+    {
+     "text": "번",
+     "startMs": 1459,
+     "endMs": 1629
+    },
+    {
+     "text": "톡톡",
+     "startMs": 1639,
+     "endMs": 2374
+    }
+   ],
+   "from": 777,
+   "dur": 71
+  },
+  {
+   "kind": "outro",
+   "fromSec": 28.263,
+   "durSec": 2.695,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -164,
+     "endMs": 615
+    },
+    {
+     "text": "구독",
+     "startMs": 722,
+     "endMs": 1083
+    },
+    {
+     "text": "알림",
+     "startMs": 1191,
+     "endMs": 1409
+    },
+    {
+     "text": "설정까지",
+     "startMs": 1419,
+     "endMs": 1947
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 1958,
+     "endMs": 2832
+    }
+   ],
+   "from": 848,
+   "dur": 99
+  }
+ ]
+}
