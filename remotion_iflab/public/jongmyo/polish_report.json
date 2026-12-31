@@ -1,0 +1,53 @@
+{
+ "target_rate": 7.34,
+ "segments": [
+  {
+   "text": "왕이 죽을 때마다 길어진 건물이, 서울 한복",
+   "rate_before": 7.69,
+   "tempo": 0.954,
+   "gain_db": 1.0
+  },
+  {
+   "text": "바로 조선 왕실의 사당, 종묘의 정전. 왕과",
+   "rate_before": 7.24,
+   "tempo": 1.013,
+   "gain_db": -0.5
+  },
+  {
+   "text": "처음엔 7칸이었는데, 모실 분이 늘 때마다 ",
+   "rate_before": 7.37,
+   "tempo": 0.995,
+   "gain_db": 0.2
+  },
+  {
+   "text": "그럼 끝없이 길어졌을까요?",
+   "rate_before": 7.3,
+   "tempo": 1.005,
+   "gain_db": 1.5
+  },
+  {
+   "text": "아니요! 자리가 모자라면, 일부 신주를 바로",
+   "rate_before": 7.48,
+   "tempo": 0.981,
+   "gain_db": -1.1
+  },
+  {
+   "text": "그렇게 늘어난 길이가 약 101미터. 지붕이",
+   "rate_before": 8.08,
+   "tempo": 0.92,
+   "gain_db": 0.6
+  },
+  {
+   "text": "여러분은 이 건물, 직접 보셨나요?",
+   "rate_before": 6.73,
+   "tempo": 1.08,
+   "gain_db": -0.7
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.046,
+   "gain_db": -0.2
+  }
+ ]
+}

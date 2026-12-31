@@ -1,0 +1,59 @@
+{
+ "target_rate": 7.4,
+ "segments": [
+  {
+   "text": "운동화 맨 위에 남는 이 구멍, 장식이 아닙",
+   "rate_before": 7.01,
+   "tempo": 1.056,
+   "gain_db": -0.5
+  },
+  {
+   "text": "대부분 이 구멍은 그냥 비워 두는데요.",
+   "rate_before": 7.08,
+   "tempo": 1.045,
+   "gain_db": 0.4
+  },
+  {
+   "text": "그러면 걷거나 달릴 때 뒤꿈치가 들썩이면서,",
+   "rate_before": 7.4,
+   "tempo": 1.0,
+   "gain_db": 0.7
+  },
+  {
+   "text": "그럼 이 구멍은?",
+   "rate_before": 6.12,
+   "tempo": 1.08,
+   "gain_db": 0.0
+  },
+  {
+   "text": "뒤꿈치를 꽉 잡아 주는, 힐락 구멍입니다!",
+   "rate_before": 7.41,
+   "tempo": 0.998,
+   "gain_db": -0.6
+  },
+  {
+   "text": "같은 쪽 구멍에 끈을 넣어 작은 고리를 만들",
+   "rate_before": 7.69,
+   "tempo": 0.962,
+   "gain_db": -0.7
+  },
+  {
+   "text": "단, 너무 세게 당기면 발등이 아프니까, 손",
+   "rate_before": 7.44,
+   "tempo": 0.994,
+   "gain_db": 0.2
+  },
+  {
+   "text": "지금 신발장 가서 바로 해 보세요! 운동하는",
+   "rate_before": 7.85,
+   "tempo": 0.942,
+   "gain_db": -1.1
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요, 알림 설정까지 ",
+   "rate_before": 7.28,
+   "tempo": 1.016,
+   "gain_db": 0.2
+  }
+ ]
+}

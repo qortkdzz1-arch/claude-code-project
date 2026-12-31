@@ -1,0 +1,53 @@
+{
+ "target_rate": 7.06,
+ "segments": [
+  {
+   "text": "동네 빌라 꼭대기, 왜 계단처럼 깎여 있을까",
+   "rate_before": 6.99,
+   "tempo": 1.01,
+   "gain_db": 1.5
+  },
+  {
+   "text": "멋도 실수도 아닌, 일조권 사선제한 때문이에",
+   "rate_before": 7.57,
+   "tempo": 0.933,
+   "gain_db": -0.5
+  },
+  {
+   "text": "건물이 높아질수록 북쪽 경계선에서 더 물려 ",
+   "rate_before": 7.9,
+   "tempo": 0.92,
+   "gain_db": 0.5
+  },
+  {
+   "text": "그럼 남쪽은요?",
+   "rate_before": 6.79,
+   "tempo": 1.04,
+   "gain_db": -0.9
+  },
+  {
+   "text": "남쪽엔 이 규칙이 없어서, 깎인 쪽이 바로 ",
+   "rate_before": 6.98,
+   "tempo": 1.012,
+   "gain_db": -0.0
+  },
+  {
+   "text": "여러분 동네 빌라는 어느 쪽이 깎였나요?",
+   "rate_before": 7.42,
+   "tempo": 0.951,
+   "gain_db": 0.0
+  },
+  {
+   "text": "유익하셨다면, 화면 두 번 톡톡!",
+   "rate_before": 7.14,
+   "tempo": 0.99,
+   "gain_db": -0.5
+  },
+  {
+   "text": "좋아요, 구독, 알림 설정까지 부탁해요!",
+   "rate_before": 6.82,
+   "tempo": 1.035,
+   "gain_db": 1.2
+  }
+ ]
+}

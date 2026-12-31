@@ -1,6 +1,7 @@
 """Prepare a Short for Remotion: narration (edge-tts + word timings), BGM, SFX, mix, timeline.json.
 
 Usage: python3 scripts/prep_short.py ../shorts_genes9/script.json public/genes9 [voice]
+       voice "me" = the channel owner's own cloned voice (tools/myvoice_tts.py, skill my-voice)
 Writes <out>/mix.wav (loudnorm -14 LUFS) and <out>/timeline.json for the composition.
 """
 import asyncio, json, os, random, subprocess, sys, wave
@@ -8,12 +9,13 @@ import numpy as np
 import edge_tts
 
 SR, FPS = 44100, 30
-LEAD, TAIL, SEG_GAP, REVEAL_PAUSE = 0.12, 0.22, 0.18, 0.5
+# Tight, like popular info Shorts: little air between sentences, one real pause before the twist
+LEAD, TAIL, SEG_GAP, REVEAL_PAUSE = [float(x) for x in os.environ.get("PACING", "0.12,0.22,0.18,0.5").split(",")]
 
 script = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]; os.makedirs(OUT, exist_ok=True)
 VOICE = sys.argv[3] if len(sys.argv) > 3 else random.choice(["ko-KR-InJoonNeural", "ko-KR-SunHiNeural"])
-RATE = "+0%"
+RATE = os.environ.get("TTS_RATE", "+0%")
 
 async def tts(text, mp3):
     c = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
@@ -24,6 +26,16 @@ async def tts(text, mp3):
             elif ch["type"] == "WordBoundary":
                 words.append([ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]])
     return words
+
+if VOICE == "me":
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
+    from myvoice_tts import synth as _my_synth
+    async def tts(text, mp3):  # keeps the .mp3 name; ffmpeg reads the wav inside fine
+        wav = mp3[:-4] + ".wav"
+        words = _my_synth(text, wav)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-b:a", "192k", mp3], check=True)
+        os.remove(wav)
+        return words
 
 def pcm(path):
     raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"])
@@ -39,14 +51,25 @@ def trim(x, words):
 cache = os.path.join(OUT, "tts_cache.json")
 cached = json.load(open(cache)) if os.path.exists(cache) else {}
 if cached.get("voice") != VOICE: cached = {"voice": VOICE}
-voice_parts, scenes, t = [], [], 0.0
+segs = []
 for si, sc in enumerate(script["scenes"]):
-    start = t; t += LEAD; words_rel = []
     for gi, text in enumerate(sc["segs"]):
         key = f"{si}_{gi}"; mp3 = os.path.join(OUT, f"v{key}.mp3")
         if key not in cached or cached[key]["text"] != text or not os.path.exists(mp3):
             cached[key] = {"text": text, "words": asyncio.run(tts(text, mp3))}
         x, w = trim(pcm(mp3), cached[key]["words"])
+        segs.append({"si": si, "gi": gi, "x": x, "words": w, "text": text})
+# POLISH=1: 0.1 s frame analysis, natural pauses, even rate and level (tools/narration_qc.py)
+if os.environ.get("POLISH", "1") == "1":
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
+    from narration_qc import polish_all
+    segs, rep = polish_all(segs)
+    json.dump(rep, open(os.path.join(OUT, "polish_report.json"), "w"), ensure_ascii=False, indent=1)
+voice_parts, scenes, t = [], [], 0.0
+for si, sc in enumerate(script["scenes"]):
+    start = t; t += LEAD; words_rel = []
+    for seg in [s for s in segs if s["si"] == si]:
+        gi, x, w = seg["gi"], seg["x"], seg["words"]
         if gi > 0: t += REVEAL_PAUSE if sc["kind"] == "twist" else SEG_GAP
         voice_parts.append((t, x))
         words_rel += [{"text": ww, "startMs": int((t - start + s) * 1000), "endMs": int((t - start + e) * 1000)} for s, e, ww in w]

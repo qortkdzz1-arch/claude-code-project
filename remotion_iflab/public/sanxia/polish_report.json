@@ -1,0 +1,59 @@
+{
+ "target_rate": 7.3,
+ "segments": [
+  {
+   "text": "만약 세계에서 가장 큰 댐, 싼샤댐이 무너진",
+   "rate_before": 7.12,
+   "tempo": 1.025,
+   "gain_db": 0.9
+  },
+  {
+   "text": "댐 뒤에 갇힌 물은 약 390억 톤, 호수 ",
+   "rate_before": 6.98,
+   "tempo": 1.046,
+   "gain_db": 0.6
+  },
+  {
+   "text": "이 물이 쏟아지면, 바로 아래 도시 이창부터",
+   "rate_before": 7.31,
+   "tempo": 0.999,
+   "gain_db": -0.2
+  },
+  {
+   "text": "2천만 킬로와트가 넘는 전기가 한 번에 꺼지",
+   "rate_before": 7.3,
+   "tempo": 1.0,
+   "gain_db": 0.0
+  },
+  {
+   "text": "그 많은 민물은 바다를 건너, 제주도 앞바다",
+   "rate_before": 7.88,
+   "tempo": 0.927,
+   "gain_db": 0.2
+  },
+  {
+   "text": "그런데 반전!",
+   "rate_before": 5.99,
+   "tempo": 1.08,
+   "gain_db": -1.2
+  },
+  {
+   "text": "싼샤댐은 콘크리트 무게로 물을 버티는 중력식",
+   "rate_before": 8.14,
+   "tempo": 0.92,
+   "gain_db": 0.0
+  },
+  {
+   "text": "여러분은 버틴다, 무너진다, 어느 쪽이세요?",
+   "rate_before": 7.33,
+   "tempo": 0.997,
+   "gain_db": -1.7
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요, 알림 설정까지 ",
+   "rate_before": 7.28,
+   "tempo": 1.003,
+   "gain_db": -0.4
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "fps": 30,
+ "durationInFrames": 1766,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 비행기 창문이 네모라면",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 6.801,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -175,
+     "endMs": 324
+    },
+    {
+     "text": "비행기",
+     "startMs": 336,
+     "endMs": 733
+    },
+    {
+     "text": "창문이",
+     "startMs": 745,
+     "endMs": 1097
+    },
+    {
+     "text": "네모라면",
+     "startMs": 1108,
+     "endMs": 1620
+    },
+    {
+     "text": "어떨까요",
+     "startMs": 1631,
+     "endMs": 2620
+    },
+    {
+     "text": "별",
+     "startMs": 2256,
+     "endMs": 2619
+    },
+    {
+     "text": "차이",
+     "startMs": 2631,
+     "endMs": 2858
+    },
+    {
+     "text": "없을",
+     "startMs": 2869,
+     "endMs": 3176
+    },
+    {
+     "text": "것",
+     "startMs": 3187,
+     "endMs": 3324
+    },
+    {
+     "text": "같죠",
+     "startMs": 3335,
+     "endMs": 3960
+    },
+    {
+     "text": "그런데",
+     "startMs": 4824,
+     "endMs": 5426
+    },
+    {
+     "text": "진짜",
+     "startMs": 5437,
+     "endMs": 5824
+    },
+    {
+     "text": "큰일",
+     "startMs": 5835,
+     "endMs": 6142
+    },
+    {
+     "text": "납니다",
+     "startMs": 6153,
+     "endMs": 6756
+    }
+   ],
+   "from": 0,
+   "dur": 204
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "몸통이 풍선처럼 부푼다",
+   "fromSec": 6.801,
+   "durSec": 7.764,
+   "words": [
+    {
+     "text": "하늘",
+     "startMs": -166,
+     "endMs": 253
+    },
+    {
+     "text": "높은",
+     "startMs": 264,
+     "endMs": 549
+    },
+    {
+     "text": "곳은",
+     "startMs": 560,
+     "endMs": 958
+    },
+    {
+     "text": "공기가",
+     "startMs": 969,
+     "endMs": 1469
+    },
+    {
+     "text": "아주",
+     "startMs": 1480,
+     "endMs": 1753
+    },
+    {
+     "text": "희박합니다",
+     "startMs": 1764,
+     "endMs": 2674
+    },
+    {
+     "text": "그래서",
+     "startMs": 2384,
+     "endMs": 2906
+    },
+    {
+     "text": "비행기",
+     "startMs": 2918,
+     "endMs": 3350
+    },
+    {
+     "text": "안에",
+     "startMs": 3361,
+     "endMs": 3531
+    },
+    {
+     "text": "공기를",
+     "startMs": 3543,
+     "endMs": 3963
+    },
+    {
+     "text": "꽉",
+     "startMs": 3975,
+     "endMs": 4190
+    },
+    {
+     "text": "채우는데",
+     "startMs": 4202,
+     "endMs": 4986
+    },
+    {
+     "text": "이때",
+     "startMs": 5156,
+     "endMs": 5565
+    },
+    {
+     "text": "몸통이",
+     "startMs": 5577,
+     "endMs": 6009
+    },
+    {
+     "text": "풍선처럼",
+     "startMs": 6020,
+     "endMs": 6611
+    },
+    {
+     "text": "살짝",
+     "startMs": 6622,
+     "endMs": 6963
+    },
+    {
+     "text": "부풀어요",
+     "startMs": 6975,
+     "endMs": 7872
+    }
+   ],
+   "from": 204,
+   "dur": 233
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "힘이 모서리에 몰린다",
+   "fromSec": 14.565,
+   "durSec": 3.841,
+   "words": [
+    {
+     "text": "이",
+     "startMs": -191,
+     "endMs": 149
+    },
+    {
+     "text": "힘이",
+     "startMs": 160,
+     "endMs": 433
+    },
+    {
+     "text": "네모난",
+     "startMs": 444,
+     "endMs": 853
+    },
+    {
+     "text": "창에선",
+     "startMs": 864,
+     "endMs": 1501
+    },
+    {
+     "text": "뾰족한",
+     "startMs": 1614,
+     "endMs": 2183
+    },
+    {
+     "text": "모서리",
+     "startMs": 2194,
+     "endMs": 2535
+    },
+    {
+     "text": "한",
+     "startMs": 2546,
+     "endMs": 2660
+    },
+    {
+     "text": "점에",
+     "startMs": 2671,
+     "endMs": 2899
+    },
+    {
+     "text": "몰리거든요",
+     "startMs": 2910,
+     "endMs": 3899
+    }
+   ],
+   "from": 437,
+   "dur": 115
+  },
+  {
+   "kind": "twist",
+   "fromSec": 18.406,
+   "durSec": 8.22,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -184,
+     "endMs": 281
+    },
+    {
+     "text": "진짜",
+     "startMs": 292,
+     "endMs": 667
+    },
+    {
+     "text": "네모난",
+     "startMs": 678,
+     "endMs": 1087
+    },
+    {
+     "text": "창문",
+     "startMs": 1099,
+     "endMs": 1428
+    },
+    {
+     "text": "비행기가",
+     "startMs": 1440,
+     "endMs": 1917
+    },
+    {
+     "text": "있었을까요",
+     "startMs": 1928,
+     "endMs": 2940
+    },
+    {
+     "text": "있었습니다",
+     "startMs": 2943,
+     "endMs": 3988
+    },
+    {
+     "text": "세계",
+     "startMs": 4938,
+     "endMs": 5461
+    },
+    {
+     "text": "최초의",
+     "startMs": 5472,
+     "endMs": 5984
+    },
+    {
+     "text": "제트",
+     "startMs": 5995,
+     "endMs": 6313
+    },
+    {
+     "text": "여객기",
+     "startMs": 6324,
+     "endMs": 7086
+    },
+    {
+     "text": "코멧입니다",
+     "startMs": 7177,
+     "endMs": 8234
+    }
+   ],
+   "revealSec": 3.152,
+   "from": 552,
+   "dur": 247
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "1954년, 하늘에서 부서지다",
+   "fromSec": 26.626,
+   "durSec": 7.336,
+   "words": [
+    {
+     "text": "코멧은",
+     "startMs": -187,
+     "endMs": 505
+    },
+    {
+     "text": "1954년",
+     "startMs": 517,
+     "endMs": 1778
+    },
+    {
+     "text": "하늘에서",
+     "startMs": 1892,
+     "endMs": 2426
+    },
+    {
+     "text": "잇따라",
+     "startMs": 2437,
+     "endMs": 2846
+    },
+    {
+     "text": "부서졌습니다",
+     "startMs": 2858,
+     "endMs": 3835
+    },
+    {
+     "text": "조사해",
+     "startMs": 3588,
+     "endMs": 4156
+    },
+    {
+     "text": "보니",
+     "startMs": 4167,
+     "endMs": 4645
+    },
+    {
+     "text": "네모난",
+     "startMs": 4747,
+     "endMs": 5327
+    },
+    {
+     "text": "창",
+     "startMs": 5338,
+     "endMs": 5531
+    },
+    {
+     "text": "모서리에서",
+     "startMs": 5542,
+     "endMs": 6133
+    },
+    {
+     "text": "금이",
+     "startMs": 6145,
+     "endMs": 6474
+    },
+    {
+     "text": "시작됐죠",
+     "startMs": 6486,
+     "endMs": 7361
+    }
+   ],
+   "from": 799,
+   "dur": 220
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "둥근 창은 힘을 나눈다",
+   "fromSec": 33.962,
+   "durSec": 4.908,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -171,
+     "endMs": 362
+    },
+    {
+     "text": "지금",
+     "startMs": 373,
+     "endMs": 714
+    },
+    {
+     "text": "비행기",
+     "startMs": 726,
+     "endMs": 1135
+    },
+    {
+     "text": "창문은",
+     "startMs": 1146,
+     "endMs": 1646
+    },
+    {
+     "text": "전부",
+     "startMs": 1657,
+     "endMs": 1976
+    },
+    {
+     "text": "둥급니다",
+     "startMs": 1987,
+     "endMs": 2760
+    },
+    {
+     "text": "둥근",
+     "startMs": 2481,
+     "endMs": 2981
+    },
+    {
+     "text": "창은",
+     "startMs": 2993,
+     "endMs": 3311
+    },
+    {
+     "text": "힘을",
+     "startMs": 3322,
+     "endMs": 3618
+    },
+    {
+     "text": "고르게",
+     "startMs": 3629,
+     "endMs": 3936
+    },
+    {
+     "text": "나눠",
+     "startMs": 3947,
+     "endMs": 4186
+    },
+    {
+     "text": "주거든요",
+     "startMs": 4197,
+     "endMs": 4958
+    }
+   ],
+   "from": 1019,
+   "dur": 147
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "key": "창문 속 작은 구멍",
+   "fromSec": 38.87,
+   "durSec": 9.162,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -185,
+     "endMs": 269
+    },
+    {
+     "text": "더",
+     "startMs": 280,
+     "endMs": 735
+    },
+    {
+     "text": "창문에",
+     "startMs": 1646,
+     "endMs": 2169
+    },
+    {
+     "text": "뚫린",
+     "startMs": 2180,
+     "endMs": 2555
+    },
+    {
+     "text": "이",
+     "startMs": 2566,
+     "endMs": 2669
+    },
+    {
+     "text": "작은",
+     "startMs": 2680,
+     "endMs": 2987
+    },
+    {
+     "text": "구멍",
+     "startMs": 2998,
+     "endMs": 3544
+    },
+    {
+     "text": "보신",
+     "startMs": 3669,
+     "endMs": 4180
+    },
+    {
+     "text": "적",
+     "startMs": 4191,
+     "endMs": 4351
+    },
+    {
+     "text": "있나요",
+     "startMs": 4362,
+     "endMs": 5135
+    },
+    {
+     "text": "이",
+     "startMs": 4773,
+     "endMs": 5103
+    },
+    {
+     "text": "구멍",
+     "startMs": 5114,
+     "endMs": 5398
+    },
+    {
+     "text": "덕분에",
+     "startMs": 5409,
+     "endMs": 5784
+    },
+    {
+     "text": "바깥",
+     "startMs": 5796,
+     "endMs": 6148
+    },
+    {
+     "text": "창이",
+     "startMs": 6159,
+     "endMs": 6409
+    },
+    {
+     "text": "힘을",
+     "startMs": 6421,
+     "endMs": 6705
+    },
+    {
+     "text": "버티고",
+     "startMs": 6716,
+     "endMs": 7353
+    },
+    {
+     "text": "김",
+     "startMs": 7478,
+     "endMs": 7818
+    },
+    {
+     "text": "서림도",
+     "startMs": 7830,
+     "endMs": 8273
+    },
+    {
+     "text": "막아",
+     "startMs": 8284,
+     "endMs": 8534
+    },
+    {
+     "text": "줍니다",
+     "startMs": 8546,
+     "endMs": 9182
+    }
+   ],
+   "from": 1166,
+   "dur": 275
+  },
+  {
+   "kind": "cta",
+   "fromSec": 48.032,
+   "durSec": 5.633,
+   "words": [
+    {
+     "text": "다음에",
+     "startMs": -189,
+     "endMs": 344
+    },
+    {
+     "text": "비행기",
+     "startMs": 355,
+     "endMs": 742
+    },
+    {
+     "text": "타면",
+     "startMs": 753,
+     "endMs": 1128
+    },
+    {
+     "text": "꼭",
+     "startMs": 1139,
+     "endMs": 1412
+    },
+    {
+     "text": "찾아보세요",
+     "startMs": 1423,
+     "endMs": 2412
+    },
+    {
+     "text": "이",
+     "startMs": 3261,
+     "endMs": 3613
+    },
+    {
+     "text": "구멍",
+     "startMs": 3624,
+     "endMs": 4340
+    },
+    {
+     "text": "알고",
+     "startMs": 4443,
+     "endMs": 4829
+    },
+    {
+     "text": "계셨나요",
+     "startMs": 4840,
+     "endMs": 5761
+    }
+   ],
+   "from": 1441,
+   "dur": 169
+  },
+  {
+   "kind": "outro",
+   "fromSec": 53.666,
+   "durSec": 4.587,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -181,
+     "endMs": 806
+    },
+    {
+     "text": "구독",
+     "startMs": 818,
+     "endMs": 1488
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1579,
+     "endMs": 2625
+    },
+    {
+     "text": "알림",
+     "startMs": 2693,
+     "endMs": 3102
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3113,
+     "endMs": 3704
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 3716,
+     "endMs": 4716
+    }
+   ],
+   "from": 1610,
+   "dur": 156
+  }
+ ]
+}

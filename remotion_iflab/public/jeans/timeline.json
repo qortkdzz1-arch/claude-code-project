@@ -1,0 +1,499 @@
+{
+ "fps": 30,
+ "durationInFrames": 1056,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "청바지 작은 주머니, 동전 넣으라고 만든 게 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.593,
+   "words": [
+    {
+     "text": "청바지에",
+     "startMs": -169,
+     "endMs": 462
+    },
+    {
+     "text": "있는",
+     "startMs": 472,
+     "endMs": 798
+    },
+    {
+     "text": "이",
+     "startMs": 808,
+     "endMs": 910
+    },
+    {
+     "text": "작은",
+     "startMs": 920,
+     "endMs": 1226
+    },
+    {
+     "text": "주머니",
+     "startMs": 1236,
+     "endMs": 1756
+    },
+    {
+     "text": "동전",
+     "startMs": 1899,
+     "endMs": 2142
+    },
+    {
+     "text": "넣으라고",
+     "startMs": 2152,
+     "endMs": 2549
+    },
+    {
+     "text": "만든",
+     "startMs": 2560,
+     "endMs": 2804
+    },
+    {
+     "text": "게",
+     "startMs": 2814,
+     "endMs": 2957
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 2967,
+     "endMs": 3620
+    }
+   ],
+   "from": 0,
+   "dur": 108
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "원래는 일꾼 작업복",
+   "fromSec": 3.593,
+   "durSec": 5.382,
+   "words": [
+    {
+     "text": "청바지가",
+     "startMs": -176,
+     "endMs": 473
+    },
+    {
+     "text": "처음",
+     "startMs": 483,
+     "endMs": 766
+    },
+    {
+     "text": "나온",
+     "startMs": 777,
+     "endMs": 1049
+    },
+    {
+     "text": "1800년대",
+     "startMs": 1059,
+     "endMs": 1699
+    },
+    {
+     "text": "후반",
+     "startMs": 1709,
+     "endMs": 2212
+    },
+    {
+     "text": "청바지는",
+     "startMs": 2323,
+     "endMs": 2767
+    },
+    {
+     "text": "광부와",
+     "startMs": 2777,
+     "endMs": 3217
+    },
+    {
+     "text": "목수",
+     "startMs": 3228,
+     "endMs": 3511
+    },
+    {
+     "text": "같은",
+     "startMs": 3521,
+     "endMs": 3815
+    },
+    {
+     "text": "일꾼들의",
+     "startMs": 3825,
+     "endMs": 4307
+    },
+    {
+     "text": "작업복이었는데요",
+     "startMs": 4317,
+     "endMs": 5564
+    }
+   ],
+   "from": 108,
+   "dur": 161
+  },
+  {
+   "kind": "twist",
+   "fromSec": 8.975,
+   "durSec": 3.898,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -160,
+     "endMs": 282
+    },
+    {
+     "text": "이",
+     "startMs": 292,
+     "endMs": 417
+    },
+    {
+     "text": "주머니는",
+     "startMs": 427,
+     "endMs": 1035
+    },
+    {
+     "text": "주머니",
+     "startMs": 1166,
+     "endMs": 1708
+    },
+    {
+     "text": "시계를",
+     "startMs": 1718,
+     "endMs": 2041
+    },
+    {
+     "text": "넣는",
+     "startMs": 2051,
+     "endMs": 2551
+    },
+    {
+     "text": "시계",
+     "startMs": 2707,
+     "endMs": 2918
+    },
+    {
+     "text": "주머니였습니다",
+     "startMs": 2928,
+     "endMs": 3908
+    }
+   ],
+   "revealSec": 1.387,
+   "from": 269,
+   "dur": 117
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "큰 주머니는 위험",
+   "fromSec": 12.873,
+   "durSec": 4.893,
+   "words": [
+    {
+     "text": "줄",
+     "startMs": -189,
+     "endMs": 209
+    },
+    {
+     "text": "달린",
+     "startMs": 220,
+     "endMs": 486
+    },
+    {
+     "text": "시계를",
+     "startMs": 498,
+     "endMs": 863
+    },
+    {
+     "text": "큰",
+     "startMs": 874,
+     "endMs": 1074
+    },
+    {
+     "text": "주머니에",
+     "startMs": 1085,
+     "endMs": 1484
+    },
+    {
+     "text": "넣으면",
+     "startMs": 1495,
+     "endMs": 2105
+    },
+    {
+     "text": "일하다",
+     "startMs": 2242,
+     "endMs": 2487
+    },
+    {
+     "text": "부딪혀",
+     "startMs": 2499,
+     "endMs": 2887
+    },
+    {
+     "text": "깨지거나",
+     "startMs": 2898,
+     "endMs": 3485
+    },
+    {
+     "text": "잃어버리기",
+     "startMs": 3496,
+     "endMs": 3962
+    },
+    {
+     "text": "쉬웠다고",
+     "startMs": 3973,
+     "endMs": 4483
+    },
+    {
+     "text": "해요",
+     "startMs": 4494,
+     "endMs": 5037
+    }
+   ],
+   "from": 386,
+   "dur": 147
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "꼭 맞는 작은 주머니",
+   "fromSec": 17.766,
+   "durSec": 3.45,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -161,
+     "endMs": 335
+    },
+    {
+     "text": "꼭",
+     "startMs": 345,
+     "endMs": 559
+    },
+    {
+     "text": "맞는",
+     "startMs": 569,
+     "endMs": 851
+    },
+    {
+     "text": "작은",
+     "startMs": 861,
+     "endMs": 1153
+    },
+    {
+     "text": "주머니에",
+     "startMs": 1163,
+     "endMs": 1533
+    },
+    {
+     "text": "쏙",
+     "startMs": 1543,
+     "endMs": 1718
+    },
+    {
+     "text": "넣어서",
+     "startMs": 1728,
+     "endMs": 2246
+    },
+    {
+     "text": "시계를",
+     "startMs": 2349,
+     "endMs": 2630
+    },
+    {
+     "text": "지킨",
+     "startMs": 2640,
+     "endMs": 2903
+    },
+    {
+     "text": "겁니다",
+     "startMs": 2913,
+     "endMs": 3448
+    }
+   ],
+   "from": 533,
+   "dur": 103
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "리벳의 정체",
+   "fromSec": 21.216,
+   "durSec": 6.102,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -181,
+     "endMs": 249
+    },
+    {
+     "text": "더",
+     "startMs": 260,
+     "endMs": 660
+    },
+    {
+     "text": "주머니",
+     "startMs": 815,
+     "endMs": 1059
+    },
+    {
+     "text": "모서리에",
+     "startMs": 1070,
+     "endMs": 1468
+    },
+    {
+     "text": "박힌",
+     "startMs": 1479,
+     "endMs": 1813
+    },
+    {
+     "text": "작은",
+     "startMs": 1824,
+     "endMs": 2126
+    },
+    {
+     "text": "금속",
+     "startMs": 2137,
+     "endMs": 2471
+    },
+    {
+     "text": "단추는",
+     "startMs": 2481,
+     "endMs": 3096
+    },
+    {
+     "text": "무거운",
+     "startMs": 3236,
+     "endMs": 3504
+    },
+    {
+     "text": "공구",
+     "startMs": 3515,
+     "endMs": 3784
+    },
+    {
+     "text": "때문에",
+     "startMs": 3795,
+     "endMs": 4140
+    },
+    {
+     "text": "주머니가",
+     "startMs": 4151,
+     "endMs": 4603
+    },
+    {
+     "text": "찢어지지",
+     "startMs": 4614,
+     "endMs": 5034
+    },
+    {
+     "text": "않게",
+     "startMs": 5045,
+     "endMs": 5271
+    },
+    {
+     "text": "박은",
+     "startMs": 5282,
+     "endMs": 5519
+    },
+    {
+     "text": "겁니다",
+     "startMs": 5530,
+     "endMs": 6144
+    }
+   ],
+   "from": 636,
+   "dur": 184
+  },
+  {
+   "kind": "cta",
+   "fromSec": 27.318,
+   "durSec": 3.895,
+   "words": [
+    {
+     "text": "이제",
+     "startMs": -155,
+     "endMs": 265
+    },
+    {
+     "text": "이",
+     "startMs": 276,
+     "endMs": 455
+    },
+    {
+     "text": "주머니",
+     "startMs": 465,
+     "endMs": 802
+    },
+    {
+     "text": "볼",
+     "startMs": 813,
+     "endMs": 1002
+    },
+    {
+     "text": "때마다",
+     "startMs": 1013,
+     "endMs": 1318
+    },
+    {
+     "text": "생각나실걸요",
+     "startMs": 1329,
+     "endMs": 2385
+    },
+    {
+     "text": "친구한테도",
+     "startMs": 2587,
+     "endMs": 3079
+    },
+    {
+     "text": "알려",
+     "startMs": 3090,
+     "endMs": 3311
+    },
+    {
+     "text": "주세요",
+     "startMs": 3321,
+     "endMs": 4006
+    }
+   ],
+   "from": 820,
+   "dur": 116
+  },
+  {
+   "kind": "outro",
+   "fromSec": 31.213,
+   "durSec": 3.396,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -160,
+     "endMs": 697
+    },
+    {
+     "text": "구독",
+     "startMs": 707,
+     "endMs": 1156
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1260,
+     "endMs": 1790
+    },
+    {
+     "text": "알림",
+     "startMs": 1895,
+     "endMs": 2111
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2121,
+     "endMs": 2634
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2644,
+     "endMs": 3511
+    }
+   ],
+   "from": 936,
+   "dur": 120
+  }
+ ]
+}

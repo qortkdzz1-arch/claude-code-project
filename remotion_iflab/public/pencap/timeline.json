@@ -1,0 +1,489 @@
+{
+ "fps": 30,
+ "durationInFrames": 1104,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "볼펜 뚜껑 구멍, 잉크 마르지 말라고 뚫은 게 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.743,
+   "words": [
+    {
+     "text": "볼펜",
+     "startMs": -182,
+     "endMs": 312
+    },
+    {
+     "text": "뚜껑",
+     "startMs": 323,
+     "endMs": 660
+    },
+    {
+     "text": "끝에",
+     "startMs": 671,
+     "endMs": 963
+    },
+    {
+     "text": "뚫린",
+     "startMs": 975,
+     "endMs": 1642
+    },
+    {
+     "text": "이",
+     "startMs": 1653,
+     "endMs": 1799
+    },
+    {
+     "text": "구멍",
+     "startMs": 1810,
+     "endMs": 2334
+    },
+    {
+     "text": "잉크",
+     "startMs": 2443,
+     "endMs": 2632
+    },
+    {
+     "text": "마르지",
+     "startMs": 2644,
+     "endMs": 2947
+    },
+    {
+     "text": "말라고",
+     "startMs": 2958,
+     "endMs": 3408
+    },
+    {
+     "text": "뚫은",
+     "startMs": 3419,
+     "endMs": 3899
+    },
+    {
+     "text": "게",
+     "startMs": 3910,
+     "endMs": 4045
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 4056,
+     "endMs": 4776
+    }
+   ],
+   "from": 0,
+   "dur": 142
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "아이들은 뚜껑을 문다",
+   "fromSec": 4.743,
+   "durSec": 4.013,
+   "words": [
+    {
+     "text": "아이들은",
+     "startMs": -193,
+     "endMs": 523
+    },
+    {
+     "text": "공부하다가",
+     "startMs": 534,
+     "endMs": 1488
+    },
+    {
+     "text": "뚜껑을",
+     "startMs": 1604,
+     "endMs": 1990
+    },
+    {
+     "text": "입에",
+     "startMs": 2002,
+     "endMs": 2193
+    },
+    {
+     "text": "물고",
+     "startMs": 2205,
+     "endMs": 2527
+    },
+    {
+     "text": "있는",
+     "startMs": 2539,
+     "endMs": 2754
+    },
+    {
+     "text": "경우가",
+     "startMs": 2766,
+     "endMs": 3183
+    },
+    {
+     "text": "많은데요",
+     "startMs": 3195,
+     "endMs": 4150
+    }
+   ],
+   "from": 142,
+   "dur": 121
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "기도에 걸리면 숨이 막힌다",
+   "fromSec": 8.756,
+   "durSec": 4.298,
+   "words": [
+    {
+     "text": "그러다",
+     "startMs": -192,
+     "endMs": 305
+    },
+    {
+     "text": "실수로",
+     "startMs": 317,
+     "endMs": 791
+    },
+    {
+     "text": "삼켜서",
+     "startMs": 803,
+     "endMs": 1218
+    },
+    {
+     "text": "기도에",
+     "startMs": 1230,
+     "endMs": 1621
+    },
+    {
+     "text": "걸리면",
+     "startMs": 1633,
+     "endMs": 2296
+    },
+    {
+     "text": "숨이",
+     "startMs": 2448,
+     "endMs": 2710
+    },
+    {
+     "text": "완전히",
+     "startMs": 2722,
+     "endMs": 3125
+    },
+    {
+     "text": "막힐",
+     "startMs": 3137,
+     "endMs": 3457
+    },
+    {
+     "text": "수",
+     "startMs": 3469,
+     "endMs": 3575
+    },
+    {
+     "text": "있습니다",
+     "startMs": 3587,
+     "endMs": 4346
+    }
+   ],
+   "from": 263,
+   "dur": 129
+  },
+  {
+   "kind": "twist",
+   "fromSec": 13.054,
+   "durSec": 4.611,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -163,
+     "endMs": 328
+    },
+    {
+     "text": "이",
+     "startMs": 339,
+     "endMs": 492
+    },
+    {
+     "text": "구멍은",
+     "startMs": 503,
+     "endMs": 1104
+    },
+    {
+     "text": "뚜껑이",
+     "startMs": 1253,
+     "endMs": 1811
+    },
+    {
+     "text": "걸려도",
+     "startMs": 1823,
+     "endMs": 2259
+    },
+    {
+     "text": "공기가",
+     "startMs": 2271,
+     "endMs": 2695
+    },
+    {
+     "text": "지나가는",
+     "startMs": 2707,
+     "endMs": 3458
+    },
+    {
+     "text": "숨구멍입니다",
+     "startMs": 3617,
+     "endMs": 4630
+    }
+   ],
+   "revealSec": 1.517,
+   "from": 392,
+   "dur": 138
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "국제 안전 기준",
+   "fromSec": 17.665,
+   "durSec": 4.732,
+   "words": [
+    {
+     "text": "실제로",
+     "startMs": -134,
+     "endMs": 446
+    },
+    {
+     "text": "국제",
+     "startMs": 457,
+     "endMs": 794
+    },
+    {
+     "text": "안전",
+     "startMs": 806,
+     "endMs": 1120
+    },
+    {
+     "text": "기준에는",
+     "startMs": 1131,
+     "endMs": 1863
+    },
+    {
+     "text": "뚜껑에",
+     "startMs": 2023,
+     "endMs": 2325
+    },
+    {
+     "text": "공기",
+     "startMs": 2337,
+     "endMs": 2662
+    },
+    {
+     "text": "통로를",
+     "startMs": 2674,
+     "endMs": 3069
+    },
+    {
+     "text": "두는",
+     "startMs": 3081,
+     "endMs": 3325
+    },
+    {
+     "text": "방법이",
+     "startMs": 3336,
+     "endMs": 3743
+    },
+    {
+     "text": "정해져",
+     "startMs": 3755,
+     "endMs": 4115
+    },
+    {
+     "text": "있어요",
+     "startMs": 4126,
+     "endMs": 4882
+    }
+   ],
+   "from": 530,
+   "dur": 142
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "몸통 옆 구멍은 공기 압력",
+   "fromSec": 22.397,
+   "durSec": 5.925,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -185,
+     "endMs": 269
+    },
+    {
+     "text": "더",
+     "startMs": 280,
+     "endMs": 700
+    },
+    {
+     "text": "볼펜",
+     "startMs": 850,
+     "endMs": 1107
+    },
+    {
+     "text": "몸통",
+     "startMs": 1119,
+     "endMs": 1573
+    },
+    {
+     "text": "옆",
+     "startMs": 1585,
+     "endMs": 1744
+    },
+    {
+     "text": "작은",
+     "startMs": 1755,
+     "endMs": 2005
+    },
+    {
+     "text": "구멍은",
+     "startMs": 2016,
+     "endMs": 2619
+    },
+    {
+     "text": "공기",
+     "startMs": 2760,
+     "endMs": 2971
+    },
+    {
+     "text": "압력을",
+     "startMs": 2982,
+     "endMs": 3289
+    },
+    {
+     "text": "맞춰서",
+     "startMs": 3301,
+     "endMs": 3937
+    },
+    {
+     "text": "잉크가",
+     "startMs": 4130,
+     "endMs": 4474
+    },
+    {
+     "text": "고르게",
+     "startMs": 4486,
+     "endMs": 4872
+    },
+    {
+     "text": "나오게",
+     "startMs": 4883,
+     "endMs": 5224
+    },
+    {
+     "text": "해",
+     "startMs": 5236,
+     "endMs": 5326
+    },
+    {
+     "text": "줍니다",
+     "startMs": 5338,
+     "endMs": 5974
+    }
+   ],
+   "from": 672,
+   "dur": 178
+  },
+  {
+   "kind": "cta",
+   "fromSec": 28.322,
+   "durSec": 4.097,
+   "words": [
+    {
+     "text": "그래도",
+     "startMs": -186,
+     "endMs": 323
+    },
+    {
+     "text": "뚜껑은",
+     "startMs": 335,
+     "endMs": 766
+    },
+    {
+     "text": "물지",
+     "startMs": 777,
+     "endMs": 1095
+    },
+    {
+     "text": "않기",
+     "startMs": 1107,
+     "endMs": 1638
+    },
+    {
+     "text": "아이",
+     "startMs": 1788,
+     "endMs": 1943
+    },
+    {
+     "text": "키우는",
+     "startMs": 1954,
+     "endMs": 2351
+    },
+    {
+     "text": "분들께",
+     "startMs": 2363,
+     "endMs": 2885
+    },
+    {
+     "text": "꼭",
+     "startMs": 2896,
+     "endMs": 3123
+    },
+    {
+     "text": "공유해",
+     "startMs": 3135,
+     "endMs": 3464
+    },
+    {
+     "text": "주세요",
+     "startMs": 3475,
+     "endMs": 4179
+    }
+   ],
+   "from": 850,
+   "dur": 123
+  },
+  {
+   "kind": "outro",
+   "fromSec": 32.419,
+   "durSec": 3.786,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -175,
+     "endMs": 786
+    },
+    {
+     "text": "구독",
+     "startMs": 797,
+     "endMs": 1284
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1391,
+     "endMs": 1984
+    },
+    {
+     "text": "알림",
+     "startMs": 2091,
+     "endMs": 2337
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2348,
+     "endMs": 2923
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2934,
+     "endMs": 3906
+    }
+   ],
+   "from": 973,
+   "dur": 131
+  }
+ ]
+}

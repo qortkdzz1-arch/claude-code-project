@@ -1,0 +1,479 @@
+{
+ "fps": 30,
+ "durationInFrames": 1070,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "엘리베이터 거울, 얼굴 보라고만 있는 게 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 5.041,
+   "words": [
+    {
+     "text": "엘리베이터",
+     "startMs": -114,
+     "endMs": 597
+    },
+    {
+     "text": "거울",
+     "startMs": 608,
+     "endMs": 1159
+    },
+    {
+     "text": "얼굴",
+     "startMs": 1272,
+     "endMs": 1541
+    },
+    {
+     "text": "보라고만",
+     "startMs": 1552,
+     "endMs": 2019
+    },
+    {
+     "text": "있는",
+     "startMs": 2031,
+     "endMs": 2241
+    },
+    {
+     "text": "게",
+     "startMs": 2253,
+     "endMs": 2405
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 2416,
+     "endMs": 3152
+    },
+    {
+     "text": "진짜",
+     "startMs": 3306,
+     "endMs": 3587
+    },
+    {
+     "text": "중요한",
+     "startMs": 3599,
+     "endMs": 4043
+    },
+    {
+     "text": "이유가",
+     "startMs": 4054,
+     "endMs": 4393
+    },
+    {
+     "text": "있어요",
+     "startMs": 4405,
+     "endMs": 5245
+    }
+   ],
+   "from": 0,
+   "dur": 151
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "휠체어는 안에서 못 돈다",
+   "fromSec": 5.041,
+   "durSec": 4.452,
+   "words": [
+    {
+     "text": "엘리베이터",
+     "startMs": -128,
+     "endMs": 645
+    },
+    {
+     "text": "안은",
+     "startMs": 657,
+     "endMs": 880
+    },
+    {
+     "text": "좁아서",
+     "startMs": 892,
+     "endMs": 1578
+    },
+    {
+     "text": "휠체어는",
+     "startMs": 1692,
+     "endMs": 2302
+    },
+    {
+     "text": "안에서",
+     "startMs": 2313,
+     "endMs": 2618
+    },
+    {
+     "text": "방향을",
+     "startMs": 2630,
+     "endMs": 3076
+    },
+    {
+     "text": "돌리기가",
+     "startMs": 3088,
+     "endMs": 3616
+    },
+    {
+     "text": "어렵거든요",
+     "startMs": 3628,
+     "endMs": 4532
+    }
+   ],
+   "from": 151,
+   "dur": 134
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "뒤로 나와야 하는데 안 보인다",
+   "fromSec": 9.493,
+   "durSec": 4.039,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -188,
+     "endMs": 350
+    },
+    {
+     "text": "들어간",
+     "startMs": 362,
+     "endMs": 802
+    },
+    {
+     "text": "그대로",
+     "startMs": 815,
+     "endMs": 1194
+    },
+    {
+     "text": "뒤로",
+     "startMs": 1206,
+     "endMs": 1488
+    },
+    {
+     "text": "나와야",
+     "startMs": 1500,
+     "endMs": 1855
+    },
+    {
+     "text": "하는데",
+     "startMs": 1867,
+     "endMs": 2441
+    },
+    {
+     "text": "뒤가",
+     "startMs": 2559,
+     "endMs": 2756
+    },
+    {
+     "text": "하나도",
+     "startMs": 2768,
+     "endMs": 3196
+    },
+    {
+     "text": "안",
+     "startMs": 3209,
+     "endMs": 3380
+    },
+    {
+     "text": "보이죠",
+     "startMs": 3392,
+     "endMs": 4102
+    }
+   ],
+   "from": 285,
+   "dur": 121
+  },
+  {
+   "kind": "twist",
+   "fromSec": 13.533,
+   "durSec": 4.198,
+   "words": [
+    {
+     "text": "그때",
+     "startMs": -169,
+     "endMs": 522
+    },
+    {
+     "text": "이",
+     "startMs": 533,
+     "endMs": 641
+    },
+    {
+     "text": "거울은",
+     "startMs": 651,
+     "endMs": 1275
+    },
+    {
+     "text": "휠체어",
+     "startMs": 1383,
+     "endMs": 1980
+    },
+    {
+     "text": "탄",
+     "startMs": 1991,
+     "endMs": 2197
+    },
+    {
+     "text": "사람의",
+     "startMs": 2208,
+     "endMs": 2761
+    },
+    {
+     "text": "뒤를",
+     "startMs": 2868,
+     "endMs": 3060
+    },
+    {
+     "text": "보는",
+     "startMs": 3071,
+     "endMs": 3332
+    },
+    {
+     "text": "눈이",
+     "startMs": 3342,
+     "endMs": 3560
+    },
+    {
+     "text": "됩니다",
+     "startMs": 3570,
+     "endMs": 4178
+    }
+   ],
+   "revealSec": 1.627,
+   "from": 406,
+   "dur": 126
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "문 열림·밖의 사람 확인",
+   "fromSec": 17.731,
+   "durSec": 4.451,
+   "words": [
+    {
+     "text": "거울로",
+     "startMs": -201,
+     "endMs": 434
+    },
+    {
+     "text": "문이",
+     "startMs": 445,
+     "endMs": 734
+    },
+    {
+     "text": "열렸는지",
+     "startMs": 746,
+     "endMs": 1574
+    },
+    {
+     "text": "밖에",
+     "startMs": 1686,
+     "endMs": 1939
+    },
+    {
+     "text": "사람이",
+     "startMs": 1951,
+     "endMs": 2297
+    },
+    {
+     "text": "있는지",
+     "startMs": 2309,
+     "endMs": 2679
+    },
+    {
+     "text": "보고",
+     "startMs": 2690,
+     "endMs": 2991
+    },
+    {
+     "text": "안전하게",
+     "startMs": 3002,
+     "endMs": 3499
+    },
+    {
+     "text": "나오는",
+     "startMs": 3510,
+     "endMs": 3845
+    },
+    {
+     "text": "거예요",
+     "startMs": 3857,
+     "endMs": 4585
+    }
+   ],
+   "from": 532,
+   "dur": 133
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "좁은 공간이 넓어 보인다",
+   "fromSec": 22.182,
+   "durSec": 4.724,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -175,
+     "endMs": 259
+    },
+    {
+     "text": "더",
+     "startMs": 270,
+     "endMs": 672
+    },
+    {
+     "text": "거울",
+     "startMs": 815,
+     "endMs": 1038
+    },
+    {
+     "text": "덕분에",
+     "startMs": 1048,
+     "endMs": 1396
+    },
+    {
+     "text": "좁은",
+     "startMs": 1407,
+     "endMs": 1701
+    },
+    {
+     "text": "공간이",
+     "startMs": 1712,
+     "endMs": 2082
+    },
+    {
+     "text": "넓어",
+     "startMs": 2092,
+     "endMs": 2375
+    },
+    {
+     "text": "보여서",
+     "startMs": 2386,
+     "endMs": 2968
+    },
+    {
+     "text": "답답한",
+     "startMs": 3074,
+     "endMs": 3447
+    },
+    {
+     "text": "느낌도",
+     "startMs": 3458,
+     "endMs": 3904
+    },
+    {
+     "text": "줄여",
+     "startMs": 3915,
+     "endMs": 4143
+    },
+    {
+     "text": "줍니다",
+     "startMs": 4154,
+     "endMs": 4742
+    }
+   ],
+   "from": 665,
+   "dur": 142
+  },
+  {
+   "kind": "cta",
+   "fromSec": 26.906,
+   "durSec": 4.494,
+   "words": [
+    {
+     "text": "휠체어",
+     "startMs": -191,
+     "endMs": 411
+    },
+    {
+     "text": "탄",
+     "startMs": 422,
+     "endMs": 615
+    },
+    {
+     "text": "분이",
+     "startMs": 627,
+     "endMs": 831
+    },
+    {
+     "text": "타시면",
+     "startMs": 843,
+     "endMs": 1468
+    },
+    {
+     "text": "거울",
+     "startMs": 1620,
+     "endMs": 1881
+    },
+    {
+     "text": "앞은",
+     "startMs": 1893,
+     "endMs": 2131
+    },
+    {
+     "text": "비워",
+     "startMs": 2143,
+     "endMs": 2393
+    },
+    {
+     "text": "주세요",
+     "startMs": 2404,
+     "endMs": 3020
+    },
+    {
+     "text": "꼭",
+     "startMs": 3170,
+     "endMs": 3294
+    },
+    {
+     "text": "공유해",
+     "startMs": 3305,
+     "endMs": 3856
+    },
+    {
+     "text": "주세요",
+     "startMs": 3868,
+     "endMs": 4549
+    }
+   ],
+   "from": 807,
+   "dur": 135
+  },
+  {
+   "kind": "outro",
+   "fromSec": 31.4,
+   "durSec": 3.668,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -167,
+     "endMs": 762
+    },
+    {
+     "text": "구독",
+     "startMs": 772,
+     "endMs": 1244
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1348,
+     "endMs": 1921
+    },
+    {
+     "text": "알림",
+     "startMs": 2025,
+     "endMs": 2262
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2273,
+     "endMs": 2829
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2840,
+     "endMs": 3780
+    }
+   ],
+   "from": 942,
+   "dur": 128
+  }
+ ]
+}

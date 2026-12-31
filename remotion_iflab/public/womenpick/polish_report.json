@@ -1,0 +1,59 @@
+{
+ "target_rate": 7.0,
+ "segments": [
+  {
+   "text": "여자들이 남자 볼 때 1순위, 얼굴일까요? ",
+   "rate_before": 7.02,
+   "tempo": 0.996,
+   "gain_db": 1.1
+  },
+  {
+   "text": "미혼남녀 만 4천여 명 조사에서, 여성이 꼽",
+   "rate_before": 6.13,
+   "tempo": 1.08,
+   "gain_db": -0.5
+  },
+  {
+   "text": "2위는 몸매, 28%, 3위는 피부, 18%",
+   "rate_before": 4.54,
+   "tempo": 1.08,
+   "gain_db": 0.6
+  },
+  {
+   "text": "그럼 어깨는요?",
+   "rate_before": 7.42,
+   "tempo": 0.942,
+   "gain_db": -0.9
+  },
+  {
+   "text": "몸에서 가장 매력적인 부위를 묻자, 20, ",
+   "rate_before": 6.95,
+   "tempo": 1.006,
+   "gain_db": -0.4
+  },
+  {
+   "text": "다만 다른 조사에선 키 바로 다음이 얼굴이라",
+   "rate_before": 7.0,
+   "tempo": 1.0,
+   "gain_db": 1.1
+  },
+  {
+   "text": "여러분은 뭐가 제일 중요한가요?",
+   "rate_before": 7.76,
+   "tempo": 0.92,
+   "gain_db": 0.0
+  },
+  {
+   "text": "유익하셨다면, 화면 두 번 톡톡!",
+   "rate_before": 7.14,
+   "tempo": 0.98,
+   "gain_db": -0.2
+  },
+  {
+   "text": "좋아요, 구독, 알림 설정까지 부탁해요!",
+   "rate_before": 6.82,
+   "tempo": 1.025,
+   "gain_db": 1.4
+  }
+ ]
+}

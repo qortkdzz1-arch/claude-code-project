@@ -1,0 +1,545 @@
+{
+ "fps": 30,
+ "durationInFrames": 1221,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "물에 빠진 휴대폰, 쌀통에 넣으면 안 됩니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 5.01,
+   "words": [
+    {
+     "text": "물에",
+     "startMs": -163,
+     "endMs": 233
+    },
+    {
+     "text": "빠진",
+     "startMs": 244,
+     "endMs": 533
+    },
+    {
+     "text": "휴대폰",
+     "startMs": 544,
+     "endMs": 1239
+    },
+    {
+     "text": "쌀통에",
+     "startMs": 1343,
+     "endMs": 1673
+    },
+    {
+     "text": "넣으시죠",
+     "startMs": 1684,
+     "endMs": 2435
+    },
+    {
+     "text": "정반대입니다",
+     "startMs": 2627,
+     "endMs": 3590
+    },
+    {
+     "text": "쌀에",
+     "startMs": 3694,
+     "endMs": 3892
+    },
+    {
+     "text": "넣으면",
+     "startMs": 3903,
+     "endMs": 4353
+    },
+    {
+     "text": "안",
+     "startMs": 4364,
+     "endMs": 4482
+    },
+    {
+     "text": "돼요",
+     "startMs": 4493,
+     "endMs": 5083
+    }
+   ],
+   "from": 0,
+   "dur": 150
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "쌀은 습기를 잘 못 빨아들인다",
+   "fromSec": 5.01,
+   "durSec": 5.174,
+   "words": [
+    {
+     "text": "쌀은",
+     "startMs": -170,
+     "endMs": 293
+    },
+    {
+     "text": "생각보다",
+     "startMs": 305,
+     "endMs": 871
+    },
+    {
+     "text": "습기를",
+     "startMs": 883,
+     "endMs": 1279
+    },
+    {
+     "text": "잘",
+     "startMs": 1290,
+     "endMs": 1517
+    },
+    {
+     "text": "못",
+     "startMs": 1528,
+     "endMs": 1676
+    },
+    {
+     "text": "빨아들여서",
+     "startMs": 1687,
+     "endMs": 2443
+    },
+    {
+     "text": "그냥",
+     "startMs": 2553,
+     "endMs": 2770
+    },
+    {
+     "text": "공기",
+     "startMs": 2782,
+     "endMs": 3065
+    },
+    {
+     "text": "중에",
+     "startMs": 3076,
+     "endMs": 3246
+    },
+    {
+     "text": "두는",
+     "startMs": 3258,
+     "endMs": 3484
+    },
+    {
+     "text": "것과",
+     "startMs": 3496,
+     "endMs": 3858
+    },
+    {
+     "text": "별",
+     "startMs": 3870,
+     "endMs": 4108
+    },
+    {
+     "text": "차이가",
+     "startMs": 4119,
+     "endMs": 4482
+    },
+    {
+     "text": "없어요",
+     "startMs": 4493,
+     "endMs": 5354
+    }
+   ],
+   "from": 150,
+   "dur": 156
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "쌀가루가 충전 구멍으로",
+   "fromSec": 10.184,
+   "durSec": 4.73,
+   "words": [
+    {
+     "text": "오히려",
+     "startMs": -182,
+     "endMs": 389
+    },
+    {
+     "text": "쌀가루랑",
+     "startMs": 401,
+     "endMs": 1032
+    },
+    {
+     "text": "작은",
+     "startMs": 1044,
+     "endMs": 1378
+    },
+    {
+     "text": "쌀알이",
+     "startMs": 1390,
+     "endMs": 1771
+    },
+    {
+     "text": "충전",
+     "startMs": 1783,
+     "endMs": 2188
+    },
+    {
+     "text": "구멍에",
+     "startMs": 2200,
+     "endMs": 2545
+    },
+    {
+     "text": "들어가서",
+     "startMs": 2557,
+     "endMs": 3279
+    },
+    {
+     "text": "고장을",
+     "startMs": 3394,
+     "endMs": 3740
+    },
+    {
+     "text": "낼",
+     "startMs": 3752,
+     "endMs": 3918
+    },
+    {
+     "text": "수",
+     "startMs": 3930,
+     "endMs": 4038
+    },
+    {
+     "text": "있습니다",
+     "startMs": 4049,
+     "endMs": 4764
+    }
+   ],
+   "from": 306,
+   "dur": 141
+  },
+  {
+   "kind": "twist",
+   "fromSec": 14.914,
+   "durSec": 5.027,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -159,
+     "endMs": 327
+    },
+    {
+     "text": "휴대폰",
+     "startMs": 338,
+     "endMs": 836
+    },
+    {
+     "text": "회사는",
+     "startMs": 847,
+     "endMs": 1448
+    },
+    {
+     "text": "쌀에",
+     "startMs": 1583,
+     "endMs": 2069
+    },
+    {
+     "text": "넣지",
+     "startMs": 2080,
+     "endMs": 2381
+    },
+    {
+     "text": "말라고",
+     "startMs": 2393,
+     "endMs": 3064
+    },
+    {
+     "text": "공식적으로",
+     "startMs": 3196,
+     "endMs": 3827
+    },
+    {
+     "text": "안내하고",
+     "startMs": 3838,
+     "endMs": 4301
+    },
+    {
+     "text": "있습니다",
+     "startMs": 4313,
+     "endMs": 5042
+    }
+   ],
+   "revealSec": 1.811,
+   "from": 447,
+   "dur": 151
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "구멍을 아래로, 톡톡",
+   "fromSec": 19.941,
+   "durSec": 4.424,
+   "words": [
+    {
+     "text": "정답은",
+     "startMs": -182,
+     "endMs": 466
+    },
+    {
+     "text": "충전",
+     "startMs": 478,
+     "endMs": 854
+    },
+    {
+     "text": "구멍을",
+     "startMs": 865,
+     "endMs": 1264
+    },
+    {
+     "text": "아래로",
+     "startMs": 1275,
+     "endMs": 1515
+    },
+    {
+     "text": "하고",
+     "startMs": 1526,
+     "endMs": 1995
+    },
+    {
+     "text": "손바닥에",
+     "startMs": 2105,
+     "endMs": 2611
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2623,
+     "endMs": 2953
+    },
+    {
+     "text": "쳐서",
+     "startMs": 2965,
+     "endMs": 3261
+    },
+    {
+     "text": "물을",
+     "startMs": 3272,
+     "endMs": 3580
+    },
+    {
+     "text": "빼는",
+     "startMs": 3591,
+     "endMs": 3808
+    },
+    {
+     "text": "겁니다",
+     "startMs": 3819,
+     "endMs": 4457
+    }
+   ],
+   "from": 598,
+   "dur": 133
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "바람 통하는 곳 + 30분 충전 금지",
+   "fromSec": 24.365,
+   "durSec": 4.139,
+   "words": [
+    {
+     "text": "그다음",
+     "startMs": -182,
+     "endMs": 364
+    },
+    {
+     "text": "바람이",
+     "startMs": 376,
+     "endMs": 721
+    },
+    {
+     "text": "통하는",
+     "startMs": 733,
+     "endMs": 1113
+    },
+    {
+     "text": "곳에",
+     "startMs": 1125,
+     "endMs": 1375
+    },
+    {
+     "text": "두고",
+     "startMs": 1387,
+     "endMs": 1881
+    },
+    {
+     "text": "최소",
+     "startMs": 1996,
+     "endMs": 2262
+    },
+    {
+     "text": "30분은",
+     "startMs": 2274,
+     "endMs": 2916
+    },
+    {
+     "text": "충전하지",
+     "startMs": 2928,
+     "endMs": 3487
+    },
+    {
+     "text": "마세요",
+     "startMs": 3499,
+     "endMs": 4260
+    }
+   ],
+   "from": 731,
+   "dur": 124
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "key": "드라이기 뜨거운 바람도 금지",
+   "fromSec": 28.504,
+   "durSec": 4.156,
+   "words": [
+    {
+     "text": "하나",
+     "startMs": -193,
+     "endMs": 276
+    },
+    {
+     "text": "더",
+     "startMs": 288,
+     "endMs": 721
+    },
+    {
+     "text": "드라이기",
+     "startMs": 876,
+     "endMs": 1275
+    },
+    {
+     "text": "뜨거운",
+     "startMs": 1287,
+     "endMs": 1674
+    },
+    {
+     "text": "바람은",
+     "startMs": 1686,
+     "endMs": 2308
+    },
+    {
+     "text": "부품을",
+     "startMs": 2456,
+     "endMs": 2810
+    },
+    {
+     "text": "망가뜨릴",
+     "startMs": 2822,
+     "endMs": 3350
+    },
+    {
+     "text": "수",
+     "startMs": 3362,
+     "endMs": 3467
+    },
+    {
+     "text": "있어요",
+     "startMs": 3479,
+     "endMs": 4324
+    }
+   ],
+   "from": 855,
+   "dur": 125
+  },
+  {
+   "kind": "cta",
+   "fromSec": 32.66,
+   "durSec": 3.687,
+   "words": [
+    {
+     "text": "쌀통에",
+     "startMs": -165,
+     "endMs": 403
+    },
+    {
+     "text": "넣어",
+     "startMs": 413,
+     "endMs": 634
+    },
+    {
+     "text": "본",
+     "startMs": 645,
+     "endMs": 834
+    },
+    {
+     "text": "분",
+     "startMs": 844,
+     "endMs": 1235
+    },
+    {
+     "text": "댓글로",
+     "startMs": 1337,
+     "endMs": 1642
+    },
+    {
+     "text": "손",
+     "startMs": 1652,
+     "endMs": 2068
+    },
+    {
+     "text": "주변에도",
+     "startMs": 2207,
+     "endMs": 2613
+    },
+    {
+     "text": "꼭",
+     "startMs": 2623,
+     "endMs": 2865
+    },
+    {
+     "text": "알려",
+     "startMs": 2876,
+     "endMs": 3086
+    },
+    {
+     "text": "주세요",
+     "startMs": 3097,
+     "endMs": 3749
+    }
+   ],
+   "from": 980,
+   "dur": 110
+  },
+  {
+   "kind": "outro",
+   "fromSec": 36.347,
+   "durSec": 3.752,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -174,
+     "endMs": 783
+    },
+    {
+     "text": "구독",
+     "startMs": 794,
+     "endMs": 1280
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1386,
+     "endMs": 1977
+    },
+    {
+     "text": "알림",
+     "startMs": 2084,
+     "endMs": 2328
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2339,
+     "endMs": 2912
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2923,
+     "endMs": 3891
+    }
+   ],
+   "from": 1090,
+   "dur": 131
+  }
+ ]
+}

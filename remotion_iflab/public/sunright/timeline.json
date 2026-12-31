@@ -1,0 +1,386 @@
+{
+ "fps": 30,
+ "durationInFrames": 862,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "동네 빌라 꼭대기가 깎인 이유",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.103,
+   "words": [
+    {
+     "text": "동네",
+     "startMs": -159,
+     "endMs": 252
+    },
+    {
+     "text": "빌라",
+     "startMs": 263,
+     "endMs": 520
+    },
+    {
+     "text": "꼭대기",
+     "startMs": 531,
+     "endMs": 1356
+    },
+    {
+     "text": "왜",
+     "startMs": 1465,
+     "endMs": 1594
+    },
+    {
+     "text": "계단처럼",
+     "startMs": 1605,
+     "endMs": 2120
+    },
+    {
+     "text": "깎여",
+     "startMs": 2131,
+     "endMs": 2378
+    },
+    {
+     "text": "있을까요",
+     "startMs": 2388,
+     "endMs": 3203
+    }
+   ],
+   "from": 0,
+   "dur": 93
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "일조권 사선제한",
+   "fromSec": 3.103,
+   "durSec": 5.762,
+   "words": [
+    {
+     "text": "멋도",
+     "startMs": -176,
+     "endMs": 292
+    },
+    {
+     "text": "실수도",
+     "startMs": 303,
+     "endMs": 750
+    },
+    {
+     "text": "아닌",
+     "startMs": 761,
+     "endMs": 1241
+    },
+    {
+     "text": "일조권",
+     "startMs": 1380,
+     "endMs": 1771
+    },
+    {
+     "text": "사선제한",
+     "startMs": 1783,
+     "endMs": 2274
+    },
+    {
+     "text": "때문이에요",
+     "startMs": 2285,
+     "endMs": 3106
+    },
+    {
+     "text": "북쪽",
+     "startMs": 3267,
+     "endMs": 3568
+    },
+    {
+     "text": "이웃집의",
+     "startMs": 3579,
+     "endMs": 3993
+    },
+    {
+     "text": "햇빛을",
+     "startMs": 4004,
+     "endMs": 4417
+    },
+    {
+     "text": "지켜",
+     "startMs": 4428,
+     "endMs": 4696
+    },
+    {
+     "text": "주는",
+     "startMs": 4707,
+     "endMs": 4964
+    },
+    {
+     "text": "규칙이죠",
+     "startMs": 4976,
+     "endMs": 5769
+    }
+   ],
+   "from": 93,
+   "dur": 173
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "이격거리",
+   "fromSec": 8.865,
+   "durSec": 7.331,
+   "words": [
+    {
+     "text": "건물이",
+     "startMs": -181,
+     "endMs": 350
+    },
+    {
+     "text": "높아질수록",
+     "startMs": 361,
+     "endMs": 1120
+    },
+    {
+     "text": "북쪽",
+     "startMs": 1442,
+     "endMs": 1667
+    },
+    {
+     "text": "경계선에서",
+     "startMs": 1678,
+     "endMs": 2290
+    },
+    {
+     "text": "더",
+     "startMs": 2301,
+     "endMs": 2516
+    },
+    {
+     "text": "물려",
+     "startMs": 2527,
+     "endMs": 2844
+    },
+    {
+     "text": "지어야",
+     "startMs": 2856,
+     "endMs": 3162
+    },
+    {
+     "text": "해서",
+     "startMs": 3173,
+     "endMs": 3670
+    },
+    {
+     "text": "10미터가",
+     "startMs": 3789,
+     "endMs": 4293
+    },
+    {
+     "text": "넘는",
+     "startMs": 4305,
+     "endMs": 4622
+    },
+    {
+     "text": "부분은",
+     "startMs": 4633,
+     "endMs": 5097
+    },
+    {
+     "text": "그",
+     "startMs": 5420,
+     "endMs": 5465
+    },
+    {
+     "text": "높이의",
+     "startMs": 5476,
+     "endMs": 5873
+    },
+    {
+     "text": "절반",
+     "startMs": 5884,
+     "endMs": 6235
+    },
+    {
+     "text": "이상",
+     "startMs": 6246,
+     "endMs": 6495
+    },
+    {
+     "text": "띄워야",
+     "startMs": 6507,
+     "endMs": 6869
+    },
+    {
+     "text": "해요",
+     "startMs": 6880,
+     "endMs": 7458
+    }
+   ],
+   "from": 266,
+   "dur": 220
+  },
+  {
+   "kind": "twist",
+   "fromSec": 16.196,
+   "durSec": 4.564,
+   "words": [
+    {
+     "text": "그럼",
+     "startMs": -167,
+     "endMs": 212
+    },
+    {
+     "text": "남쪽은요",
+     "startMs": 222,
+     "endMs": 1044
+    },
+    {
+     "text": "남쪽엔",
+     "startMs": 1075,
+     "endMs": 1734
+    },
+    {
+     "text": "이",
+     "startMs": 1745,
+     "endMs": 1868
+    },
+    {
+     "text": "규칙이",
+     "startMs": 1879,
+     "endMs": 2249
+    },
+    {
+     "text": "없어서",
+     "startMs": 2259,
+     "endMs": 2860
+    },
+    {
+     "text": "깎인",
+     "startMs": 2969,
+     "endMs": 3196
+    },
+    {
+     "text": "쪽이",
+     "startMs": 3207,
+     "endMs": 3485
+    },
+    {
+     "text": "바로",
+     "startMs": 3495,
+     "endMs": 3763
+    },
+    {
+     "text": "북쪽이에요",
+     "startMs": 3773,
+     "endMs": 4669
+    }
+   ],
+   "revealSec": 1.289,
+   "from": 486,
+   "dur": 137
+  },
+  {
+   "kind": "cta",
+   "fromSec": 20.759,
+   "durSec": 2.373,
+   "words": [
+    {
+     "text": "여러분",
+     "startMs": -175,
+     "endMs": 350
+    },
+    {
+     "text": "동네",
+     "startMs": 361,
+     "endMs": 624
+    },
+    {
+     "text": "빌라는",
+     "startMs": 634,
+     "endMs": 1061
+    },
+    {
+     "text": "어느",
+     "startMs": 1072,
+     "endMs": 1269
+    },
+    {
+     "text": "쪽이",
+     "startMs": 1280,
+     "endMs": 1532
+    },
+    {
+     "text": "깎였나요",
+     "startMs": 1543,
+     "endMs": 2529
+    }
+   ],
+   "from": 623,
+   "dur": 71
+  },
+  {
+   "kind": "tap",
+   "fromSec": 23.132,
+   "durSec": 2.333,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -149,
+     "endMs": 923
+    },
+    {
+     "text": "화면",
+     "startMs": 1080,
+     "endMs": 1298
+    },
+    {
+     "text": "두",
+     "startMs": 1308,
+     "endMs": 1434
+    },
+    {
+     "text": "번",
+     "startMs": 1445,
+     "endMs": 1613
+    },
+    {
+     "text": "톡톡",
+     "startMs": 1624,
+     "endMs": 2352
+    }
+   ],
+   "from": 694,
+   "dur": 70
+  },
+  {
+   "kind": "outro",
+   "fromSec": 25.465,
+   "durSec": 2.669,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -162,
+     "endMs": 610
+    },
+    {
+     "text": "구독",
+     "startMs": 716,
+     "endMs": 1073
+    },
+    {
+     "text": "알림",
+     "startMs": 1180,
+     "endMs": 1396
+    },
+    {
+     "text": "설정까지",
+     "startMs": 1406,
+     "endMs": 1929
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 1939,
+     "endMs": 2805
+    }
+   ],
+   "from": 764,
+   "dur": 98
+  }
+ ]
+}

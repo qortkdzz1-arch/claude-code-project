@@ -1,0 +1,463 @@
+{
+ "fps": 30,
+ "durationInFrames": 1048,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "갯벌 위에 세운 도시, 송도는 어떻게 버틸까?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.494,
+   "words": [
+    {
+     "text": "인천",
+     "startMs": -146,
+     "endMs": 313
+    },
+    {
+     "text": "송도",
+     "startMs": 323,
+     "endMs": 854
+    },
+    {
+     "text": "원래",
+     "startMs": 972,
+     "endMs": 1183
+    },
+    {
+     "text": "갯벌이었습니다",
+     "startMs": 1193,
+     "endMs": 2125
+    },
+    {
+     "text": "진흙",
+     "startMs": 2270,
+     "endMs": 2511
+    },
+    {
+     "text": "위",
+     "startMs": 2521,
+     "endMs": 2651
+    },
+    {
+     "text": "빌딩",
+     "startMs": 2661,
+     "endMs": 3260
+    },
+    {
+     "text": "어떻게",
+     "startMs": 3365,
+     "endMs": 3645
+    },
+    {
+     "text": "서",
+     "startMs": 3655,
+     "endMs": 3765
+    },
+    {
+     "text": "있을까요",
+     "startMs": 3775,
+     "endMs": 4596
+    }
+   ],
+   "from": 0,
+   "dur": 135
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "매립",
+   "fromSec": 4.494,
+   "durSec": 6.631,
+   "words": [
+    {
+     "text": "먼저",
+     "startMs": -168,
+     "endMs": 301
+    },
+    {
+     "text": "바다를",
+     "startMs": 312,
+     "endMs": 692
+    },
+    {
+     "text": "막고",
+     "startMs": 703,
+     "endMs": 1061
+    },
+    {
+     "text": "모래를",
+     "startMs": 1072,
+     "endMs": 1475
+    },
+    {
+     "text": "부어",
+     "startMs": 1486,
+     "endMs": 1687
+    },
+    {
+     "text": "땅을",
+     "startMs": 1698,
+     "endMs": 2000
+    },
+    {
+     "text": "만드는데요",
+     "startMs": 2011,
+     "endMs": 2841
+    },
+    {
+     "text": "그",
+     "startMs": 2959,
+     "endMs": 3109
+    },
+    {
+     "text": "아래",
+     "startMs": 3120,
+     "endMs": 3344
+    },
+    {
+     "text": "갯벌",
+     "startMs": 3355,
+     "endMs": 3668
+    },
+    {
+     "text": "진흙은",
+     "startMs": 3679,
+     "endMs": 4037
+    },
+    {
+     "text": "물투성이라",
+     "startMs": 4048,
+     "endMs": 4880
+    },
+    {
+     "text": "건물을",
+     "startMs": 4998,
+     "endMs": 5333
+    },
+    {
+     "text": "올리면",
+     "startMs": 5345,
+     "endMs": 5702
+    },
+    {
+     "text": "푹",
+     "startMs": 5714,
+     "endMs": 5926
+    },
+    {
+     "text": "꺼집니다",
+     "startMs": 5937,
+     "endMs": 6686
+    }
+   ],
+   "from": 135,
+   "dur": 199
+  },
+  {
+   "kind": "twist",
+   "fromSec": 11.125,
+   "durSec": 10.508,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -174,
+     "endMs": 325
+    },
+    {
+     "text": "쓰는",
+     "startMs": 336,
+     "endMs": 627
+    },
+    {
+     "text": "게",
+     "startMs": 638,
+     "endMs": 1002
+    },
+    {
+     "text": "연직배수공법입니다",
+     "startMs": 1119,
+     "endMs": 2446
+    },
+    {
+     "text": "PBD라는",
+     "startMs": 2469,
+     "endMs": 3268
+    },
+    {
+     "text": "얇은",
+     "startMs": 3278,
+     "endMs": 3524
+    },
+    {
+     "text": "플라스틱",
+     "startMs": 3534,
+     "endMs": 3958
+    },
+    {
+     "text": "배수판을",
+     "startMs": 3968,
+     "endMs": 4392
+    },
+    {
+     "text": "진흙",
+     "startMs": 4402,
+     "endMs": 4639
+    },
+    {
+     "text": "깊이",
+     "startMs": 4649,
+     "endMs": 4885
+    },
+    {
+     "text": "촘촘히",
+     "startMs": 4895,
+     "endMs": 5270
+    },
+    {
+     "text": "꽂고",
+     "startMs": 5280,
+     "endMs": 5858
+    },
+    {
+     "text": "그",
+     "startMs": 5905,
+     "endMs": 6261
+    },
+    {
+     "text": "위에",
+     "startMs": 6272,
+     "endMs": 6583
+    },
+    {
+     "text": "흙을",
+     "startMs": 6594,
+     "endMs": 6972
+    },
+    {
+     "text": "미리",
+     "startMs": 6983,
+     "endMs": 7239
+    },
+    {
+     "text": "쌓아",
+     "startMs": 7250,
+     "endMs": 7494
+    },
+    {
+     "text": "누르는",
+     "startMs": 7505,
+     "endMs": 7883
+    },
+    {
+     "text": "선행재하공법으로",
+     "startMs": 7894,
+     "endMs": 8961
+    },
+    {
+     "text": "진흙",
+     "startMs": 9116,
+     "endMs": 9324
+    },
+    {
+     "text": "속",
+     "startMs": 9335,
+     "endMs": 9568
+    },
+    {
+     "text": "물을",
+     "startMs": 9579,
+     "endMs": 9824
+    },
+    {
+     "text": "짜냅니다",
+     "startMs": 9835,
+     "endMs": 10579
+    }
+   ],
+   "revealSec": 2.671,
+   "from": 334,
+   "dur": 315
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "말뚝",
+   "fromSec": 21.633,
+   "durSec": 4.013,
+   "words": [
+    {
+     "text": "높은",
+     "startMs": -179,
+     "endMs": 313
+    },
+    {
+     "text": "빌딩은",
+     "startMs": 323,
+     "endMs": 795
+    },
+    {
+     "text": "파일",
+     "startMs": 806,
+     "endMs": 1073
+    },
+    {
+     "text": "기초",
+     "startMs": 1083,
+     "endMs": 1597
+    },
+    {
+     "text": "즉",
+     "startMs": 1705,
+     "endMs": 1873
+    },
+    {
+     "text": "바위층까지",
+     "startMs": 2159,
+     "endMs": 2696
+    },
+    {
+     "text": "말뚝을",
+     "startMs": 2706,
+     "endMs": 3117
+    },
+    {
+     "text": "박아",
+     "startMs": 3127,
+     "endMs": 3333
+    },
+    {
+     "text": "세우고요",
+     "startMs": 3343,
+     "endMs": 4134
+    }
+   ],
+   "from": 649,
+   "dur": 120
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "관리",
+   "fromSec": 25.646,
+   "durSec": 4.528,
+   "words": [
+    {
+     "text": "그래도",
+     "startMs": -178,
+     "endMs": 320
+    },
+    {
+     "text": "땅은",
+     "startMs": 331,
+     "endMs": 671
+    },
+    {
+     "text": "조금씩",
+     "startMs": 682,
+     "endMs": 1123
+    },
+    {
+     "text": "가라앉아서",
+     "startMs": 1135,
+     "endMs": 1985
+    },
+    {
+     "text": "지금도",
+     "startMs": 2105,
+     "endMs": 2447
+    },
+    {
+     "text": "계속",
+     "startMs": 2459,
+     "endMs": 2787
+    },
+    {
+     "text": "지켜보며",
+     "startMs": 2798,
+     "endMs": 3342
+    },
+    {
+     "text": "관리하고",
+     "startMs": 3353,
+     "endMs": 3863
+    },
+    {
+     "text": "있습니다",
+     "startMs": 3874,
+     "endMs": 4587
+    }
+   ],
+   "from": 769,
+   "dur": 136
+  },
+  {
+   "kind": "cta",
+   "fromSec": 30.174,
+   "durSec": 2.298,
+   "words": [
+    {
+     "text": "송도",
+     "startMs": -148,
+     "endMs": 301
+    },
+    {
+     "text": "가",
+     "startMs": 312,
+     "endMs": 469
+    },
+    {
+     "text": "보신",
+     "startMs": 479,
+     "endMs": 762
+    },
+    {
+     "text": "분",
+     "startMs": 773,
+     "endMs": 1140
+    },
+    {
+     "text": "댓글로",
+     "startMs": 1257,
+     "endMs": 1567
+    },
+    {
+     "text": "알려",
+     "startMs": 1577,
+     "endMs": 1787
+    },
+    {
+     "text": "주세요",
+     "startMs": 1797,
+     "endMs": 2468
+    }
+   ],
+   "from": 905,
+   "dur": 69
+  },
+  {
+   "kind": "outro",
+   "fromSec": 32.473,
+   "durSec": 1.871,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -144,
+     "endMs": 730
+    },
+    {
+     "text": "구독",
+     "startMs": 740,
+     "endMs": 1224
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1333,
+     "endMs": 2005
+    }
+   ],
+   "from": 974,
+   "dur": 74
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "fps": 30,
+ "durationInFrames": 1223,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 자유의 여신상이 구릿빛이었다면",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 5.842,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -189,
+     "endMs": 373
+    },
+    {
+     "text": "자유의",
+     "startMs": 385,
+     "endMs": 948
+    },
+    {
+     "text": "여신상이",
+     "startMs": 960,
+     "endMs": 1810
+    },
+    {
+     "text": "초록색이",
+     "startMs": 1948,
+     "endMs": 2673
+    },
+    {
+     "text": "아니라",
+     "startMs": 2685,
+     "endMs": 3048
+    },
+    {
+     "text": "구릿빛이었다면",
+     "startMs": 3060,
+     "endMs": 4260
+    },
+    {
+     "text": "상상만",
+     "startMs": 3971,
+     "endMs": 4646
+    },
+    {
+     "text": "해도",
+     "startMs": 4658,
+     "endMs": 4946
+    },
+    {
+     "text": "어색하죠",
+     "startMs": 4958,
+     "endMs": 5896
+    }
+   ],
+   "from": 0,
+   "dur": 175
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "겉면은 전부 구리판",
+   "fromSec": 5.842,
+   "durSec": 3.805,
+   "words": [
+    {
+     "text": "근데",
+     "startMs": -192,
+     "endMs": 395
+    },
+    {
+     "text": "여신상",
+     "startMs": 407,
+     "endMs": 907
+    },
+    {
+     "text": "겉은",
+     "startMs": 920,
+     "endMs": 1495
+    },
+    {
+     "text": "전부",
+     "startMs": 1620,
+     "endMs": 2107
+    },
+    {
+     "text": "구리판으로",
+     "startMs": 2120,
+     "endMs": 2770
+    },
+    {
+     "text": "만들었어요",
+     "startMs": 2782,
+     "endMs": 3920
+    }
+   ],
+   "from": 175,
+   "dur": 114
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "두께 2.4mm",
+   "fromSec": 9.647,
+   "durSec": 3.982,
+   "words": [
+    {
+     "text": "두께는",
+     "startMs": -227,
+     "endMs": 585
+    },
+    {
+     "text": "2.4밀리",
+     "startMs": 597,
+     "endMs": 1810
+    },
+    {
+     "text": "얇은",
+     "startMs": 1935,
+     "endMs": 2372
+    },
+    {
+     "text": "동전",
+     "startMs": 2385,
+     "endMs": 2797
+    },
+    {
+     "text": "두",
+     "startMs": 2810,
+     "endMs": 2985
+    },
+    {
+     "text": "개",
+     "startMs": 2997,
+     "endMs": 3135
+    },
+    {
+     "text": "정도예요",
+     "startMs": 3147,
+     "endMs": 4047
+    }
+   ],
+   "from": 289,
+   "dur": 120
+  },
+  {
+   "kind": "twist",
+   "fromSec": 13.629,
+   "durSec": 6.297,
+   "words": [
+    {
+     "text": "그러니까",
+     "startMs": -176,
+     "endMs": 535
+    },
+    {
+     "text": "1886년",
+     "startMs": 548,
+     "endMs": 2035
+    },
+    {
+     "text": "처음",
+     "startMs": 2160,
+     "endMs": 2673
+    },
+    {
+     "text": "세웠을",
+     "startMs": 2685,
+     "endMs": 3135
+    },
+    {
+     "text": "때는",
+     "startMs": 3148,
+     "endMs": 3660
+    },
+    {
+     "text": "진짜",
+     "startMs": 3749,
+     "endMs": 4311
+    },
+    {
+     "text": "반짝이는",
+     "startMs": 4324,
+     "endMs": 4974
+    },
+    {
+     "text": "구릿빛이었어요",
+     "startMs": 4986,
+     "endMs": 6461
+    }
+   ],
+   "revealSec": 4.011,
+   "from": 409,
+   "dur": 189
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "20년 만에 초록",
+   "fromSec": 19.926,
+   "durSec": 4.674,
+   "words": [
+    {
+     "text": "비랑",
+     "startMs": -219,
+     "endMs": 330
+    },
+    {
+     "text": "바닷바람을",
+     "startMs": 343,
+     "endMs": 955
+    },
+    {
+     "text": "맞으면서",
+     "startMs": 968,
+     "endMs": 1843
+    },
+    {
+     "text": "20년쯤",
+     "startMs": 2005,
+     "endMs": 2843
+    },
+    {
+     "text": "지나",
+     "startMs": 2855,
+     "endMs": 3193
+    },
+    {
+     "text": "초록색이",
+     "startMs": 3205,
+     "endMs": 3780
+    },
+    {
+     "text": "된",
+     "startMs": 3793,
+     "endMs": 3968
+    },
+    {
+     "text": "거예요",
+     "startMs": 3980,
+     "endMs": 4780
+    }
+   ],
+   "from": 598,
+   "dur": 140
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "녹 = 보호막",
+   "fromSec": 24.6,
+   "durSec": 4.273,
+   "words": [
+    {
+     "text": "근데",
+     "startMs": -207,
+     "endMs": 405
+    },
+    {
+     "text": "이",
+     "startMs": 417,
+     "endMs": 617
+    },
+    {
+     "text": "초록",
+     "startMs": 630,
+     "endMs": 980
+    },
+    {
+     "text": "녹이",
+     "startMs": 992,
+     "endMs": 1592
+    },
+    {
+     "text": "오히려",
+     "startMs": 1730,
+     "endMs": 2330
+    },
+    {
+     "text": "속을",
+     "startMs": 2342,
+     "endMs": 2692
+    },
+    {
+     "text": "지켜",
+     "startMs": 2705,
+     "endMs": 3005
+    },
+    {
+     "text": "주는",
+     "startMs": 3017,
+     "endMs": 3280
+    },
+    {
+     "text": "갑옷이래요",
+     "startMs": 3292,
+     "endMs": 4380
+    }
+   ],
+   "from": 738,
+   "dur": 128
+  },
+  {
+   "kind": "cta",
+   "fromSec": 28.873,
+   "durSec": 6.223,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -180,
+     "endMs": 556
+    },
+    {
+     "text": "구릿빛이",
+     "startMs": 569,
+     "endMs": 1144
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1156,
+     "endMs": 2006
+    },
+    {
+     "text": "초록색이",
+     "startMs": 2069,
+     "endMs": 2794
+    },
+    {
+     "text": "좋아요",
+     "startMs": 2806,
+     "endMs": 3706
+    },
+    {
+     "text": "댓글로",
+     "startMs": 4606,
+     "endMs": 5244
+    },
+    {
+     "text": "알려",
+     "startMs": 5256,
+     "endMs": 5531
+    },
+    {
+     "text": "주세요",
+     "startMs": 5544,
+     "endMs": 6319
+    }
+   ],
+   "from": 866,
+   "dur": 187
+  },
+  {
+   "kind": "outro",
+   "fromSec": 35.096,
+   "durSec": 5.068,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -198,
+     "endMs": 889
+    },
+    {
+     "text": "구독",
+     "startMs": 901,
+     "endMs": 1639
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1739,
+     "endMs": 2889
+    },
+    {
+     "text": "알림",
+     "startMs": 2964,
+     "endMs": 3414
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3426,
+     "endMs": 4076
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 4089,
+     "endMs": 5189
+    }
+   ],
+   "from": 1053,
+   "dur": 170
+  }
+ ]
+}

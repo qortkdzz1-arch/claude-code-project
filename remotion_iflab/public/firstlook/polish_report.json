@@ -1,0 +1,53 @@
+{
+ "target_rate": 7.41,
+ "segments": [
+  {
+   "text": "여자들이 남자 볼 때, 1위는 얼굴일까요? ",
+   "rate_before": 7.57,
+   "tempo": 0.98,
+   "gain_db": 0.4
+  },
+  {
+   "text": "첫인상은 단 0.1초 만에 정해지는데요, 이",
+   "rate_before": 7.03,
+   "tempo": 1.055,
+   "gain_db": -0.1
+  },
+  {
+   "text": "그래서 잘생긴 얼굴보다, 깔끔한 머리와 옷차",
+   "rate_before": 7.34,
+   "tempo": 1.01,
+   "gain_db": 0.6
+  },
+  {
+   "text": "그럼 오래 만날 사람은요?",
+   "rate_before": 7.49,
+   "tempo": 0.99,
+   "gain_db": -0.9
+  },
+  {
+   "text": "37개 나라 조사에서 1위는, 다정하고 이해",
+   "rate_before": 7.66,
+   "tempo": 0.968,
+   "gain_db": -0.3
+  },
+  {
+   "text": "결국 1위는 타고나는 게 아니라, 오늘부터 ",
+   "rate_before": 8.42,
+   "tempo": 0.92,
+   "gain_db": -0.4
+  },
+  {
+   "text": "여러분 생각엔, 뭐가 제일 중요한가요?",
+   "rate_before": 7.3,
+   "tempo": 1.016,
+   "gain_db": 0.1
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.057,
+   "gain_db": 0.3
+  }
+ ]
+}

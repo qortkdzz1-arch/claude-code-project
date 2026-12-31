@@ -1,0 +1,53 @@
+{
+ "target_rate": 7.2,
+ "segments": [
+  {
+   "text": "아파트 꼭대기 이 왕관, 안에 뭐가 있을까요",
+   "rate_before": 6.67,
+   "tempo": 1.079,
+   "gain_db": 1.1
+  },
+  {
+   "text": "원래 옥탑은, 엘리베이터 기계실과 물탱크를 ",
+   "rate_before": 7.94,
+   "tempo": 0.92,
+   "gain_db": 0.2
+  },
+  {
+   "text": "그럼 요즘 왕관 속은요?",
+   "rate_before": 6.84,
+   "tempo": 1.052,
+   "gain_db": -0.3
+  },
+  {
+   "text": "대부분 아무것도 없는, 철골 장식입니다!",
+   "rate_before": 7.14,
+   "tempo": 1.007,
+   "gain_db": -1.4
+  },
+  {
+   "text": "멀리서도 우리 단지를 알아보게 하는 간판이자",
+   "rate_before": 8.15,
+   "tempo": 0.92,
+   "gain_db": 0.3
+  },
+  {
+   "text": "게다가 조건만 맞으면 12미터까지는 건물 높",
+   "rate_before": 7.63,
+   "tempo": 0.943,
+   "gain_db": 0.7
+  },
+  {
+   "text": "여러분 아파트 꼭대기엔 뭐가 있나요?",
+   "rate_before": 7.25,
+   "tempo": 0.993,
+   "gain_db": -0.3
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.025,
+   "gain_db": -0.2
+  }
+ ]
+}

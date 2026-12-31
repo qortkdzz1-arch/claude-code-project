@@ -1,0 +1,393 @@
+{
+ "fps": 30,
+ "durationInFrames": 891,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "계기판 주유 표시 옆 작은 화살표, 장식이 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.13,
+   "words": [
+    {
+     "text": "계기판",
+     "startMs": -189,
+     "endMs": 426
+    },
+    {
+     "text": "주유",
+     "startMs": 437,
+     "endMs": 690
+    },
+    {
+     "text": "표시",
+     "startMs": 701,
+     "endMs": 975
+    },
+    {
+     "text": "옆에",
+     "startMs": 986,
+     "endMs": 1184
+    },
+    {
+     "text": "있는",
+     "startMs": 1195,
+     "endMs": 1558
+    },
+    {
+     "text": "이",
+     "startMs": 1569,
+     "endMs": 1690
+    },
+    {
+     "text": "작은",
+     "startMs": 1701,
+     "endMs": 1987
+    },
+    {
+     "text": "화살표",
+     "startMs": 1998,
+     "endMs": 2690
+    },
+    {
+     "text": "그냥",
+     "startMs": 2797,
+     "endMs": 2987
+    },
+    {
+     "text": "장식이",
+     "startMs": 2998,
+     "endMs": 3427
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 3438,
+     "endMs": 4152
+    }
+   ],
+   "from": 0,
+   "dur": 124
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "남의 차는 주유구가 헷갈린다",
+   "fromSec": 4.13,
+   "durSec": 3.693,
+   "words": [
+    {
+     "text": "렌터카나",
+     "startMs": -183,
+     "endMs": 556
+    },
+    {
+     "text": "남의",
+     "startMs": 568,
+     "endMs": 818
+    },
+    {
+     "text": "차를",
+     "startMs": 830,
+     "endMs": 1069
+    },
+    {
+     "text": "타면",
+     "startMs": 1080,
+     "endMs": 1559
+    },
+    {
+     "text": "주유구가",
+     "startMs": 1733,
+     "endMs": 2200
+    },
+    {
+     "text": "어느",
+     "startMs": 2211,
+     "endMs": 2439
+    },
+    {
+     "text": "쪽인지",
+     "startMs": 2450,
+     "endMs": 2906
+    },
+    {
+     "text": "헷갈리죠",
+     "startMs": 2917,
+     "endMs": 3714
+    }
+   ],
+   "from": 124,
+   "dur": 111
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "반대로 대면 호스가 안 닿는다",
+   "fromSec": 7.823,
+   "durSec": 3.693,
+   "words": [
+    {
+     "text": "반대쪽으로",
+     "startMs": -191,
+     "endMs": 608
+    },
+    {
+     "text": "대면",
+     "startMs": 619,
+     "endMs": 967
+    },
+    {
+     "text": "호스가",
+     "startMs": 979,
+     "endMs": 1430
+    },
+    {
+     "text": "안",
+     "startMs": 1442,
+     "endMs": 1581
+    },
+    {
+     "text": "닿아서",
+     "startMs": 1593,
+     "endMs": 2180
+    },
+    {
+     "text": "차를",
+     "startMs": 2293,
+     "endMs": 2506
+    },
+    {
+     "text": "다시",
+     "startMs": 2518,
+     "endMs": 2842
+    },
+    {
+     "text": "빼야",
+     "startMs": 2854,
+     "endMs": 3097
+    },
+    {
+     "text": "합니다",
+     "startMs": 3109,
+     "endMs": 3723
+    }
+   ],
+   "from": 235,
+   "dur": 110
+  },
+  {
+   "kind": "twist",
+   "fromSec": 11.516,
+   "durSec": 3.607,
+   "words": [
+    {
+     "text": "그래서",
+     "startMs": -166,
+     "endMs": 341
+    },
+    {
+     "text": "이",
+     "startMs": 353,
+     "endMs": 507
+    },
+    {
+     "text": "화살표는",
+     "startMs": 518,
+     "endMs": 1303
+    },
+    {
+     "text": "주유구가",
+     "startMs": 1390,
+     "endMs": 2082
+    },
+    {
+     "text": "있는",
+     "startMs": 2094,
+     "endMs": 2329
+    },
+    {
+     "text": "쪽을",
+     "startMs": 2341,
+     "endMs": 2650
+    },
+    {
+     "text": "가리킵니다",
+     "startMs": 2662,
+     "endMs": 3613
+    }
+   ],
+   "revealSec": 1.655,
+   "from": 345,
+   "dur": 109
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "호스 그림 방향은 상관없다",
+   "fromSec": 15.123,
+   "durSec": 4.734,
+   "words": [
+    {
+     "text": "주유기",
+     "startMs": -182,
+     "endMs": 418
+    },
+    {
+     "text": "그림의",
+     "startMs": 429,
+     "endMs": 758
+    },
+    {
+     "text": "호스",
+     "startMs": 769,
+     "endMs": 1019
+    },
+    {
+     "text": "방향은",
+     "startMs": 1030,
+     "endMs": 1518
+    },
+    {
+     "text": "차마다",
+     "startMs": 1529,
+     "endMs": 1881
+    },
+    {
+     "text": "달라서",
+     "startMs": 1892,
+     "endMs": 2554
+    },
+    {
+     "text": "꼭",
+     "startMs": 2664,
+     "endMs": 2892
+    },
+    {
+     "text": "이",
+     "startMs": 3173,
+     "endMs": 3260
+    },
+    {
+     "text": "화살표를",
+     "startMs": 3271,
+     "endMs": 3872
+    },
+    {
+     "text": "보셔야",
+     "startMs": 3884,
+     "endMs": 4224
+    },
+    {
+     "text": "해요",
+     "startMs": 4235,
+     "endMs": 4836
+    }
+   ],
+   "from": 454,
+   "dur": 142
+  },
+  {
+   "kind": "cta",
+   "fromSec": 19.856,
+   "durSec": 5.476,
+   "words": [
+    {
+     "text": "지금",
+     "startMs": -214,
+     "endMs": 292
+    },
+    {
+     "text": "바로",
+     "startMs": 304,
+     "endMs": 810
+    },
+    {
+     "text": "여러분",
+     "startMs": 984,
+     "endMs": 1314
+    },
+    {
+     "text": "차",
+     "startMs": 1326,
+     "endMs": 1487
+    },
+    {
+     "text": "계기판을",
+     "startMs": 1499,
+     "endMs": 2092
+    },
+    {
+     "text": "확인해",
+     "startMs": 2105,
+     "endMs": 2475
+    },
+    {
+     "text": "보세요",
+     "startMs": 2487,
+     "endMs": 3136
+    },
+    {
+     "text": "운전하는",
+     "startMs": 3299,
+     "endMs": 3729
+    },
+    {
+     "text": "친구한테도",
+     "startMs": 3742,
+     "endMs": 4421
+    },
+    {
+     "text": "공유해",
+     "startMs": 4433,
+     "endMs": 4816
+    },
+    {
+     "text": "주세요",
+     "startMs": 4828,
+     "endMs": 5607
+    }
+   ],
+   "from": 596,
+   "dur": 164
+  },
+  {
+   "kind": "outro",
+   "fromSec": 25.332,
+   "durSec": 3.758,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -173,
+     "endMs": 781
+    },
+    {
+     "text": "구독",
+     "startMs": 792,
+     "endMs": 1277
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1383,
+     "endMs": 1972
+    },
+    {
+     "text": "알림",
+     "startMs": 2079,
+     "endMs": 2323
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2334,
+     "endMs": 2905
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2916,
+     "endMs": 3882
+    }
+   ],
+   "from": 760,
+   "dur": 131
+  }
+ ]
+}

@@ -1,0 +1,559 @@
+{
+ "fps": 30,
+ "durationInFrames": 1301,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "만약 싼샤댐이 무너진다면?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.759,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -148,
+     "endMs": 298
+    },
+    {
+     "text": "세계에서",
+     "startMs": 308,
+     "endMs": 745
+    },
+    {
+     "text": "가장",
+     "startMs": 756,
+     "endMs": 1071
+    },
+    {
+     "text": "큰",
+     "startMs": 1081,
+     "endMs": 1264
+    },
+    {
+     "text": "댐",
+     "startMs": 1274,
+     "endMs": 1599
+    },
+    {
+     "text": "싼샤댐이",
+     "startMs": 1747,
+     "endMs": 2164
+    },
+    {
+     "text": "무너진다면",
+     "startMs": 2174,
+     "endMs": 2763
+    },
+    {
+     "text": "어떻게",
+     "startMs": 2773,
+     "endMs": 3109
+    },
+    {
+     "text": "될까요",
+     "startMs": 3119,
+     "endMs": 3861
+    }
+   ],
+   "from": 0,
+   "dur": 113
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "물 390억 톤",
+   "fromSec": 3.759,
+   "durSec": 4.737,
+   "words": [
+    {
+     "text": "댐",
+     "startMs": -161,
+     "endMs": 167
+    },
+    {
+     "text": "뒤에",
+     "startMs": 177,
+     "endMs": 366
+    },
+    {
+     "text": "갇힌",
+     "startMs": 376,
+     "endMs": 675
+    },
+    {
+     "text": "물은",
+     "startMs": 685,
+     "endMs": 1103
+    },
+    {
+     "text": "약",
+     "startMs": 1113,
+     "endMs": 1262
+    },
+    {
+     "text": "390억",
+     "startMs": 1272,
+     "endMs": 1939
+    },
+    {
+     "text": "톤",
+     "startMs": 2219,
+     "endMs": 2505
+    },
+    {
+     "text": "호수",
+     "startMs": 2611,
+     "endMs": 2749
+    },
+    {
+     "text": "길이만",
+     "startMs": 2759,
+     "endMs": 3197
+    },
+    {
+     "text": "600킬로미터가",
+     "startMs": 3207,
+     "endMs": 4023
+    },
+    {
+     "text": "넘습니다",
+     "startMs": 4033,
+     "endMs": 4760
+    }
+   ],
+   "from": 113,
+   "dur": 142
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "하류 도시 위험",
+   "fromSec": 8.496,
+   "durSec": 5.35,
+   "words": [
+    {
+     "text": "이",
+     "startMs": -172,
+     "endMs": 160
+    },
+    {
+     "text": "물이",
+     "startMs": 171,
+     "endMs": 390
+    },
+    {
+     "text": "쏟아지면",
+     "startMs": 400,
+     "endMs": 1130
+    },
+    {
+     "text": "바로",
+     "startMs": 1280,
+     "endMs": 1480
+    },
+    {
+     "text": "아래",
+     "startMs": 1491,
+     "endMs": 1679
+    },
+    {
+     "text": "도시",
+     "startMs": 1689,
+     "endMs": 1991
+    },
+    {
+     "text": "이창부터",
+     "startMs": 2002,
+     "endMs": 2761
+    },
+    {
+     "text": "인구",
+     "startMs": 2871,
+     "endMs": 3054
+    },
+    {
+     "text": "천만이",
+     "startMs": 3064,
+     "endMs": 3408
+    },
+    {
+     "text": "넘는",
+     "startMs": 3418,
+     "endMs": 3804
+    },
+    {
+     "text": "우한시까지",
+     "startMs": 3815,
+     "endMs": 4513
+    },
+    {
+     "text": "위험해집니다",
+     "startMs": 4523,
+     "endMs": 5399
+    }
+   ],
+   "from": 255,
+   "dur": 160
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "전기 식량 공장",
+   "fromSec": 13.846,
+   "durSec": 4.312,
+   "words": [
+    {
+     "text": "2천만",
+     "startMs": -140,
+     "endMs": 442
+    },
+    {
+     "text": "킬로와트가",
+     "startMs": 452,
+     "endMs": 1004
+    },
+    {
+     "text": "넘는",
+     "startMs": 1015,
+     "endMs": 1338
+    },
+    {
+     "text": "전기가",
+     "startMs": 1348,
+     "endMs": 1692
+    },
+    {
+     "text": "한",
+     "startMs": 1702,
+     "endMs": 1848
+    },
+    {
+     "text": "번에",
+     "startMs": 1859,
+     "endMs": 2067
+    },
+    {
+     "text": "꺼지고",
+     "startMs": 2077,
+     "endMs": 2639
+    },
+    {
+     "text": "논과",
+     "startMs": 2749,
+     "endMs": 3028
+    },
+    {
+     "text": "공장까지",
+     "startMs": 3038,
+     "endMs": 3590
+    },
+    {
+     "text": "멈춥니다",
+     "startMs": 3601,
+     "endMs": 4351
+    }
+   ],
+   "from": 415,
+   "dur": 130
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "제주 바다까지",
+   "fromSec": 18.157,
+   "durSec": 9.807,
+   "words": [
+    {
+     "text": "그",
+     "startMs": -174,
+     "endMs": 184
+    },
+    {
+     "text": "많은",
+     "startMs": 196,
+     "endMs": 488
+    },
+    {
+     "text": "민물은",
+     "startMs": 499,
+     "endMs": 971
+    },
+    {
+     "text": "바다를",
+     "startMs": 982,
+     "endMs": 1331
+    },
+    {
+     "text": "건너",
+     "startMs": 1342,
+     "endMs": 1852
+    },
+    {
+     "text": "제주도",
+     "startMs": 1971,
+     "endMs": 2298
+    },
+    {
+     "text": "앞바다까지",
+     "startMs": 2310,
+     "endMs": 2928
+    },
+    {
+     "text": "밀려올",
+     "startMs": 2939,
+     "endMs": 3299
+    },
+    {
+     "text": "수",
+     "startMs": 3310,
+     "endMs": 3400
+    },
+    {
+     "text": "있어요",
+     "startMs": 3411,
+     "endMs": 4053
+    },
+    {
+     "text": "실제로",
+     "startMs": 4215,
+     "endMs": 4597
+    },
+    {
+     "text": "2016년",
+     "startMs": 4608,
+     "endMs": 5383
+    },
+    {
+     "text": "여름",
+     "startMs": 5395,
+     "endMs": 5844
+    },
+    {
+     "text": "폭우로",
+     "startMs": 5963,
+     "endMs": 6227
+    },
+    {
+     "text": "불어난",
+     "startMs": 6238,
+     "endMs": 6654
+    },
+    {
+     "text": "양쯔강",
+     "startMs": 6665,
+     "endMs": 7059
+    },
+    {
+     "text": "물",
+     "startMs": 7070,
+     "endMs": 7216
+    },
+    {
+     "text": "때문에",
+     "startMs": 7227,
+     "endMs": 7666
+    },
+    {
+     "text": "제주도",
+     "startMs": 7677,
+     "endMs": 8036
+    },
+    {
+     "text": "바다가",
+     "startMs": 8048,
+     "endMs": 8430
+    },
+    {
+     "text": "싱거워진",
+     "startMs": 8441,
+     "endMs": 8958
+    },
+    {
+     "text": "적이",
+     "startMs": 8969,
+     "endMs": 9172
+    },
+    {
+     "text": "있습니다",
+     "startMs": 9183,
+     "endMs": 9880
+    }
+   ],
+   "from": 545,
+   "dur": 294
+  },
+  {
+   "kind": "twist",
+   "fromSec": 27.965,
+   "durSec": 6.846,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -167,
+     "endMs": 324
+    },
+    {
+     "text": "반전",
+     "startMs": 334,
+     "endMs": 912
+    },
+    {
+     "text": "싼샤댐은",
+     "startMs": 984,
+     "endMs": 1799
+    },
+    {
+     "text": "콘크리트",
+     "startMs": 1811,
+     "endMs": 2298
+    },
+    {
+     "text": "무게로",
+     "startMs": 2309,
+     "endMs": 2660
+    },
+    {
+     "text": "물을",
+     "startMs": 2671,
+     "endMs": 2932
+    },
+    {
+     "text": "버티는",
+     "startMs": 2943,
+     "endMs": 3339
+    },
+    {
+     "text": "중력식",
+     "startMs": 3351,
+     "endMs": 3826
+    },
+    {
+     "text": "구조라서",
+     "startMs": 3837,
+     "endMs": 4514
+    },
+    {
+     "text": "한",
+     "startMs": 4634,
+     "endMs": 4699
+    },
+    {
+     "text": "번에",
+     "startMs": 4711,
+     "endMs": 4914
+    },
+    {
+     "text": "무너지기는",
+     "startMs": 4926,
+     "endMs": 5515
+    },
+    {
+     "text": "매우",
+     "startMs": 5526,
+     "endMs": 5843
+    },
+    {
+     "text": "어렵다고",
+     "startMs": 5854,
+     "endMs": 6318
+    },
+    {
+     "text": "합니다",
+     "startMs": 6330,
+     "endMs": 6907
+    }
+   ],
+   "revealSec": 1.199,
+   "from": 839,
+   "dur": 205
+  },
+  {
+   "kind": "cta",
+   "fromSec": 34.81,
+   "durSec": 4.373,
+   "words": [
+    {
+     "text": "여러분은",
+     "startMs": -179,
+     "endMs": 467
+    },
+    {
+     "text": "버틴다",
+     "startMs": 478,
+     "endMs": 1183
+    },
+    {
+     "text": "무너진다",
+     "startMs": 1294,
+     "endMs": 1976
+    },
+    {
+     "text": "어느",
+     "startMs": 2086,
+     "endMs": 2263
+    },
+    {
+     "text": "쪽이세요",
+     "startMs": 2274,
+     "endMs": 3069
+    },
+    {
+     "text": "댓글로",
+     "startMs": 3270,
+     "endMs": 3581
+    },
+    {
+     "text": "알려",
+     "startMs": 3592,
+     "endMs": 3822
+    },
+    {
+     "text": "주세요",
+     "startMs": 3832,
+     "endMs": 4480
+    }
+   ],
+   "from": 1044,
+   "dur": 131
+  },
+  {
+   "kind": "outro",
+   "fromSec": 39.183,
+   "durSec": 3.583,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -170,
+     "endMs": 732
+    },
+    {
+     "text": "구독",
+     "startMs": 743,
+     "endMs": 1216
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1325,
+     "endMs": 1884
+    },
+    {
+     "text": "알림",
+     "startMs": 1993,
+     "endMs": 2222
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2232,
+     "endMs": 2772
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 2782,
+     "endMs": 3696
+    }
+   ],
+   "from": 1175,
+   "dur": 126
+  }
+ ]
+}

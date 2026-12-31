@@ -1,0 +1,59 @@
+{
+ "target_rate": 7.47,
+ "segments": [
+  {
+   "text": "여자들이 좋아하는 남자 얼굴, 나이마다 다를",
+   "rate_before": 7.93,
+   "tempo": 0.943,
+   "gain_db": 1.0
+  },
+  {
+   "text": "사춘기 무렵엔 부드러운 미소년 얼굴을 더 좋",
+   "rate_before": 7.47,
+   "tempo": 1.0,
+   "gain_db": 0.2
+  },
+  {
+   "text": "20, 30대엔 턱선 뚜렷한 남자다운 얼굴 ",
+   "rate_before": 7.28,
+   "tempo": 1.026,
+   "gain_db": 1.7
+  },
+  {
+   "text": "그리고 50대 이후엔, 다시 부드러운 얼굴로",
+   "rate_before": 8.24,
+   "tempo": 0.92,
+   "gain_db": -0.1
+  },
+  {
+   "text": "그런데 결혼 상대로는요?",
+   "rate_before": 7.86,
+   "tempo": 0.95,
+   "gain_db": -0.3
+  },
+  {
+   "text": "요즘 결정사 여성들은 조각미남보다, 깔끔한 ",
+   "rate_before": 7.63,
+   "tempo": 0.979,
+   "gain_db": -0.2
+  },
+  {
+   "text": "몸에서는 어디일까요? 20, 30대 여성 절",
+   "rate_before": 6.99,
+   "tempo": 1.069,
+   "gain_db": -0.0
+  },
+  {
+   "text": "여러분 나이대 취향은 어떤가요?",
+   "rate_before": 7.21,
+   "tempo": 1.037,
+   "gain_db": 0.2
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요!",
+   "rate_before": 7.02,
+   "tempo": 1.065,
+   "gain_db": 0.0
+  }
+ ]
+}

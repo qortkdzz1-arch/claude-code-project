@@ -1,0 +1,560 @@
+{
+ "fps": 30,
+ "durationInFrames": 1189,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "알고 보면 이유가 있던 건물 속 비밀 TOP 5",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 3.775,
+   "words": [
+    {
+     "text": "매일",
+     "startMs": -177,
+     "endMs": 265
+    },
+    {
+     "text": "보는데",
+     "startMs": 275,
+     "endMs": 810
+    },
+    {
+     "text": "알고",
+     "startMs": 960,
+     "endMs": 1118
+    },
+    {
+     "text": "보면",
+     "startMs": 1128,
+     "endMs": 1420
+    },
+    {
+     "text": "이유가",
+     "startMs": 1430,
+     "endMs": 1753
+    },
+    {
+     "text": "있던",
+     "startMs": 1763,
+     "endMs": 2015
+    },
+    {
+     "text": "건물",
+     "startMs": 2026,
+     "endMs": 2288
+    },
+    {
+     "text": "속",
+     "startMs": 2298,
+     "endMs": 2510
+    },
+    {
+     "text": "비밀",
+     "startMs": 2809,
+     "endMs": 3026
+    },
+    {
+     "text": "다섯",
+     "startMs": 3036,
+     "endMs": 3318
+    },
+    {
+     "text": "가지",
+     "startMs": 3329,
+     "endMs": 3833
+    }
+   ],
+   "from": 0,
+   "dur": 113
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "key": "5위",
+   "fromSec": 3.775,
+   "durSec": 5.36,
+   "words": [
+    {
+     "text": "5위",
+     "startMs": -164,
+     "endMs": 435
+    },
+    {
+     "text": "에스컬레이터",
+     "startMs": 605,
+     "endMs": 1235
+    },
+    {
+     "text": "옆",
+     "startMs": 1246,
+     "endMs": 1443
+    },
+    {
+     "text": "솔",
+     "startMs": 1453,
+     "endMs": 1639
+    },
+    {
+     "text": "신발",
+     "startMs": 1661,
+     "endMs": 2032
+    },
+    {
+     "text": "청소용이",
+     "startMs": 2043,
+     "endMs": 2501
+    },
+    {
+     "text": "아니라",
+     "startMs": 2512,
+     "endMs": 2993
+    },
+    {
+     "text": "틈에",
+     "startMs": 3108,
+     "endMs": 3263
+    },
+    {
+     "text": "발이",
+     "startMs": 3274,
+     "endMs": 3503
+    },
+    {
+     "text": "끼지",
+     "startMs": 3514,
+     "endMs": 3765
+    },
+    {
+     "text": "않게",
+     "startMs": 3775,
+     "endMs": 3983
+    },
+    {
+     "text": "막는",
+     "startMs": 3994,
+     "endMs": 4386
+    },
+    {
+     "text": "안전장치예요",
+     "startMs": 4397,
+     "endMs": 5466
+    }
+   ],
+   "from": 113,
+   "dur": 161
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "key": "4위",
+   "fromSec": 9.135,
+   "durSec": 5.514,
+   "words": [
+    {
+     "text": "4위",
+     "startMs": -117,
+     "endMs": 565
+    },
+    {
+     "text": "엘리베이터",
+     "startMs": 677,
+     "endMs": 1141
+    },
+    {
+     "text": "거울",
+     "startMs": 1152,
+     "endMs": 1688
+    },
+    {
+     "text": "휠체어가",
+     "startMs": 1840,
+     "endMs": 2247
+    },
+    {
+     "text": "뒤로",
+     "startMs": 2257,
+     "endMs": 2489
+    },
+    {
+     "text": "나올",
+     "startMs": 2500,
+     "endMs": 2753
+    },
+    {
+     "text": "때",
+     "startMs": 2763,
+     "endMs": 3005
+    },
+    {
+     "text": "뒤를",
+     "startMs": 3016,
+     "endMs": 3321
+    },
+    {
+     "text": "보라고",
+     "startMs": 3332,
+     "endMs": 3638
+    },
+    {
+     "text": "단",
+     "startMs": 3648,
+     "endMs": 4059
+    },
+    {
+     "text": "장애인",
+     "startMs": 4186,
+     "endMs": 4510
+    },
+    {
+     "text": "편의시설입니다",
+     "startMs": 4521,
+     "endMs": 5553
+    }
+   ],
+   "from": 274,
+   "dur": 165
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "key": "3위",
+   "fromSec": 14.649,
+   "durSec": 6.328,
+   "words": [
+    {
+     "text": "3위",
+     "startMs": -107,
+     "endMs": 583
+    },
+    {
+     "text": "터널",
+     "startMs": 692,
+     "endMs": 976
+    },
+    {
+     "text": "입구",
+     "startMs": 986,
+     "endMs": 1213
+    },
+    {
+     "text": "조명",
+     "startMs": 1223,
+     "endMs": 1730
+    },
+    {
+     "text": "입구가",
+     "startMs": 1878,
+     "endMs": 2167
+    },
+    {
+     "text": "제일",
+     "startMs": 2177,
+     "endMs": 2435
+    },
+    {
+     "text": "밝은",
+     "startMs": 2445,
+     "endMs": 2692
+    },
+    {
+     "text": "건",
+     "startMs": 2702,
+     "endMs": 3052
+    },
+    {
+     "text": "눈앞이",
+     "startMs": 3203,
+     "endMs": 3495
+    },
+    {
+     "text": "깜깜해지는",
+     "startMs": 3506,
+     "endMs": 4134
+    },
+    {
+     "text": "블랙홀",
+     "startMs": 4144,
+     "endMs": 4525
+    },
+    {
+     "text": "현상을",
+     "startMs": 4535,
+     "endMs": 4906
+    },
+    {
+     "text": "막는",
+     "startMs": 4916,
+     "endMs": 5225
+    },
+    {
+     "text": "입구부",
+     "startMs": 5236,
+     "endMs": 5534
+    },
+    {
+     "text": "조명이에요",
+     "startMs": 5544,
+     "endMs": 6440
+    }
+   ],
+   "from": 439,
+   "dur": 190
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "key": "2위",
+   "fromSec": 20.976,
+   "durSec": 7.344,
+   "words": [
+    {
+     "text": "2위",
+     "startMs": -151,
+     "endMs": 475
+    },
+    {
+     "text": "유리창의",
+     "startMs": 610,
+     "endMs": 1109
+    },
+    {
+     "text": "작은",
+     "startMs": 1120,
+     "endMs": 1433
+    },
+    {
+     "text": "점들",
+     "startMs": 1444,
+     "endMs": 1973
+    },
+    {
+     "text": "새가",
+     "startMs": 2165,
+     "endMs": 2385
+    },
+    {
+     "text": "지나갈",
+     "startMs": 2396,
+     "endMs": 2742
+    },
+    {
+     "text": "수",
+     "startMs": 2752,
+     "endMs": 2871
+    },
+    {
+     "text": "없다고",
+     "startMs": 2882,
+     "endMs": 3206
+    },
+    {
+     "text": "느끼는",
+     "startMs": 3217,
+     "endMs": 3767
+    },
+    {
+     "text": "5",
+     "startMs": 3927,
+     "endMs": 3992
+    },
+    {
+     "text": "곱하기",
+     "startMs": 4003,
+     "endMs": 4413
+    },
+    {
+     "text": "10",
+     "startMs": 4424,
+     "endMs": 4597
+    },
+    {
+     "text": "간격으로",
+     "startMs": 4607,
+     "endMs": 5169
+    },
+    {
+     "text": "찍은",
+     "startMs": 5451,
+     "endMs": 5672
+    },
+    {
+     "text": "조류",
+     "startMs": 5683,
+     "endMs": 5952
+    },
+    {
+     "text": "충돌",
+     "startMs": 5963,
+     "endMs": 6276
+    },
+    {
+     "text": "방지",
+     "startMs": 6287,
+     "endMs": 6557
+    },
+    {
+     "text": "표시입니다",
+     "startMs": 6568,
+     "endMs": 7410
+    }
+   ],
+   "from": 629,
+   "dur": 221
+  },
+  {
+   "kind": "item",
+   "id": 5,
+   "key": "1위",
+   "fromSec": 28.32,
+   "durSec": 5.601,
+   "words": [
+    {
+     "text": "1위",
+     "startMs": -113,
+     "endMs": 433
+    },
+    {
+     "text": "아파트",
+     "startMs": 536,
+     "endMs": 855
+    },
+    {
+     "text": "꼭대기",
+     "startMs": 865,
+     "endMs": 1511
+    },
+    {
+     "text": "왕관",
+     "startMs": 1521,
+     "endMs": 2057
+    },
+    {
+     "text": "안에",
+     "startMs": 2230,
+     "endMs": 2398
+    },
+    {
+     "text": "뭔가",
+     "startMs": 2407,
+     "endMs": 2700
+    },
+    {
+     "text": "있을",
+     "startMs": 2710,
+     "endMs": 2934
+    },
+    {
+     "text": "것",
+     "startMs": 2944,
+     "endMs": 3051
+    },
+    {
+     "text": "같지만",
+     "startMs": 3061,
+     "endMs": 3578
+    },
+    {
+     "text": "대부분",
+     "startMs": 3737,
+     "endMs": 4022
+    },
+    {
+     "text": "속이",
+     "startMs": 4032,
+     "endMs": 4256
+    },
+    {
+     "text": "빈",
+     "startMs": 4266,
+     "endMs": 4500
+    },
+    {
+     "text": "철골",
+     "startMs": 4509,
+     "endMs": 4802
+    },
+    {
+     "text": "장식입니다",
+     "startMs": 4812,
+     "endMs": 5601
+    }
+   ],
+   "from": 850,
+   "dur": 168
+  },
+  {
+   "kind": "cta",
+   "fromSec": 33.921,
+   "durSec": 3.259,
+   "words": [
+    {
+     "text": "몇",
+     "startMs": -166,
+     "endMs": 147
+    },
+    {
+     "text": "개나",
+     "startMs": 157,
+     "endMs": 384
+    },
+    {
+     "text": "알고",
+     "startMs": 395,
+     "endMs": 632
+    },
+    {
+     "text": "있었어요",
+     "startMs": 643,
+     "endMs": 1470
+    },
+    {
+     "text": "댓글로",
+     "startMs": 1677,
+     "endMs": 1991
+    },
+    {
+     "text": "숫자만",
+     "startMs": 2002,
+     "endMs": 2412
+    },
+    {
+     "text": "남겨",
+     "startMs": 2423,
+     "endMs": 2682
+    },
+    {
+     "text": "주세요",
+     "startMs": 2693,
+     "endMs": 3373
+    }
+   ],
+   "from": 1018,
+   "dur": 97
+  },
+  {
+   "kind": "outro",
+   "fromSec": 37.18,
+   "durSec": 1.838,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -139,
+     "endMs": 711
+    },
+    {
+     "text": "구독",
+     "startMs": 721,
+     "endMs": 1193
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1299,
+     "endMs": 1953
+    }
+   ],
+   "from": 1115,
+   "dur": 74
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "target_rate": 6.89,
+ "segments": [
+  {
+   "text": "물에 빠진 휴대폰, 쌀통에 넣으시죠? 정반대",
+   "rate_before": 6.5,
+   "tempo": 1.059,
+   "gain_db": 0.0
+  },
+  {
+   "text": "쌀은 생각보다 습기를 잘 못 빨아들여서, 그",
+   "rate_before": 6.87,
+   "tempo": 1.003,
+   "gain_db": 0.5
+  },
+  {
+   "text": "오히려 쌀가루랑 작은 쌀알이 충전 구멍에 들",
+   "rate_before": 7.22,
+   "tempo": 0.954,
+   "gain_db": 0.1
+  },
+  {
+   "text": "그래서 휴대폰 회사는?",
+   "rate_before": 6.86,
+   "tempo": 1.004,
+   "gain_db": 0.9
+  },
+  {
+   "text": "쌀에 넣지 말라고, 공식적으로 안내하고 있습",
+   "rate_before": 7.02,
+   "tempo": 0.982,
+   "gain_db": -1.1
+  },
+  {
+   "text": "정답은 충전 구멍을 아래로 하고, 손바닥에 ",
+   "rate_before": 6.91,
+   "tempo": 0.997,
+   "gain_db": -0.3
+  },
+  {
+   "text": "그다음 바람이 통하는 곳에 두고, 최소 30",
+   "rate_before": 7.21,
+   "tempo": 0.956,
+   "gain_db": -0.0
+  },
+  {
+   "text": "하나 더! 드라이기 뜨거운 바람은, 부품을 ",
+   "rate_before": 7.12,
+   "tempo": 0.968,
+   "gain_db": 0.7
+  },
+  {
+   "text": "쌀통에 넣어 본 분, 댓글로 손! 주변에도 ",
+   "rate_before": 6.38,
+   "tempo": 1.08,
+   "gain_db": -0.8
+  },
+  {
+   "text": "유익하셨다면 구독, 좋아요, 알림 설정까지 ",
+   "rate_before": 6.67,
+   "tempo": 1.032,
+   "gain_db": -0.2
+  }
+ ]
+}

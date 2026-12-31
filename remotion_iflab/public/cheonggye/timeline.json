@@ -1,0 +1,440 @@
+{
+ "fps": 30,
+ "durationInFrames": 1130,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "청계천 물은 저절로 흐르는 게 아닙니다",
+ "scenes": [
+  {
+   "kind": "hook",
+   "fromSec": 0.0,
+   "durSec": 4.982,
+   "words": [
+    {
+     "text": "서울",
+     "startMs": -177,
+     "endMs": 311
+    },
+    {
+     "text": "한복판을",
+     "startMs": 322,
+     "endMs": 833
+    },
+    {
+     "text": "흐르는",
+     "startMs": 845,
+     "endMs": 1186
+    },
+    {
+     "text": "청계천이죠",
+     "startMs": 1197,
+     "endMs": 2129
+    },
+    {
+     "text": "근데",
+     "startMs": 1826,
+     "endMs": 2326
+    },
+    {
+     "text": "이",
+     "startMs": 2337,
+     "endMs": 2530
+    },
+    {
+     "text": "물",
+     "startMs": 2542,
+     "endMs": 2996
+    },
+    {
+     "text": "저절로",
+     "startMs": 3144,
+     "endMs": 3712
+    },
+    {
+     "text": "흐르는",
+     "startMs": 3723,
+     "endMs": 4064
+    },
+    {
+     "text": "게",
+     "startMs": 4076,
+     "endMs": 4235
+    },
+    {
+     "text": "아닙니다",
+     "startMs": 4246,
+     "endMs": 4985
+    }
+   ],
+   "from": 0,
+   "dur": 149
+  },
+  {
+   "kind": "item",
+   "id": 1,
+   "fromSec": 4.982,
+   "durSec": 3.456,
+   "words": [
+    {
+     "text": "20여",
+     "startMs": -180,
+     "endMs": 353
+    },
+    {
+     "text": "년",
+     "startMs": 364,
+     "endMs": 535
+    },
+    {
+     "text": "전",
+     "startMs": 546,
+     "endMs": 750
+    },
+    {
+     "text": "여기는",
+     "startMs": 762,
+     "endMs": 1284
+    },
+    {
+     "text": "하천이",
+     "startMs": 1387,
+     "endMs": 1909
+    },
+    {
+     "text": "아니라",
+     "startMs": 1921,
+     "endMs": 2250
+    },
+    {
+     "text": "고가도로였습니다",
+     "startMs": 2262,
+     "endMs": 3455
+    }
+   ],
+   "from": 149,
+   "dur": 104
+  },
+  {
+   "kind": "item",
+   "id": 2,
+   "fromSec": 8.438,
+   "durSec": 3.05,
+   "words": [
+    {
+     "text": "그",
+     "startMs": -188,
+     "endMs": 130
+    },
+    {
+     "text": "밑엔",
+     "startMs": 141,
+     "endMs": 505
+    },
+    {
+     "text": "콘크리트로",
+     "startMs": 516,
+     "endMs": 1232
+    },
+    {
+     "text": "덮어",
+     "startMs": 1243,
+     "endMs": 1539
+    },
+    {
+     "text": "버린",
+     "startMs": 1550,
+     "endMs": 1766
+    },
+    {
+     "text": "하천이",
+     "startMs": 1777,
+     "endMs": 2141
+    },
+    {
+     "text": "숨어",
+     "startMs": 2152,
+     "endMs": 2391
+    },
+    {
+     "text": "있었죠",
+     "startMs": 2402,
+     "endMs": 2959
+    }
+   ],
+   "from": 253,
+   "dur": 92
+  },
+  {
+   "kind": "item",
+   "id": 3,
+   "fromSec": 11.488,
+   "durSec": 4.804,
+   "words": [
+    {
+     "text": "2005년",
+     "startMs": -143,
+     "endMs": 844
+    },
+    {
+     "text": "고가도로를",
+     "startMs": 992,
+     "endMs": 1754
+    },
+    {
+     "text": "뜯어내고",
+     "startMs": 1765,
+     "endMs": 2390
+    },
+    {
+     "text": "5.8킬로미터를",
+     "startMs": 2401,
+     "endMs": 3708
+    },
+    {
+     "text": "다시",
+     "startMs": 3719,
+     "endMs": 4004
+    },
+    {
+     "text": "열었습니다",
+     "startMs": 4015,
+     "endMs": 4822
+    }
+   ],
+   "from": 345,
+   "dur": 144
+  },
+  {
+   "kind": "twist",
+   "fromSec": 16.292,
+   "durSec": 8.163,
+   "words": [
+    {
+     "text": "그런데",
+     "startMs": -176,
+     "endMs": 403
+    },
+    {
+     "text": "원래",
+     "startMs": 414,
+     "endMs": 733
+    },
+    {
+     "text": "청계천은",
+     "startMs": 744,
+     "endMs": 1539
+    },
+    {
+     "text": "비",
+     "startMs": 1687,
+     "endMs": 2073
+    },
+    {
+     "text": "올",
+     "startMs": 2085,
+     "endMs": 2267
+    },
+    {
+     "text": "때만",
+     "startMs": 2278,
+     "endMs": 2585
+    },
+    {
+     "text": "물이",
+     "startMs": 2596,
+     "endMs": 2858
+    },
+    {
+     "text": "흐르는",
+     "startMs": 2869,
+     "endMs": 3198
+    },
+    {
+     "text": "마른",
+     "startMs": 3210,
+     "endMs": 3471
+    },
+    {
+     "text": "하천이었습니다",
+     "startMs": 3483,
+     "endMs": 4517
+    },
+    {
+     "text": "그래서",
+     "startMs": 4619,
+     "endMs": 5131
+    },
+    {
+     "text": "지금은",
+     "startMs": 5142,
+     "endMs": 5665
+    },
+    {
+     "text": "한강",
+     "startMs": 5676,
+     "endMs": 6085
+    },
+    {
+     "text": "물을",
+     "startMs": 6097,
+     "endMs": 6404
+    },
+    {
+     "text": "펌프로",
+     "startMs": 6415,
+     "endMs": 6835
+    },
+    {
+     "text": "끌어와",
+     "startMs": 6847,
+     "endMs": 7188
+    },
+    {
+     "text": "흘려보냅니다",
+     "startMs": 7199,
+     "endMs": 8153
+    }
+   ],
+   "revealSec": 4.851,
+   "from": 489,
+   "dur": 245
+  },
+  {
+   "kind": "item",
+   "id": 4,
+   "fromSec": 24.455,
+   "durSec": 3.276,
+   "words": [
+    {
+     "text": "그렇게",
+     "startMs": -174,
+     "endMs": 291
+    },
+    {
+     "text": "흘려보내는",
+     "startMs": 302,
+     "endMs": 984
+    },
+    {
+     "text": "물이",
+     "startMs": 995,
+     "endMs": 1564
+    },
+    {
+     "text": "하루",
+     "startMs": 1654,
+     "endMs": 2052
+    },
+    {
+     "text": "약",
+     "startMs": 2064,
+     "endMs": 2211
+    },
+    {
+     "text": "10만",
+     "startMs": 2223,
+     "endMs": 2541
+    },
+    {
+     "text": "톤입니다",
+     "startMs": 2552,
+     "endMs": 3291
+    }
+   ],
+   "from": 734,
+   "dur": 98
+  },
+  {
+   "kind": "cta",
+   "fromSec": 27.731,
+   "durSec": 4.763,
+   "words": [
+    {
+     "text": "만약",
+     "startMs": -191,
+     "endMs": 354
+    },
+    {
+     "text": "이",
+     "startMs": 365,
+     "endMs": 513
+    },
+    {
+     "text": "펌프를",
+     "startMs": 524,
+     "endMs": 922
+    },
+    {
+     "text": "끄면",
+     "startMs": 933,
+     "endMs": 1274
+    },
+    {
+     "text": "어떻게",
+     "startMs": 1286,
+     "endMs": 1649
+    },
+    {
+     "text": "될까요",
+     "startMs": 1661,
+     "endMs": 2467
+    },
+    {
+     "text": "댓글로",
+     "startMs": 3304,
+     "endMs": 3883
+    },
+    {
+     "text": "알려",
+     "startMs": 3895,
+     "endMs": 4145
+    },
+    {
+     "text": "주세요",
+     "startMs": 4156,
+     "endMs": 4861
+    }
+   ],
+   "from": 832,
+   "dur": 143
+  },
+  {
+   "kind": "outro",
+   "fromSec": 32.494,
+   "durSec": 4.587,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -181,
+     "endMs": 806
+    },
+    {
+     "text": "구독",
+     "startMs": 818,
+     "endMs": 1488
+    },
+    {
+     "text": "좋아요",
+     "startMs": 1579,
+     "endMs": 2625
+    },
+    {
+     "text": "알림",
+     "startMs": 2693,
+     "endMs": 3102
+    },
+    {
+     "text": "설정까지",
+     "startMs": 3113,
+     "endMs": 3704
+    },
+    {
+     "text": "부탁드려요",
+     "startMs": 3716,
+     "endMs": 4716
+    }
+   ],
+   "from": 975,
+   "dur": 155
+  }
+ ]
+}
