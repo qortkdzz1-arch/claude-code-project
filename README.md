@@ -11,6 +11,8 @@
   - 코드는 `remotion_iflab/src/genes9/`, 준비 스크립트는 `remotion_iflab/scripts/prep_short.py`
 - `.claude/skills/premium-3d-timelapse/`: 고퀄 3D 기준 스킬 (여의도 100년 AI 타임랩스 분석). 키트 `remotion_iflab/src/kit/realism.tsx`, 예제 `src/kit/ProDemo.tsx`, 데모 영상 `benchmark/realism_kit_demo.mp4`, Pro 레이어 `benchmark/realism_kit_demo_pro.mp4`, 비교 `benchmark/realism_before_after.mp4` (타임랩스 요청 때 사용)
 - `benchmark/인기쇼츠_분석_2026-12-29.md`: 같은 장르 한국 쇼츠 약 290개 조회수 비교와 도입 규칙 (스킬 0-1번에 반영)
+- `shorts_omakase/`: 오마카세는 고급 식당이 아니다? (사진 쇼츠, 28초). 사용자가 찍은 오마카세 사진 8장으로 만든 사진 편집 영상(켄번스 확대·이동, 크로스페이드, 이름표, 비교 카드)
+  - `오마카세_vs_파인다이닝_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`. 코드는 `remotion_iflab/src/omakase/`, 사진은 `remotion_iflab/public/omakase/`
 - `shorts_busan/`: 부산역, 처음엔 여기가 아니었다? (3D 타임랩스, 29초). premium-3d-timelapse 스킬 + Pro 레이어 첫 적용: 고정 드론 구도, 1910 붉은 벽돌 역사 → 1953 대화재 → 1969 초량 → 2004 유리 역사(사용자 사진 참고), 화재 순간 음악 +6dB
   - `부산역_타임랩스_3D_쇼츠.mp4`, 썸네일 2종, `유튜브_업로드_가이드.md`, `script.json`. 코드는 `remotion_iflab/src/busan/`, 음악 swell은 `scripts/swell_mix.py`
 - `shorts_jamsil/`: 잠실이 원래 섬이었다? (3D 타임랩스 쇼츠, 33초). 벤치마크 적용 첫 편: 아는 장소 3D 타임랩스 + "석촌호수의 정체" 반전

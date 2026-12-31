@@ -14,6 +14,9 @@ import { JamsilThumb } from "./jamsil/Thumb";
 import { ProDemo } from "./kit/ProDemo";
 import { Busan } from "./busan/Busan";
 import { BusanThumb } from "./busan/Thumb";
+import { Omakase } from "./omakase/Omakase";
+import { OmakaseThumb } from "./omakase/Thumb";
+import omakase from "../public/omakase/timeline.json";
 import busan from "../public/busan/timeline.json";
 import jamsil from "../public/jamsil/timeline.json";
 import amazon from "../public/amazon/timeline.json";
@@ -30,6 +33,9 @@ export const RemotionRoot = () => {
       <Composition id="Busan" component={Busan} durationInFrames={busan.durationInFrames} fps={30} width={1080} height={1920} />
       <Still id="BusanThumbV" component={BusanThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="BusanThumbH" component={BusanThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
+      <Composition id="Omakase" component={Omakase} durationInFrames={omakase.durationInFrames} fps={30} width={1080} height={1920} />
+      <Still id="OmakaseThumbV" component={OmakaseThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
+      <Still id="OmakaseThumbH" component={OmakaseThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />
       <Composition id="ProDemo" component={ProDemo} durationInFrames={240} fps={30} width={1080} height={1920} />
       <Still id="JamsilThumbV" component={JamsilThumb} defaultProps={{ variant: "v" as const }} width={1080} height={1920} />
       <Still id="JamsilThumbH" component={JamsilThumb} defaultProps={{ variant: "h" as const }} width={1280} height={720} />

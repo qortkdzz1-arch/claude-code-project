@@ -1,0 +1,343 @@
+{
+ "fps": 30,
+ "durationInFrames": 831,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "오마카세는 고급 식당이 아니다?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "imgs": [
+    "tuna"
+   ],
+   "labels": [
+    "참치 붉은살 (아카미)"
+   ],
+   "fromSec": 0.0,
+   "durSec": 3.155,
+   "words": [
+    {
+     "text": "오마카세",
+     "startMs": -133,
+     "endMs": 841
+    },
+    {
+     "text": "고급",
+     "startMs": 1003,
+     "endMs": 1553
+    },
+    {
+     "text": "식당이란",
+     "startMs": 1566,
+     "endMs": 2116
+    },
+    {
+     "text": "뜻일까요",
+     "startMs": 2128,
+     "endMs": 3178
+    }
+   ],
+   "from": 0,
+   "dur": 95
+  },
+  {
+   "kind": "twist",
+   "imgs": [
+    "whitefish"
+   ],
+   "labels": [
+    "흰살생선 초밥"
+   ],
+   "key": "\"맡긴다\"",
+   "fromSec": 3.155,
+   "durSec": 3.262,
+   "words": [
+    {
+     "text": "아니요",
+     "startMs": -126,
+     "endMs": 873
+    },
+    {
+     "text": "셰프에게",
+     "startMs": 896,
+     "endMs": 1709
+    },
+    {
+     "text": "맡긴다는",
+     "startMs": 1721,
+     "endMs": 2321
+    },
+    {
+     "text": "뜻이에요",
+     "startMs": 2334,
+     "endMs": 3296
+    }
+   ],
+   "revealSec": 1.132,
+   "from": 95,
+   "dur": 98,
+   "sub": "お任せ · 오마카세"
+  },
+  {
+   "kind": "item",
+   "imgs": [
+    "scales"
+   ],
+   "labels": [
+    "비늘째 바삭하게 구운 생선"
+   ],
+   "key": "메뉴판 없음",
+   "fromSec": 6.417,
+   "durSec": 3.65,
+   "words": [
+    {
+     "text": "메뉴판",
+     "startMs": -170,
+     "endMs": 579
+    },
+    {
+     "text": "없이",
+     "startMs": 591,
+     "endMs": 1329
+    },
+    {
+     "text": "그날",
+     "startMs": 1429,
+     "endMs": 1904
+    },
+    {
+     "text": "재료로",
+     "startMs": 1916,
+     "endMs": 2279
+    },
+    {
+     "text": "한",
+     "startMs": 2291,
+     "endMs": 2454
+    },
+    {
+     "text": "점씩",
+     "startMs": 2466,
+     "endMs": 2804
+    },
+    {
+     "text": "내주죠",
+     "startMs": 2816,
+     "endMs": 3504
+    }
+   ],
+   "from": 193,
+   "dur": 109
+  },
+  {
+   "kind": "item",
+   "imgs": [
+    "shrimp",
+    "uni"
+   ],
+   "labels": [
+    "새우 초밥",
+    "성게알(우니) 초밥"
+   ],
+   "key": "눈앞에서 바로",
+   "fromSec": 10.067,
+   "durSec": 2.302,
+   "words": [
+    {
+     "text": "눈앞에서",
+     "startMs": -138,
+     "endMs": 598
+    },
+    {
+     "text": "쥐어서",
+     "startMs": 611,
+     "endMs": 1136
+    },
+    {
+     "text": "바로",
+     "startMs": 1148,
+     "endMs": 1423
+    },
+    {
+     "text": "건네고",
+     "startMs": 1436,
+     "endMs": 2161
+    }
+   ],
+   "from": 302,
+   "dur": 69
+  },
+  {
+   "kind": "item",
+   "imgs": [
+    "scallop"
+   ],
+   "labels": [
+    "구운 가리비 손말이"
+   ],
+   "fromSec": 12.369,
+   "durSec": 2.564,
+   "words": [
+    {
+     "text": "손님",
+     "startMs": -112,
+     "endMs": 425
+    },
+    {
+     "text": "반응을",
+     "startMs": 437,
+     "endMs": 800
+    },
+    {
+     "text": "보며",
+     "startMs": 812,
+     "endMs": 1162
+    },
+    {
+     "text": "순서도",
+     "startMs": 1175,
+     "endMs": 1650
+    },
+    {
+     "text": "바꿔요",
+     "startMs": 1662,
+     "endMs": 2637
+    }
+   ],
+   "from": 371,
+   "dur": 77
+  },
+  {
+   "kind": "item",
+   "imgs": [
+    "seared",
+    "futomaki"
+   ],
+   "labels": [
+    "불에 그을린 생선 초밥",
+    "후토마키 (굵은 김말이)"
+   ],
+   "key": "방식 vs 수준",
+   "fromSec": 14.933,
+   "durSec": 4.942,
+   "words": [
+    {
+     "text": "파인다이닝은",
+     "startMs": -169,
+     "endMs": 955
+    },
+    {
+     "text": "고급",
+     "startMs": 968,
+     "endMs": 1380
+    },
+    {
+     "text": "식당이라는",
+     "startMs": 1393,
+     "endMs": 2055
+    },
+    {
+     "text": "수준",
+     "startMs": 2068,
+     "endMs": 2668
+    },
+    {
+     "text": "오마카세는",
+     "startMs": 2499,
+     "endMs": 3461
+    },
+    {
+     "text": "주문",
+     "startMs": 3474,
+     "endMs": 3824
+    },
+    {
+     "text": "방식이에요",
+     "startMs": 3836,
+     "endMs": 4986
+    }
+   ],
+   "from": 448,
+   "dur": 148
+  },
+  {
+   "kind": "tap",
+   "imgs": [
+    "futomaki"
+   ],
+   "labels": [
+    ""
+   ],
+   "fromSec": 19.875,
+   "durSec": 2.878,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -116,
+     "endMs": 1158
+    },
+    {
+     "text": "화면",
+     "startMs": 1258,
+     "endMs": 1771
+    },
+    {
+     "text": "두",
+     "startMs": 1783,
+     "endMs": 1933
+    },
+    {
+     "text": "번",
+     "startMs": 1946,
+     "endMs": 2146
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2158,
+     "endMs": 2771
+    }
+   ],
+   "from": 596,
+   "dur": 87
+  },
+  {
+   "kind": "outro",
+   "imgs": [
+    "tuna"
+   ],
+   "labels": [
+    ""
+   ],
+   "fromSec": 22.752,
+   "durSec": 4.358,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "구독",
+     "startMs": 1197,
+     "endMs": 2072
+    },
+    {
+     "text": "알림",
+     "startMs": 2172,
+     "endMs": 2660
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2672,
+     "endMs": 3322
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 3335,
+     "endMs": 4410
+    }
+   ],
+   "from": 683,
+   "dur": 148
+  }
+ ]
+}
