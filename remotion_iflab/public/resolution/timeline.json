@@ -1,0 +1,322 @@
+{
+ "fps": 30,
+ "durationInFrames": 883,
+ "voice": "ko-KR-InJoonNeural",
+ "title": "새해 결심, 어차피 작심삼일?",
+ "scenes": [
+  {
+   "kind": "hook",
+   "vis": "calendar",
+   "fromSec": 0.0,
+   "durSec": 3.018,
+   "words": [
+    {
+     "text": "새해",
+     "startMs": -121,
+     "endMs": 365
+    },
+    {
+     "text": "결심",
+     "startMs": 378,
+     "endMs": 1203
+    },
+    {
+     "text": "어차피",
+     "startMs": 1328,
+     "endMs": 1928
+    },
+    {
+     "text": "작심삼일",
+     "startMs": 1940,
+     "endMs": 2940
+    }
+   ],
+   "from": 0,
+   "dur": 91
+  },
+  {
+   "kind": "twist",
+   "vis": "bars",
+   "key": "46%",
+   "term": "6개월 뒤에도 결심을 지킨 사람",
+   "fromSec": 3.018,
+   "durSec": 4.987,
+   "words": [
+    {
+     "text": "연구는",
+     "startMs": -141,
+     "endMs": 558
+    },
+    {
+     "text": "반대예요",
+     "startMs": 570,
+     "endMs": 1583
+    },
+    {
+     "text": "6개월",
+     "startMs": 1565,
+     "endMs": 2190
+    },
+    {
+     "text": "뒤에도",
+     "startMs": 2202,
+     "endMs": 2702
+    },
+    {
+     "text": "46%가",
+     "startMs": 2715,
+     "endMs": 3840
+    },
+    {
+     "text": "지켰거든요",
+     "startMs": 3852,
+     "endMs": 4915
+    }
+   ],
+   "revealSec": 1.828,
+   "from": 91,
+   "dur": 149
+  },
+  {
+   "kind": "item",
+   "vis": "bars",
+   "key": "4%",
+   "term": "결심 없이 '언젠가 바꿔야지'만 한 사람",
+   "fromSec": 8.004,
+   "durSec": 3.086,
+   "words": [
+    {
+     "text": "결심",
+     "startMs": -149,
+     "endMs": 462
+    },
+    {
+     "text": "안",
+     "startMs": 475,
+     "endMs": 600
+    },
+    {
+     "text": "한",
+     "startMs": 612,
+     "endMs": 737
+    },
+    {
+     "text": "사람은",
+     "startMs": 750,
+     "endMs": 1387
+    },
+    {
+     "text": "겨우",
+     "startMs": 1475,
+     "endMs": 1900
+    },
+    {
+     "text": "4%",
+     "startMs": 1912,
+     "endMs": 3000
+    }
+   ],
+   "from": 240,
+   "dur": 93
+  },
+  {
+   "kind": "item",
+   "vis": "flip",
+   "key": "'말자' → '하자'",
+   "term": "접근 목표: 무엇을 '할지'로 세우기",
+   "fromSec": 11.09,
+   "durSec": 3.269,
+   "words": [
+    {
+     "text": "비결은",
+     "startMs": -159,
+     "endMs": 778
+    },
+    {
+     "text": "하지",
+     "startMs": 890,
+     "endMs": 1253
+    },
+    {
+     "text": "말자",
+     "startMs": 1265,
+     "endMs": 1615
+    },
+    {
+     "text": "대신",
+     "startMs": 1628,
+     "endMs": 1990
+    },
+    {
+     "text": "하자로",
+     "startMs": 2003,
+     "endMs": 2378
+    },
+    {
+     "text": "세우기",
+     "startMs": 2390,
+     "endMs": 3165
+    }
+   ],
+   "from": 333,
+   "dur": 98
+  },
+  {
+   "kind": "item",
+   "vis": "compare",
+   "key": "59% vs 47%",
+   "term": "'하자' 목표 vs '말자' 목표 1년 성공률",
+   "fromSec": 14.359,
+   "durSec": 3.958,
+   "words": [
+    {
+     "text": "매일",
+     "startMs": -153,
+     "endMs": 358
+    },
+    {
+     "text": "걷기처럼",
+     "startMs": 371,
+     "endMs": 1008
+    },
+    {
+     "text": "세운",
+     "startMs": 1021,
+     "endMs": 1346
+    },
+    {
+     "text": "쪽이",
+     "startMs": 1358,
+     "endMs": 2021
+    },
+    {
+     "text": "더",
+     "startMs": 2133,
+     "endMs": 2471
+    },
+    {
+     "text": "많이",
+     "startMs": 2483,
+     "endMs": 2796
+    },
+    {
+     "text": "성공했어요",
+     "startMs": 2808,
+     "endMs": 3983
+    }
+   ],
+   "from": 431,
+   "dur": 119
+  },
+  {
+   "kind": "ask",
+   "vis": "comment",
+   "fromSec": 18.318,
+   "durSec": 3.296,
+   "words": [
+    {
+     "text": "올해",
+     "startMs": -159,
+     "endMs": 290
+    },
+    {
+     "text": "결심",
+     "startMs": 303,
+     "endMs": 1090
+    },
+    {
+     "text": "하자로",
+     "startMs": 1215,
+     "endMs": 1715
+    },
+    {
+     "text": "댓글에",
+     "startMs": 1728,
+     "endMs": 2153
+    },
+    {
+     "text": "남겨",
+     "startMs": 2165,
+     "endMs": 2490
+    },
+    {
+     "text": "주세요",
+     "startMs": 2503,
+     "endMs": 3290
+    }
+   ],
+   "from": 550,
+   "dur": 98
+  },
+  {
+   "kind": "tap",
+   "vis": "comment",
+   "fromSec": 21.614,
+   "durSec": 2.878,
+   "words": [
+    {
+     "text": "유익하셨다면",
+     "startMs": -116,
+     "endMs": 1158
+    },
+    {
+     "text": "화면",
+     "startMs": 1258,
+     "endMs": 1771
+    },
+    {
+     "text": "두",
+     "startMs": 1783,
+     "endMs": 1933
+    },
+    {
+     "text": "번",
+     "startMs": 1946,
+     "endMs": 2146
+    },
+    {
+     "text": "톡톡",
+     "startMs": 2158,
+     "endMs": 2771
+    }
+   ],
+   "from": 648,
+   "dur": 87
+  },
+  {
+   "kind": "outro",
+   "vis": "comment",
+   "fromSec": 24.491,
+   "durSec": 4.358,
+   "words": [
+    {
+     "text": "좋아요",
+     "startMs": -152,
+     "endMs": 1097
+    },
+    {
+     "text": "구독",
+     "startMs": 1197,
+     "endMs": 2072
+    },
+    {
+     "text": "알림",
+     "startMs": 2172,
+     "endMs": 2660
+    },
+    {
+     "text": "설정까지",
+     "startMs": 2672,
+     "endMs": 3322
+    },
+    {
+     "text": "부탁해요",
+     "startMs": 3335,
+     "endMs": 4410
+    }
+   ],
+   "from": 735,
+   "dur": 148
+  }
+ ]
+}
